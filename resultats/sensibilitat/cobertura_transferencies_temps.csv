@@ -1,0 +1,6 @@
+estat,dies_setmana,escenari,pct_dies
+completa,1260,Temps: casa -> exterior (1 h),100
+cap,907,Temps: casa -> feina/escola (1 h),71.98412698412699
+completa,353,Temps: casa -> feina/escola (1 h),28.015873015873016
+cap,907,Temps: feina/escola -> casa (1 h),71.98412698412699
+completa,353,Temps: feina/escola -> casa (1 h),28.015873015873016

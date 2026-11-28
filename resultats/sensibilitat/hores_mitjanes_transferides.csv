@@ -1,0 +1,4 @@
+escenari,mitjana_h_dia,min_h_dia,max_h_dia
+Temps: casa -> exterior (1 h),1,1,1
+Temps: casa -> feina/escola (1 h),0.28015873015873016,0,1
+Temps: feina/escola -> casa (1 h),0.28015873015873016,0,1

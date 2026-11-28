@@ -1,0 +1,19 @@
+escala,escenari,mitjana_abs_d,mitjana_abs_pct
+Exposició anual (persona-any),Factor residència: inferior,3.63540143726002,18.362339616757886
+Exposició anual (persona-any),Factor residència: superior,3.635401437260016,18.362339616757865
+Exposició anual (persona-any),Temps: casa -> exterior (1 h),0.36300841418012647,1.8191393662573914
+Exposició anual (persona-any),Factor oficina: superior,0.23509640552749442,1.1473838036556778
+Exposició anual (persona-any),Factor oficina: inferior,0.23509640552749383,1.1473838036556756
+Exposició anual (persona-any),Factor escola: inferior,0.019919641246967965,0.09310310636954597
+Exposició anual (persona-any),Factor escola: superior,0.019919641246967906,0.0931031063695457
+Exposició anual (persona-any),Temps: casa -> feina/escola (1 h),0.011155526069234156,0.05297242490710018
+Exposició anual (persona-any),Temps: feina/escola -> casa (1 h),0.011155526069233692,0.0529724249070977
+Indicador resum,Factor residència: inferior,3.6351096584035134,18.305167375465945
+Indicador resum,Factor residència: superior,3.6351096584035094,18.305167375465924
+Indicador resum,Temps: casa -> exterior (1 h),0.3629758897852569,1.8191784493332719
+Indicador resum,Factor oficina: superior,0.23505332130761084,1.1782276022804994
+Indicador resum,Factor oficina: inferior,0.2350533213076103,1.1782276022804976
+Indicador resum,Factor escola: superior,0.019918905598470597,0.09005913568375032
+Indicador resum,Factor escola: inferior,0.01991890559847042,0.09005913568374942
+Indicador resum,Temps: casa -> feina/escola (1 h),0.011154167855328367,0.05314600844124079
+Indicador resum,Temps: feina/escola -> casa (1 h),0.011154167855327952,0.053146008441239255

@@ -1,0 +1,181 @@
+id,adreca,any,no2
+P001,"Londres, 78, Barcelona, Spain",2019,42.20798729700644
+P002,"Sant Pere, 4, Barcelona, Spain",2019,40.36388366092419
+P003,"Valldaura, 223, Barcelona, Spain",2019,37.02466612597809
+P004,"Mallorca, 659, Barcelona, Spain",2019,42.74784373167716
+P005,"Caçador, 7, Barcelona, Spain",2019,35.58479003207477
+P006,"Torres, 21, Barcelona, Spain",2019,32.65856425449162
+P007,"Amargós, 10, Barcelona, Spain",2019,39.03746751067965
+P008,"Nobel, 8, Barcelona, Spain",2019,36.33784146551222
+P009,"Comte d'Urgell, 210, Barcelona, Spain",2019,48.421922274224194
+P010,"Berguedà, 8, Barcelona, Spain",2019,34.48033282828289
+P011,"Consorts Sans Bernet, 23, Barcelona, Spain",2019,28.764783616804944
+P012,"Boqueria, 2, Barcelona, Spain",2019,41.007349314687204
+P013,"Fontova, 5, Barcelona, Spain",2019,42.99745000446478
+P014,"Palafolls, 46, Barcelona, Spain",2019,26.808907209720296
+P015,"Longitudinal 11, 114, Barcelona, Spain",2019,32.96910065281927
+P016,"Nació, 53, Barcelona, Spain",2019,35.015684221590774
+P017,"Torrelles, 84, Barcelona, Spain",2019,30.320313831551672
+P018,"Or, 34, Barcelona, Spain",2019,32.211030809135025
+P019,"Sant Feliu de Guíxols, 6, Barcelona, Spain",2019,39.34063627502499
+P020,"Castella, 16, Barcelona, Spain",2019,36.326256964877786
+P021,"Sant Pacià, 4, Barcelona, Spain",2019,35.74130396263861
+P022,"Peira, 58, Barcelona, Spain",2019,30.495259757810985
+P023,"Meridiana, 6, Barcelona, Spain",2019,51.52656483211192
+P024,"Rosselló, 107, Barcelona, Spain",2019,38.035049301554814
+P025,"Ítaca, 2, Barcelona, Spain",2019,36.7336861677998
+P026,"Mateu, 11, Barcelona, Spain",2019,32.836198718295236
+P027,"Ciutat de Granada, 162, Barcelona, Spain",2019,38.171975535317664
+P028,"Energia, 35, Barcelona, Spain",2019,34.818572457583244
+P029,"Santuari St Josep Muntanya, 19, Barcelona, Spain",2019,33.59329290430929
+P030,"Rosselló, 200, Barcelona, Spain",2019,48.89277163518611
+P001,"Londres, 78, Barcelona, Spain",2020,32.63090677249765
+P002,"Sant Pere, 4, Barcelona, Spain",2020,31.198405476672576
+P003,"Valldaura, 223, Barcelona, Spain",2020,28.32052175044643
+P004,"Mallorca, 659, Barcelona, Spain",2020,32.40421174538255
+P005,"Caçador, 7, Barcelona, Spain",2020,26.60744349215065
+P006,"Torres, 21, Barcelona, Spain",2020,24.25844728955006
+P007,"Amargós, 10, Barcelona, Spain",2020,29.78623980231855
+P008,"Nobel, 8, Barcelona, Spain",2020,27.718905419702374
+P009,"Comte d'Urgell, 210, Barcelona, Spain",2020,36.87507035048067
+P010,"Berguedà, 8, Barcelona, Spain",2020,25.764625179570523
+P011,"Consorts Sans Bernet, 23, Barcelona, Spain",2020,21.420802831024282
+P012,"Boqueria, 2, Barcelona, Spain",2020,31.95946670129842
+P013,"Fontova, 5, Barcelona, Spain",2020,33.32256659782026
+P014,"Palafolls, 46, Barcelona, Spain",2020,19.63463955074853
+P015,"Longitudinal 11, 114, Barcelona, Spain",2020,25.269817191283046
+P016,"Nació, 53, Barcelona, Spain",2020,26.184174250189834
+P017,"Torrelles, 84, Barcelona, Spain",2020,22.383697232182644
+P018,"Or, 34, Barcelona, Spain",2020,24.202732746158347
+P019,"Sant Feliu de Guíxols, 6, Barcelona, Spain",2020,29.968186221663164
+P020,"Castella, 16, Barcelona, Spain",2020,27.77175918616571
+P021,"Sant Pacià, 4, Barcelona, Spain",2020,27.211656180564972
+P022,"Peira, 58, Barcelona, Spain",2020,22.99858783461053
+P023,"Meridiana, 6, Barcelona, Spain",2020,39.84012408017767
+P024,"Rosselló, 107, Barcelona, Spain",2020,29.538869049515114
+P025,"Ítaca, 2, Barcelona, Spain",2020,27.449288252092302
+P026,"Mateu, 11, Barcelona, Spain",2020,24.829490696517084
+P027,"Ciutat de Granada, 162, Barcelona, Spain",2020,29.053262355246687
+P028,"Energia, 35, Barcelona, Spain",2020,26.237036964619207
+P029,"Santuari St Josep Muntanya, 19, Barcelona, Spain",2020,25.148445215500402
+P030,"Rosselló, 200, Barcelona, Spain",2020,38.03162853622637
+P001,"Londres, 78, Barcelona, Spain",2021,30.15630554728667
+P002,"Sant Pere, 4, Barcelona, Spain",2021,31.275259347123814
+P003,"Valldaura, 223, Barcelona, Spain",2021,24.46841067381292
+P004,"Mallorca, 659, Barcelona, Spain",2021,31.472937228189277
+P005,"Caçador, 7, Barcelona, Spain",2021,23.235050205215266
+P006,"Torres, 21, Barcelona, Spain",2021,22.27639043994126
+P007,"Amargós, 10, Barcelona, Spain",2021,29.455484453888708
+P008,"Nobel, 8, Barcelona, Spain",2021,25.807830053082487
+P009,"Comte d'Urgell, 210, Barcelona, Spain",2021,37.47790423389813
+P010,"Berguedà, 8, Barcelona, Spain",2021,23.466826834412373
+P011,"Consorts Sans Bernet, 23, Barcelona, Spain",2021,20.454719956832975
+P012,"Boqueria, 2, Barcelona, Spain",2021,32.44623171309439
+P013,"Fontova, 5, Barcelona, Spain",2021,33.42484800949539
+P014,"Palafolls, 46, Barcelona, Spain",2021,18.69238832979972
+P015,"Longitudinal 11, 114, Barcelona, Spain",2021,22.914837547751002
+P016,"Nació, 53, Barcelona, Spain",2021,25.062690953808037
+P017,"Torrelles, 84, Barcelona, Spain",2021,20.79628365862487
+P018,"Or, 34, Barcelona, Spain",2021,23.145396189280433
+P019,"Sant Feliu de Guíxols, 6, Barcelona, Spain",2021,30.24335151796638
+P020,"Castella, 16, Barcelona, Spain",2021,25.41168309504063
+P021,"Sant Pacià, 4, Barcelona, Spain",2021,25.52408937247675
+P022,"Peira, 58, Barcelona, Spain",2021,21.025997549900456
+P023,"Meridiana, 6, Barcelona, Spain",2021,37.15714033094194
+P024,"Rosselló, 107, Barcelona, Spain",2021,27.959933465231316
+P025,"Ítaca, 2, Barcelona, Spain",2021,26.08895964542139
+P026,"Mateu, 11, Barcelona, Spain",2021,23.562377479122503
+P027,"Ciutat de Granada, 162, Barcelona, Spain",2021,26.20636905005722
+P028,"Energia, 35, Barcelona, Spain",2021,23.40207461300901
+P029,"Santuari St Josep Muntanya, 19, Barcelona, Spain",2021,23.965246469128346
+P030,"Rosselló, 200, Barcelona, Spain",2021,37.79167303224092
+P001,"Londres, 78, Barcelona, Spain",2022,30.611491232737773
+P002,"Sant Pere, 4, Barcelona, Spain",2022,36.50400212960989
+P003,"Valldaura, 223, Barcelona, Spain",2022,29.728316804342928
+P004,"Mallorca, 659, Barcelona, Spain",2022,35.637975621265156
+P005,"Caçador, 7, Barcelona, Spain",2022,23.79240601706419
+P006,"Torres, 21, Barcelona, Spain",2022,24.55248346016168
+P007,"Amargós, 10, Barcelona, Spain",2022,33.04910447087068
+P008,"Nobel, 8, Barcelona, Spain",2022,27.246650865860605
+P009,"Comte d'Urgell, 210, Barcelona, Spain",2022,41.9869640678252
+P010,"Berguedà, 8, Barcelona, Spain",2022,27.74935223787885
+P011,"Consorts Sans Bernet, 23, Barcelona, Spain",2022,23.0741868915689
+P012,"Boqueria, 2, Barcelona, Spain",2022,35.61230345950652
+P013,"Fontova, 5, Barcelona, Spain",2022,32.86419218541342
+P014,"Palafolls, 46, Barcelona, Spain",2022,20.816202522594814
+P015,"Longitudinal 11, 114, Barcelona, Spain",2022,26.790827041285183
+P016,"Nació, 53, Barcelona, Spain",2022,28.083985081177897
+P017,"Torrelles, 84, Barcelona, Spain",2022,23.243212564669413
+P018,"Or, 34, Barcelona, Spain",2022,25.812563739231024
+P019,"Sant Feliu de Guíxols, 6, Barcelona, Spain",2022,33.98455784411199
+P020,"Castella, 16, Barcelona, Spain",2022,27.17355182126441
+P021,"Sant Pacià, 4, Barcelona, Spain",2022,32.140593342595125
+P022,"Peira, 58, Barcelona, Spain",2022,23.091062559756125
+P023,"Meridiana, 6, Barcelona, Spain",2022,41.59875519923578
+P024,"Rosselló, 107, Barcelona, Spain",2022,30.585610730598688
+P025,"Ítaca, 2, Barcelona, Spain",2022,34.19403794778601
+P026,"Mateu, 11, Barcelona, Spain",2022,26.14030280971953
+P027,"Ciutat de Granada, 162, Barcelona, Spain",2022,29.386046475654087
+P028,"Energia, 35, Barcelona, Spain",2022,29.708614896808754
+P029,"Santuari St Josep Muntanya, 19, Barcelona, Spain",2022,24.510507290570853
+P030,"Rosselló, 200, Barcelona, Spain",2022,47.17518255638848
+P001,"Londres, 78, Barcelona, Spain",2023,27.72728947917359
+P002,"Sant Pere, 4, Barcelona, Spain",2023,30.360904959464673
+P003,"Valldaura, 223, Barcelona, Spain",2023,24.81971581993662
+P004,"Mallorca, 659, Barcelona, Spain",2023,28.718433464154447
+P005,"Caçador, 7, Barcelona, Spain",2023,20.414457889831738
+P006,"Torres, 21, Barcelona, Spain",2023,19.63787153559176
+P007,"Amargós, 10, Barcelona, Spain",2023,28.486792538248682
+P008,"Nobel, 8, Barcelona, Spain",2023,23.447442390012014
+P009,"Comte d'Urgell, 210, Barcelona, Spain",2023,33.674566850139904
+P010,"Berguedà, 8, Barcelona, Spain",2023,21.352876513908704
+P011,"Consorts Sans Bernet, 23, Barcelona, Spain",2023,18.613943325138592
+P012,"Boqueria, 2, Barcelona, Spain",2023,32.724077897290215
+P013,"Fontova, 5, Barcelona, Spain",2023,26.94985733432573
+P014,"Palafolls, 46, Barcelona, Spain",2023,16.915768272869087
+P015,"Longitudinal 11, 114, Barcelona, Spain",2023,23.703906676986005
+P016,"Nació, 53, Barcelona, Spain",2023,21.79864845069289
+P017,"Torrelles, 84, Barcelona, Spain",2023,18.996701421649696
+P018,"Or, 34, Barcelona, Spain",2023,20.880012888564874
+P019,"Sant Feliu de Guíxols, 6, Barcelona, Spain",2023,28.678992064784556
+P020,"Castella, 16, Barcelona, Spain",2023,23.74342850235379
+P021,"Sant Pacià, 4, Barcelona, Spain",2023,25.769592534282033
+P022,"Peira, 58, Barcelona, Spain",2023,18.663169466329567
+P023,"Meridiana, 6, Barcelona, Spain",2023,35.54625972875977
+P024,"Rosselló, 107, Barcelona, Spain",2023,26.07167668967436
+P025,"Ítaca, 2, Barcelona, Spain",2023,26.607219828260995
+P026,"Mateu, 11, Barcelona, Spain",2023,21.449994346755116
+P027,"Ciutat de Granada, 162, Barcelona, Spain",2023,23.374524974105967
+P028,"Energia, 35, Barcelona, Spain",2023,24.804029352466593
+P029,"Santuari St Josep Muntanya, 19, Barcelona, Spain",2023,21.784746551744497
+P030,"Rosselló, 200, Barcelona, Spain",2023,37.364742244382725
+P001,"Londres, 78, Barcelona, Spain",2024,23.13682263687404
+P002,"Sant Pere, 4, Barcelona, Spain",2024,24.66339851531224
+P003,"Valldaura, 223, Barcelona, Spain",2024,23.63010460709537
+P004,"Mallorca, 659, Barcelona, Spain",2024,27.397530471716337
+P005,"Caçador, 7, Barcelona, Spain",2024,20.290434772621392
+P006,"Torres, 21, Barcelona, Spain",2024,20.535285002761057
+P007,"Amargós, 10, Barcelona, Spain",2024,23.62776902638704
+P008,"Nobel, 8, Barcelona, Spain",2024,22.362293384067325
+P009,"Comte d'Urgell, 210, Barcelona, Spain",2024,29.748888143586658
+P010,"Berguedà, 8, Barcelona, Spain",2024,21.24238263364481
+P011,"Consorts Sans Bernet, 23, Barcelona, Spain",2024,18.21790223203797
+P012,"Boqueria, 2, Barcelona, Spain",2024,25.033461975080442
+P013,"Fontova, 5, Barcelona, Spain",2024,24.485984417810215
+P014,"Palafolls, 46, Barcelona, Spain",2024,16.366409806679247
+P015,"Longitudinal 11, 114, Barcelona, Spain",2024,26.342655362092337
+P016,"Nació, 53, Barcelona, Spain",2024,22.02691098098692
+P017,"Torrelles, 84, Barcelona, Spain",2024,20.366832257245264
+P018,"Or, 34, Barcelona, Spain",2024,19.548375767932193
+P019,"Sant Feliu de Guíxols, 6, Barcelona, Spain",2024,23.410035275524166
+P020,"Castella, 16, Barcelona, Spain",2024,22.62782050327052
+P021,"Sant Pacià, 4, Barcelona, Spain",2024,24.162879987837663
+P022,"Peira, 58, Barcelona, Spain",2024,19.008758199247456
+P023,"Meridiana, 6, Barcelona, Spain",2024,30.667894911757315
+P024,"Rosselló, 107, Barcelona, Spain",2024,22.512533752496502
+P025,"Ítaca, 2, Barcelona, Spain",2024,25.53209721023766
+P026,"Mateu, 11, Barcelona, Spain",2024,19.771843423124857
+P027,"Ciutat de Granada, 162, Barcelona, Spain",2024,23.974653871721
+P028,"Energia, 35, Barcelona, Spain",2024,26.396024129575522
+P029,"Santuari St Josep Muntanya, 19, Barcelona, Spain",2024,19.695447506637276
+P030,"Rosselló, 200, Barcelona, Spain",2024,33.670230081065085

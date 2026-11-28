@@ -1,1 +1,8 @@
+# Fitxers temporals d'R i RStudio (configuració local, historial i espai de treball)
+.Rproj.user/
+.Rhistory
+.RData
 
+# Fitxers del sistema operatiu
+.DS_Store
+Thumbs.db

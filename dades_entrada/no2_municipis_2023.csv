@@ -1,0 +1,948 @@
+CODIMUNI,NOMMUNI,NOMCOMAR,NO2_MEAN
+080018,Abrera,Baix Llobregat,22.34
+080023,Aguilar de Segarra,Bages,4.41
+080039,Alella,Maresme,12.93
+080044,Alpens,Lluçanès,5.54
+080057,l'Ametlla del Vallès,Vallès Oriental,10.2
+080060,Arenys de Mar,Maresme,7.68
+080076,Arenys de Munt,Maresme,14.39
+080082,Argençola,Anoia,4.27
+080095,Argentona,Maresme,11.3
+080109,Artés,Bages,5.46
+080116,Avià,Berguedà,10.16
+080121,Avinyó,Bages,5.62
+080137,Avinyonet del Penedès,Alt Penedès,6.3
+080142,Aiguafreda,Vallès Oriental,4.62
+080155,Badalona,Barcelonès,20.1
+080168,Bagà,Berguedà,0.42
+080174,Balenyà,Osona,6.46
+080180,Balsareny,Bages,5.01
+080193,Barcelona,Barcelonès,30.42
+080207,Begues,Baix Llobregat,7.83
+080214,Bellprat,Anoia,4.69
+080229,Berga,Berguedà,10.97
+080235,Bigues i Riells del Fai,Vallès Oriental,6
+080240,Borredà,Berguedà,4.79
+080253,el Bruc,Anoia,3.35
+080266,el Brull,Osona,2.84
+080272,les Cabanyes,Alt Penedès,11.87
+080288,Cabrera d'Anoia,Anoia,5.62
+080291,Cabrera de Mar,Maresme,9.64
+080305,Cabrils,Maresme,9.59
+080312,Calaf,Anoia,4.49
+080327,Caldes d'Estrac,Maresme,8.94
+080333,Caldes de Montbui,Vallès Oriental,5.56
+080348,Calders,Moianès,5.2
+080351,Calella,Maresme,6.19
+080364,Calonge de Segarra,Anoia,5.33
+080370,Calldetenes,Osona,10.98
+080386,Callús,Bages,4.59
+080399,Campins,Vallès Oriental,15.1
+080403,Canet de Mar,Maresme,5.66
+080410,Canovelles,Vallès Oriental,19.46
+080425,Cànoves i Samalús,Vallès Oriental,3.66
+080431,Canyelles,Garraf,6.97
+080446,Capellades,Anoia,8.48
+080459,Capolat,Berguedà,1.73
+080462,Cardedeu,Vallès Oriental,13.75
+080478,Cardona,Bages,6.16
+080484,Carme,Anoia,12.18
+080497,Casserres,Berguedà,4.32
+080500,Castellar del Riu,Berguedà,1.88
+080517,Castellar del Vallès,Vallès Occidental,16.36
+080522,Castellar de n'Hug,Berguedà,0.82
+080538,Castellbell i el Vilar,Bages,7.29
+080543,Castellbisbal,Vallès Occidental,26.15
+080556,Castellcir,Moianès,5.18
+080569,Castelldefels,Baix Llobregat,11.54
+080575,Castell de l'Areny,Berguedà,1.11
+080581,Castellet i la Gornal,Alt Penedès,6.99
+080594,Castellfollit del Boix,Bages,3.44
+080608,Castellfollit de Riubregós,Anoia,5.12
+080615,Castellgalí,Bages,5.17
+080620,Castellnou de Bages,Bages,4.29
+080636,Castellolí,Anoia,4.24
+080641,Castellterçol,Moianès,5.05
+080654,Castellví de la Marca,Alt Penedès,5.21
+080667,Castellví de Rosanes,Baix Llobregat,17.67
+080673,Centelles,Osona,5.71
+080689,Cervelló,Baix Llobregat,14.94
+080692,Collbató,Baix Llobregat,3.44
+080706,Collsuspina,Moianès,5.38
+080713,Copons,Anoia,4.42
+080728,Corbera de Llobregat,Baix Llobregat,15.24
+080734,Cornellà de Llobregat,Baix Llobregat,23.33
+080749,Cubelles,Garraf,9.05
+080752,Dosrius,Maresme,7.13
+080765,Esparreguera,Baix Llobregat,6.01
+080771,Esplugues de Llobregat,Baix Llobregat,26.01
+080787,l'Espunyola,Berguedà,2.27
+080790,l'Estany,Moianès,5.16
+080804,Fígols,Berguedà,0.8
+080811,Fogars de Montclús,Vallès Oriental,9.22
+080826,Fogars de la Selva,Selva,3.91
+080832,Folgueroles,Osona,10.51
+080847,Fonollosa,Bages,6.22
+080850,Font-rubí,Alt Penedès,4.77
+080863,les Franqueses del Vallès,Vallès Oriental,14.67
+080879,Gallifa,Vallès Occidental,4.64
+080885,la Garriga,Vallès Oriental,8.9
+080898,Gavà,Baix Llobregat,8.57
+080902,Gaià,Bages,4.97
+080919,Gelida,Alt Penedès,18.04
+080924,Gironella,Berguedà,6.48
+080930,Gisclareny,Berguedà,0.87
+080945,la Granada,Alt Penedès,8.03
+080958,Granera,Moianès,4.81
+080961,Granollers,Vallès Oriental,25.46
+080977,Gualba,Vallès Oriental,13.04
+080983,Sant Salvador de Guardiola,Bages,4.62
+080996,Guardiola de Berguedà,Berguedà,1.05
+081000,Gurb,Osona,15.77
+081017,l'Hospitalet de Llobregat,Barcelonès,27.23
+081022,Igualada,Anoia,13.24
+081038,Jorba,Anoia,4.63
+081043,la Llacuna,Anoia,3.08
+081056,la Llagosta,Vallès Oriental,27.01
+081069,Llinars del Vallès,Vallès Oriental,14.11
+081075,Lliçà d'Amunt,Vallès Oriental,17.43
+081081,Lliçà de Vall,Vallès Oriental,20.58
+081094,Lluçà,Lluçanès,3.92
+081108,Malgrat de Mar,Maresme,6.51
+081115,Malla,Osona,9.79
+081120,Manlleu,Osona,15.66
+081136,Manresa,Bages,17.43
+081141,Martorell,Baix Llobregat,22.03
+081154,Martorelles,Vallès Oriental,26
+081167,les Masies de Roda,Osona,12.49
+081173,les Masies de Voltregà,Osona,8.45
+081189,el Masnou,Maresme,13.15
+081192,Masquefa,Anoia,6.12
+081206,Matadepera,Vallès Occidental,18.3
+081213,Mataró,Maresme,17.17
+081228,Mediona,Alt Penedès,5.09
+081234,Molins de Rei,Baix Llobregat,18.79
+081249,Mollet del Vallès,Vallès Oriental,30.29
+081252,Montcada i Reixac,Vallès Occidental,25.6
+081265,Montgat,Maresme,15.17
+081271,Monistrol de Montserrat,Bages,4.56
+081287,Monistrol de Calders,Moianès,4.26
+081290,Muntanyola,Osona,6.54
+081304,Montclar,Berguedà,2.88
+081311,Montesquiu,Osona,3.9
+081326,Montmajor,Berguedà,2.8
+081332,Montmaneu,Anoia,4.7
+081347,Figaró-Montmany,Vallès Oriental,4.63
+081350,Montmeló,Vallès Oriental,27.13
+081363,Montornès del Vallès,Vallès Oriental,22.63
+081379,Montseny,Vallès Oriental,3.05
+081385,Moià,Moianès,5.63
+081398,Mura,Bages,3.37
+081402,Navarcles,Bages,6.08
+081419,Navàs,Bages,4.14
+081424,la Nou de Berguedà,Berguedà,1.36
+081430,Òdena,Anoia,12.21
+081445,Olvan,Berguedà,5.23
+081458,Olèrdola,Alt Penedès,6.42
+081461,Olesa de Bonesvalls,Alt Penedès,6.61
+081477,Olesa de Montserrat,Baix Llobregat,18.59
+081483,Olivella,Garraf,6.27
+081496,Olost,Lluçanès,5.27
+081509,Orís,Osona,4.25
+081516,Oristà,Lluçanès,5.66
+081521,Orpí,Anoia,4.5
+081537,Òrrius,Maresme,11.61
+081542,Pacs del Penedès,Alt Penedès,7.74
+081555,Palafolls,Maresme,6.58
+081568,Palau-solità i Plegamans,Vallès Occidental,18.91
+081574,Pallejà,Baix Llobregat,17.23
+081580,el Papiol,Baix Llobregat,22.51
+081593,Parets del Vallès,Vallès Oriental,30.96
+081607,Perafita,Lluçanès,4.84
+081614,Piera,Anoia,5.92
+081629,els Hostalets de Pierola,Anoia,5.33
+081635,Pineda de Mar,Maresme,5.79
+081640,el Pla del Penedès,Alt Penedès,6.71
+081653,la Pobla de Claramunt,Anoia,7.11
+081666,la Pobla de Lillet,Berguedà,1.01
+081672,Polinyà,Vallès Occidental,22.47
+081688,Pontons,Alt Penedès,3.17
+081691,el Prat de Llobregat,Baix Llobregat,23.08
+081705,els Prats de Rei,Anoia,4.69
+081712,Prats de Lluçanès,Lluçanès,4.88
+081727,Premià de Mar,Maresme,10.55
+081748,Puigdàlber,Alt Penedès,7.03
+081751,Puig-reig,Berguedà,5.04
+081764,Pujalt,Anoia,3.74
+081770,la Quar,Berguedà,2.3
+081786,Rajadell,Bages,3.58
+081799,Rellinars,Vallès Occidental,4.26
+081803,Ripollet,Vallès Occidental,26.94
+081810,la Roca del Vallès,Vallès Oriental,20.06
+081825,el Pont de Vilomara i Rocafort,Bages,4.93
+081831,Roda de Ter,Osona,15.2
+081846,Rubí,Vallès Occidental,15.04
+081859,Rubió,Anoia,3.42
+081878,Sabadell,Vallès Occidental,26.36
+081884,Sagàs,Berguedà,4.75
+081897,Sant Pere Sallavinera,Anoia,4.37
+081901,Saldes,Berguedà,0.75
+081918,Sallent,Bages,4.8
+081923,Santpedor,Bages,5.85
+081939,Sant Iscle de Vallalta,Maresme,13.93
+081944,Sant Adrià de Besòs,Barcelonès,31.15
+081957,Sant Agustí de Lluçanès,Osona,6.01
+081960,Sant Andreu de la Barca,Baix Llobregat,20.58
+081976,Sant Andreu de Llavaneres,Maresme,7.7
+081982,Sant Antoni de Vilamajor,Vallès Oriental,13.99
+081995,Sant Bartomeu del Grau,Osona,8.86
+082009,Sant Boi de Llobregat,Baix Llobregat,20.61
+082016,Sant Boi de Lluçanès,Osona,4.09
+082021,Sant Celoni,Vallès Oriental,16.09
+082037,Sant Cebrià de Vallalta,Maresme,4.58
+082042,Sant Climent de Llobregat,Baix Llobregat,11.2
+082055,Sant Cugat del Vallès,Vallès Occidental,18.33
+082068,Sant Cugat Sesgarrigues,Alt Penedès,6.62
+082074,Sant Esteve de Palautordera,Vallès Oriental,11.49
+082080,Sant Esteve Sesrovires,Baix Llobregat,19.79
+082093,Sant Fost de Campsentelles,Vallès Oriental,18.88
+082107,Sant Feliu de Codines,Vallès Oriental,5.35
+082114,Sant Feliu de Llobregat,Baix Llobregat,18.25
+082129,Sant Feliu Sasserra,Bages,4.66
+082135,Sant Fruitós de Bages,Bages,14.57
+082140,Vilassar de Dalt,Maresme,7.16
+082153,Sant Hipòlit de Voltregà,Osona,13.85
+082166,Sant Jaume de Frontanyà,Berguedà,1.18
+082172,Sant Joan Despí,Baix Llobregat,21.27
+082188,Sant Joan de Vilatorrada,Bages,13.27
+082191,Vilassar de Mar,Maresme,10.48
+082205,Sant Julià de Vilatorta,Osona,7.72
+082212,Sant Just Desvern,Baix Llobregat,17.81
+082227,Sant Llorenç d'Hortons,Alt Penedès,17.46
+082233,Sant Llorenç Savall,Vallès Occidental,4.42
+082248,Sant Martí de Centelles,Osona,4.98
+082251,Sant Martí d'Albars,Lluçanès,5.69
+082264,Sant Martí de Tous,Anoia,4.26
+082270,Sant Martí Sarroca,Alt Penedès,4.39
+082286,Sant Martí Sesgueioles,Anoia,4.18
+082299,Sant Mateu de Bages,Bages,2.89
+082303,Premià de Dalt,Maresme,8.13
+082310,Sant Pere de Ribes,Garraf,10.87
+082325,Sant Pere de Riudebitlles,Alt Penedès,6.02
+082331,Sant Pere de Torelló,Osona,4
+082346,Sant Pere de Vilamajor,Vallès Oriental,7.57
+082359,Sant Pol de Mar,Maresme,5.87
+082362,Sant Quintí de Mediona,Alt Penedès,4.94
+082378,Sant Quirze de Besora,Osona,4.44
+082384,Sant Quirze del Vallès,Vallès Occidental,18.51
+082397,Sant Quirze Safaja,Moianès,5.56
+082401,Sant Sadurní d'Anoia,Alt Penedès,7.74
+082418,Sant Sadurní d'Osormort,Osona,4.68
+082423,Marganell,Bages,3.3
+082439,Santa Cecília de Voltregà,Osona,12.04
+082444,Santa Coloma de Cervelló,Baix Llobregat,18.6
+082457,Santa Coloma de Gramenet,Barcelonès,25.4
+082460,Santa Eugènia de Berga,Osona,11.31
+082476,Santa Eulàlia de Riuprimer,Osona,7.62
+082482,Santa Eulàlia de Ronçana,Vallès Oriental,12.48
+082495,Santa Fe del Penedès,Alt Penedès,7.5
+082508,Santa Margarida de Montbui,Anoia,13.13
+082515,Santa Margarida i els Monjos,Alt Penedès,12.71
+082520,Barberà del Vallès,Vallès Occidental,24.76
+082536,Santa Maria de Besora,Osona,3.01
+082541,l'Esquirol,Osona,4.78
+082554,Santa Maria de Merlès,Berguedà,4.74
+082567,Santa Maria de Martorelles,Vallès Oriental,14.79
+082573,Santa Maria de Miralles,Anoia,3.83
+082589,Santa Maria d'Oló,Moianès,4.71
+082592,Santa Maria de Palautordera,Vallès Oriental,18.24
+082606,Santa Perpètua de Mogoda,Vallès Occidental,25.89
+082613,Santa Susanna,Maresme,5.51
+082628,Sant Vicenç de Castellet,Bages,5.13
+082634,Sant Vicenç dels Horts,Baix Llobregat,19.74
+082649,Sant Vicenç de Montalt,Maresme,9.55
+082652,Sant Vicenç de Torelló,Osona,5.81
+082665,Cerdanyola del Vallès,Vallès Occidental,18.54
+082671,Sentmenat,Vallès Occidental,14.86
+082687,Cercs,Berguedà,7.87
+082690,Seva,Osona,5.26
+082704,Sitges,Garraf,9.85
+082711,Sobremunt,Lluçanès,3.62
+082726,Sora,Osona,4.73
+082732,Subirats,Alt Penedès,5.82
+082747,Súria,Bages,4.75
+082750,Tavèrnoles,Osona,8.56
+082763,Tagamanent,Vallès Oriental,3.37
+082779,Talamanca,Bages,4.24
+082785,Taradell,Osona,8.11
+082798,Terrassa,Vallès Occidental,24.04
+082802,Tavertet,Osona,3.67
+082819,Teià,Maresme,8.97
+082824,Tiana,Maresme,15.37
+082830,Tona,Osona,7.69
+082845,Tordera,Maresme,5.27
+082858,Torelló,Osona,13.98
+082861,la Torre de Claramunt,Anoia,5.97
+082877,Torrelavit,Alt Penedès,6.51
+082883,Torrelles de Foix,Alt Penedès,3.81
+082896,Torrelles de Llobregat,Baix Llobregat,11.65
+082900,Ullastrell,Vallès Occidental,19.9
+082917,Vacarisses,Vallès Occidental,5.53
+082922,Vallbona d'Anoia,Anoia,6.5
+082938,Vallcebre,Berguedà,1.13
+082943,Vallgorguina,Vallès Oriental,15.1
+082956,Vallirana,Baix Llobregat,13.81
+082969,Vallromanes,Vallès Oriental,15.32
+082975,Veciana,Anoia,4.16
+082981,Vic,Osona,14.34
+082994,Vilada,Berguedà,2.14
+083008,Viladecavalls,Vallès Occidental,22.91
+083015,Viladecans,Baix Llobregat,19.6
+083020,Vilanova del Camí,Anoia,13.79
+083036,Vilanova de Sau,Osona,3.68
+083041,Vilobí del Penedès,Alt Penedès,5.97
+083054,Vilafranca del Penedès,Alt Penedès,8.55
+083067,Vilalba Sasserra,Vallès Oriental,13.98
+083073,Vilanova i la Geltrú,Garraf,10.2
+083089,Viver i Serrateix,Berguedà,3.11
+089019,Rupit i Pruit,Osona,2.84
+089024,Vilanova del Vallès,Vallès Oriental,17.35
+089030,Sant Julià de Cerdanyola,Berguedà,1.24
+089045,Badia del Vallès,Vallès Occidental,22.07
+089058,la Palma de Cervelló,Baix Llobregat,15.72
+170010,Agullana,Alt Empordà,2.84
+170025,Aiguaviva,Gironès,7.57
+170031,Albanyà,Alt Empordà,1.63
+170046,Albons,Baix Empordà,5.74
+170059,el Far d'Empordà,Alt Empordà,6.64
+170062,Alp,Cerdanya,1.48
+170078,Amer,Selva,3.7
+170084,Anglès,Selva,2.84
+170097,Arbúcies,Selva,3.38
+170101,Argelaguer,Garrotxa,5.15
+170118,l'Armentera,Alt Empordà,5.98
+170123,Avinyonet de Puigventós,Alt Empordà,6.43
+170139,Begur,Baix Empordà,3.21
+170144,la Vajol,Alt Empordà,2.84
+170157,Banyoles,Pla de l'Estany,6.33
+170160,Bàscara,Alt Empordà,7.77
+170182,Bellcaire d'Empordà,Baix Empordà,8.54
+170195,Besalú,Garrotxa,6.58
+170209,Bescanó,Gironès,4.22
+170216,Beuda,Garrotxa,2.89
+170221,la Bisbal d'Empordà,Baix Empordà,6.23
+170237,Blanes,Selva,5.01
+170242,Bolvir,Cerdanya,1.97
+170255,Bordils,Gironès,7.01
+170268,Borrassà,Alt Empordà,7.32
+170274,Breda,Selva,13.09
+170280,Brunyola i Sant Martí Sapresa,Selva,3.18
+170293,Boadella i les Escaules,Alt Empordà,4.93
+170307,Cabanes,Alt Empordà,5.82
+170314,Cabanelles,Alt Empordà,5.92
+170329,Cadaqués,Alt Empordà,3.03
+170335,Caldes de Malavella,Selva,4.65
+170340,Calonge i Sant Antoni,Baix Empordà,4.52
+170353,Camós,Pla de l'Estany,3.18
+170366,Campdevànol,Ripollès,1.93
+170372,Campelles,Ripollès,1.13
+170388,Campllong,Gironès,6.47
+170391,Camprodon,Ripollès,1.75
+170405,Canet d'Adri,Gironès,3.85
+170412,Cantallops,Alt Empordà,2.93
+170427,Capmany,Alt Empordà,4.44
+170433,Queralbs,Ripollès,0.43
+170448,Cassà de la Selva,Gironès,4.14
+170464,Castellfollit de la Roca,Garrotxa,5.56
+170470,Castelló d'Empúries,Alt Empordà,4.7
+170486,Castell-Platja d'Aro,Baix Empordà,3.22
+170499,Celrà,Gironès,4.44
+170502,Cervià de Ter,Gironès,6.71
+170519,Cistella,Alt Empordà,3.78
+170524,Siurana,Alt Empordà,6.98
+170545,Colera,Alt Empordà,2.07
+170558,Colomers,Baix Empordà,9.19
+170561,Cornellà del Terri,Pla de l'Estany,7.99
+170577,Corçà,Baix Empordà,5.8
+170583,Crespià,Pla de l'Estany,5.59
+170600,Darnius,Alt Empordà,2.95
+170617,Das,Cerdanya,2.65
+170622,l'Escala,Alt Empordà,6.04
+170638,Espinelves,Osona,3.15
+170643,Espolla,Alt Empordà,1.89
+170656,Esponellà,Pla de l'Estany,5.03
+170669,Figueres,Alt Empordà,7.07
+170675,Flaçà,Gironès,5.7
+170681,Foixà,Baix Empordà,5.94
+170694,Fontanals de Cerdanya,Cerdanya,3.55
+170708,Fontanilles,Baix Empordà,6.24
+170715,Fontcoberta,Pla de l'Estany,6.92
+170736,Fornells de la Selva,Gironès,13.8
+170741,Fortià,Alt Empordà,6.27
+170754,Garrigàs,Alt Empordà,7.28
+170767,Garrigoles,Baix Empordà,6.97
+170773,Garriguella,Alt Empordà,4.15
+170789,Ger,Cerdanya,0.71
+170792,Girona,Gironès,12.35
+170806,Gombrèn,Ripollès,1.23
+170813,Gualta,Baix Empordà,6.02
+170828,Guils de Cerdanya,Cerdanya,0.74
+170834,Hostalric,Selva,5.88
+170849,Isòvol,Cerdanya,3.02
+170852,Jafre,Baix Empordà,8.41
+170865,la Jonquera,Alt Empordà,2.42
+170871,Juià,Gironès,3.42
+170887,Lladó,Alt Empordà,3.35
+170890,Llagostera,Gironès,5.12
+170904,Llambilles,Gironès,4.03
+170911,Llanars,Ripollès,1.33
+170926,Llançà,Alt Empordà,2.61
+170932,Llers,Alt Empordà,6.55
+170947,Llívia,Cerdanya,1.52
+170950,Lloret de Mar,Selva,3.84
+170963,les Llosses,Ripollès,2.25
+170979,Madremanya,Gironès,4.32
+170985,Maià de Montcal,Garrotxa,6.24
+170998,Meranges,Cerdanya,0.34
+171002,Masarac,Alt Empordà,6.17
+171019,Massanes,Selva,4.72
+171024,Maçanet de Cabrenys,Alt Empordà,1.82
+171030,Maçanet de la Selva,Selva,5.94
+171058,Mieres,Garrotxa,3.38
+171061,Mollet de Peralada,Alt Empordà,5.69
+171077,Molló,Ripollès,1.16
+171096,Montagut i Oix,Garrotxa,3.34
+171100,Mont-ras,Baix Empordà,4.15
+171117,Navata,Alt Empordà,5.4
+171122,Ogassa,Ripollès,1.32
+171143,Olot,Garrotxa,5.75
+171156,Ordis,Alt Empordà,5.81
+171169,Osor,Selva,2.28
+171175,Palafrugell,Baix Empordà,5.77
+171181,Palamós,Baix Empordà,4.29
+171194,Palau de Santa Eulàlia,Alt Empordà,6.63
+171208,Palau-saverdera,Alt Empordà,5.15
+171215,Palau-sator,Baix Empordà,7.79
+171236,Palol de Revardit,Pla de l'Estany,5.32
+171241,Pals,Baix Empordà,4.68
+171254,Pardines,Ripollès,1.28
+171267,Parlavà,Baix Empordà,7.4
+171289,Pau,Alt Empordà,4.54
+171292,Pedret i Marzà,Alt Empordà,4.39
+171306,la Pera,Baix Empordà,5.29
+171328,Peralada,Alt Empordà,4.91
+171334,les Planes d'Hostoles,Garrotxa,2.52
+171349,Planoles,Ripollès,0.98
+171352,Pont de Molins,Alt Empordà,5.76
+171365,Pontós,Alt Empordà,7.1
+171371,Porqueres,Pla de l'Estany,3.34
+171387,Portbou,Alt Empordà,1.89
+171390,les Preses,Garrotxa,3.5
+171404,el Port de la Selva,Alt Empordà,2.85
+171411,Puigcerdà,Cerdanya,1.64
+171426,Quart,Gironès,3.83
+171432,Rabós,Alt Empordà,2.24
+171447,Regencós,Baix Empordà,5.27
+171450,Ribes de Freser,Ripollès,2.84
+171463,Riells i Viabrea,Selva,11.16
+171479,Ripoll,Ripollès,2.29
+171485,Riudarenes,Selva,4.37
+171498,Riudaura,Garrotxa,2.73
+171501,Riudellots de la Selva,Selva,7.29
+171518,Riumors,Alt Empordà,5.83
+171523,Roses,Alt Empordà,3.29
+171539,Rupià,Baix Empordà,5.57
+171544,Sales de Llierca,Garrotxa,2.23
+171557,Salt,Gironès,16.19
+171576,Sant Andreu Salou,Gironès,6.42
+171582,Sant Climent Sescebes,Alt Empordà,2.71
+171595,Sant Feliu de Buixalleu,Selva,4.01
+171609,Sant Feliu de Guíxols,Baix Empordà,2.94
+171616,Sant Feliu de Pallerols,Garrotxa,2.92
+171621,Sant Ferriol,Garrotxa,3.14
+171637,Sant Gregori,Gironès,5.77
+171642,Sant Hilari Sacalm,Selva,2.51
+171655,Sant Jaume de Llierca,Garrotxa,5.57
+171668,Sant Jordi Desvalls,Gironès,6.97
+171674,Sant Joan de les Abadesses,Ripollès,2.95
+171680,Sant Joan de Mollet,Gironès,6.04
+171693,Sant Julià de Ramis,Gironès,9.18
+171707,Vallfogona de Ripollès,Ripollès,1.66
+171714,Sant Llorenç de la Muga,Alt Empordà,1.94
+171729,Sant Martí de Llémena,Gironès,2.4
+171735,Sant Martí Vell,Gironès,4.09
+171740,Sant Miquel de Campmajor,Pla de l'Estany,4.15
+171753,Sant Miquel de Fluvià,Alt Empordà,7.96
+171766,Sant Mori,Alt Empordà,10.47
+171772,Sant Pau de Segúries,Ripollès,2.56
+171788,Sant Pere Pescador,Alt Empordà,5.73
+171805,Santa Coloma de Farners,Selva,5.02
+171812,Santa Cristina d'Aro,Baix Empordà,4.96
+171827,Santa Llogaia d'Àlguema,Alt Empordà,7.65
+171833,Sant Aniol de Finestres,Garrotxa,2.51
+171848,Santa Pau,Garrotxa,3.13
+171851,Sant Joan les Fonts,Garrotxa,8.24
+171864,Sarrià de Ter,Gironès,22.32
+171870,"Saus, Camallera i Llampaies",Alt Empordà,9.11
+171886,la Selva de Mar,Alt Empordà,2.77
+171899,la Cellera de Ter,Selva,2.38
+171903,Serinyà,Pla de l'Estany,3.99
+171910,Serra de Daró,Baix Empordà,8.27
+171925,Setcases,Ripollès,0.56
+171931,Sils,Selva,8.18
+171946,Susqueda,Selva,2.75
+171959,la Tallada d'Empordà,Baix Empordà,6.79
+171962,Terrades,Alt Empordà,4.58
+171978,Torrent,Baix Empordà,4.62
+171984,Torroella de Fluvià,Alt Empordà,6.15
+171997,Torroella de Montgrí,Baix Empordà,3.7
+172001,Tortellà,Garrotxa,4.27
+172018,Toses,Ripollès,0.73
+172023,Tossa de Mar,Selva,3.02
+172039,Ultramort,Baix Empordà,6.6
+172044,Ullà,Baix Empordà,5.04
+172057,Ullastret,Baix Empordà,7.41
+172060,Urús,Cerdanya,1.07
+172076,la Vall d'en Bas,Garrotxa,5.57
+172082,la Vall de Bianya,Garrotxa,4.04
+172095,Vall-llobrega,Baix Empordà,3.54
+172109,Ventalló,Alt Empordà,7.88
+172116,Verges,Baix Empordà,8.25
+172121,Vidrà,Osona,2.01
+172137,Vidreres,Selva,3.4
+172142,Vilabertran,Alt Empordà,6.29
+172155,Vilablareix,Gironès,15.6
+172168,Viladasens,Gironès,7.52
+172174,Viladamat,Alt Empordà,6.24
+172180,Vilademuls,Pla de l'Estany,6.89
+172207,Viladrau,Osona,4.9
+172214,Vilafant,Alt Empordà,6.84
+172229,Vilaür,Alt Empordà,9.59
+172235,Vilajuïga,Alt Empordà,3.55
+172240,Vilallonga de Ter,Ripollès,2.02
+172253,Vilamacolum,Alt Empordà,5.65
+172266,Vilamalla,Alt Empordà,8.31
+172272,Vilamaniscle,Alt Empordà,2.42
+172288,Vilanant,Alt Empordà,5.87
+172305,Vila-sacra,Alt Empordà,5.99
+172327,Vilopriu,Baix Empordà,7.82
+172333,Vilobí d'Onyar,Selva,7.33
+172348,Biure,Alt Empordà,5
+179011,"Cruïlles, Monells i Sant Sadurní de l'Heura",Baix Empordà,3.2
+179026,Forallac,Baix Empordà,3.56
+179032,Sant Julià del Llor i Bonmatí,Selva,3.56
+250019,Abella de la Conca,Pallars Jussà,1.05
+250024,Àger,Noguera,2.71
+250030,Agramunt,Urgell,6.93
+250045,els Alamús,Segrià,4.91
+250058,Alàs i Cerc,Alt Urgell,0.77
+250061,l'Albagés,Garrigues,2.25
+250077,Albatàrrec,Segrià,5.64
+250083,Albesa,Noguera,3.59
+250096,l'Albi,Garrigues,2.52
+250100,Alcanó,Segrià,2.38
+250117,Alcarràs,Segrià,2.56
+250122,Alcoletge,Segrià,5.21
+250138,Alfarràs,Segrià,3.34
+250143,Alfés,Segrià,3.78
+250156,Algerri,Noguera,3.38
+250169,Alguaire,Segrià,3.55
+250175,Alins,Pallars Sobirà,0.52
+250194,Almacelles,Segrià,3.77
+250208,Almatret,Segrià,1.54
+250215,Almenar,Segrià,3.73
+250220,Alòs de Balaguer,Noguera,2.98
+250236,Alpicat,Segrià,3.33
+250241,Alt Àneu,Pallars Sobirà,0.43
+250254,Naut Aran,Val d'Aran,0.84
+250273,Anglesola,Urgell,4.86
+250292,Arbeca,Garrigues,4.15
+250306,el Pont de Bar,Alt Urgell,0.83
+250313,Arres,Val d'Aran,2.24
+250328,Arsèguel,Alt Urgell,1.04
+250334,Artesa de Lleida,Segrià,4.59
+250349,Artesa de Segre,Noguera,6.11
+250352,la Sentiu de Sió,Noguera,5.06
+250365,Aspa,Segrià,2.9
+250371,les Avellanes i Santa Linya,Noguera,3.16
+250387,Aitona,Segrià,3.3
+250390,Baix Pallars,Pallars Sobirà,1.59
+250404,Balaguer,Noguera,5.61
+250411,Barbens,Pla d'Urgell,4.85
+250426,la Baronia de Rialb,Noguera,4.77
+250432,la Vall de Boí,Alta Ribagorça,0.56
+250447,Bassella,Alt Urgell,3.91
+250450,Bausen,Val d'Aran,0.9
+250463,Belianes,Urgell,4.32
+250479,Bellcaire d'Urgell,Noguera,4.57
+250485,Bell-lloc d'Urgell,Pla d'Urgell,5.85
+250498,Bellmunt d'Urgell,Noguera,4.88
+250501,Bellpuig,Urgell,6.24
+250518,Bellver de Cerdanya,Cerdanya,3.64
+250523,Bellvís,Pla d'Urgell,4.57
+250539,Benavent de Segrià,Segrià,4.03
+250557,Biosca,Solsonès,3.95
+250560,Bovera,Garrigues,3.61
+250576,Es Bòrdes,Val d'Aran,0.65
+250582,les Borges Blanques,Garrigues,3.16
+250595,Bossòst,Val d'Aran,5.13
+250609,Cabanabona,Noguera,6.37
+250616,Cabó,Alt Urgell,1.05
+250621,Camarasa,Noguera,2.54
+250637,Canejan,Val d'Aran,0.62
+250642,Castellar de la Ribera,Solsonès,2.82
+250674,Castelldans,Garrigues,3.45
+250680,Castellnou de Seana,Pla d'Urgell,5.83
+250693,Castelló de Farfanya,Noguera,3.29
+250707,Castellserà,Urgell,5.27
+250714,Cava,Alt Urgell,0.65
+250729,Cervera,Segarra,5.75
+250735,Cervià de les Garrigues,Garrigues,1.95
+250740,Ciutadilla,Urgell,4.06
+250753,Clariana de Cardener,Solsonès,3.53
+250766,el Cogul,Garrigues,1.92
+250772,Coll de Nargó,Alt Urgell,2.2
+250788,Corbins,Segrià,4.96
+250791,Cubells,Noguera,5.58
+250812,l'Espluga Calba,Garrigues,3.1
+250827,Espot,Pallars Sobirà,0.33
+250851,Estaràs,Segarra,4.67
+250864,Esterri d'Àneu,Pallars Sobirà,1
+250870,Esterri de Cardós,Pallars Sobirà,0.63
+250886,Estamariu,Alt Urgell,0.67
+250899,Farrera,Pallars Sobirà,0.6
+250925,la Floresta,Garrigues,2.92
+250931,Fondarella,Pla d'Urgell,6.57
+250946,Foradada,Noguera,6.4
+250962,la Fuliola,Urgell,4.91
+250978,Fulleda,Garrigues,2.94
+250984,Gavet de la Conca,Pallars Jussà,3.36
+250997,Golmés,Pla d'Urgell,5.6
+251001,Gósol,Berguedà,0.55
+251018,la Granadella,Garrigues,3.15
+251023,la Granja d'Escarp,Segrià,2
+251039,Granyanella,Segarra,4.91
+251044,Granyena de Segarra,Segarra,4.68
+251057,Granyena de les Garrigues,Garrigues,1.92
+251095,Guimerà,Urgell,4.93
+251109,Guissona,Segarra,17.8
+251116,Guixers,Solsonès,1.04
+251121,Ivars de Noguera,Noguera,2.55
+251137,Ivars d'Urgell,Pla d'Urgell,5.73
+251142,Ivorra,Segarra,8.11
+251155,Isona i Conca Dellà,Pallars Jussà,4.22
+251180,Juncosa,Garrigues,2.06
+251193,Juneda,Garrigues,6.69
+251207,Lleida,Segrià,15.73
+251214,Les,Val d'Aran,6.67
+251229,Linyola,Pla d'Urgell,4.84
+251235,Lladorre,Pallars Sobirà,0.48
+251240,Lladurs,Solsonès,2.11
+251253,Llardecans,Segrià,1.69
+251266,Llavorsí,Pallars Sobirà,1.12
+251272,Lles de Cerdanya,Cerdanya,0.34
+251288,Llimiana,Pallars Jussà,3.03
+251291,Llobera,Solsonès,3.62
+251305,Maldà,Urgell,3.3
+251312,Massalcoreig,Segrià,3.25
+251327,Massoteres,Segarra,6.58
+251333,Maials,Segrià,1.96
+251348,Menàrguens,Noguera,5.18
+251351,Miralcamp,Pla d'Urgell,5.71
+251364,la Molsosa,Solsonès,4.11
+251370,Mollerussa,Pla d'Urgell,9.72
+251386,Montgai,Noguera,5.47
+251399,Montellà i Martinet,Cerdanya,0.65
+251403,Montferrer i Castellbò,Alt Urgell,0.64
+251410,Montoliu de Segarra,Segarra,5.66
+251425,Montoliu de Lleida,Segrià,5.15
+251431,Montornès de Segarra,Segarra,4.41
+251459,Nalec,Urgell,3.47
+251462,Navès,Solsonès,1.69
+251484,Odèn,Solsonès,2.44
+251497,Oliana,Alt Urgell,2.9
+251500,Oliola,Noguera,6.15
+251517,Olius,Solsonès,3.46
+251522,les Oluges,Segarra,5.56
+251538,els Omellons,Garrigues,2.94
+251543,els Omells de na Gaia,Urgell,3.32
+251556,Organyà,Alt Urgell,1.88
+251569,Os de Balaguer,Noguera,1.73
+251575,Ossó de Sió,Urgell,8.34
+251581,el Palau d'Anglesola,Pla d'Urgell,7.56
+251615,Conca de Dalt,Pallars Jussà,0.88
+251636,la Coma i la Pedra,Solsonès,0.67
+251641,Penelles,Noguera,4.83
+251654,Peramola,Alt Urgell,1.65
+251667,Pinell de Solsonès,Solsonès,3.43
+251673,Pinós,Solsonès,2.8
+251689,el Poal,Pla d'Urgell,5.27
+251692,la Pobla de Cérvoles,Garrigues,1.44
+251706,Bellaguarda,Garrigues,2.02
+251713,la Pobla de Segur,Pallars Jussà,1.42
+251728,Ponts,Noguera,6.86
+251734,el Pont de Suert,Alta Ribagorça,0.89
+251749,la Portella,Segrià,3.85
+251752,Prats i Sansor,Cerdanya,5.01
+251765,Preixana,Urgell,4.91
+251771,Preixens,Noguera,5.95
+251790,Prullans,Cerdanya,0.75
+251804,Puiggròs,Garrigues,8.74
+251811,Puigverd d'Agramunt,Urgell,6.03
+251826,Puigverd de Lleida,Segrià,5.22
+251832,Rialp,Pallars Sobirà,0.96
+251850,Ribera d'Urgellet,Alt Urgell,0.93
+251863,Riner,Solsonès,3.19
+251898,Rosselló,Segrià,3.69
+251902,Salàs de Pallars,Pallars Jussà,1.72
+251919,Sanaüja,Segarra,6.78
+251924,Sant Guim de Freixenet,Segarra,4.72
+251930,Sant Llorenç de Morunys,Solsonès,2.16
+251945,Sant Ramon,Segarra,5.7
+251961,Sant Esteve de la Sarga,Pallars Jussà,1.68
+251977,Sant Guim de la Plana,Segarra,5.54
+252000,Sarroca de Lleida,Segrià,2.42
+252017,Sarroca de Bellera,Pallars Jussà,0.62
+252022,Senterada,Pallars Jussà,1.97
+252038,la Seu d'Urgell,Alt Urgell,2.37
+252043,Seròs,Segrià,2.09
+252056,Sidamon,Pla d'Urgell,5.61
+252069,el Soleràs,Garrigues,2.05
+252075,Solsona,Solsonès,3.58
+252081,Soriguera,Pallars Sobirà,0.6
+252094,Sort,Pallars Sobirà,1.15
+252108,Soses,Segrià,3.88
+252115,Sudanell,Segrià,4.79
+252120,Sunyer,Segrià,3.7
+252154,Talarn,Pallars Jussà,6.54
+252167,Talavera,Segarra,5.01
+252173,Tàrrega,Urgell,5.12
+252189,Tarrés,Garrigues,3.2
+252192,Tarroja de Segarra,Segarra,5.87
+252206,Térmens,Noguera,4.47
+252213,Tírvia,Pallars Sobirà,1.8
+252228,Tiurana,Noguera,4.05
+252234,Torà,Solsonès,4.71
+252249,els Torms,Garrigues,2.24
+252252,Tornabous,Urgell,4.71
+252265,Torrebesses,Segrià,1.85
+252271,la Torre de Cabdella,Pallars Jussà,1.35
+252287,Torrefarrera,Segrià,3
+252304,Torregrossa,Pla d'Urgell,5.94
+252311,Torrelameu,Noguera,5.32
+252326,Torres de Segre,Segrià,4.09
+252332,Torre-serona,Segrià,4.28
+252347,Tremp,Pallars Jussà,1.2
+252385,Vallbona de les Monges,Urgell,3.19
+252398,les Valls de Valira,Alt Urgell,0.46
+252402,Vallfogona de Balaguer,Noguera,4.79
+252424,Verdú,Urgell,5.33
+252430,Vielha e Mijaran,Val d'Aran,0.91
+252445,Vilagrassa,Urgell,5.52
+252458,Vilaller,Alta Ribagorça,0.52
+252477,Vilamòs,Val d'Aran,0.88
+252483,Vilanova de Bellpuig,Pla d'Urgell,5.95
+252496,Vilanova de l'Aguda,Noguera,6.98
+252509,Vilanova de Meià,Noguera,4.68
+252516,Vilanova de Segrià,Segrià,3.91
+252521,Vila-sana,Pla d'Urgell,7.24
+252537,el Vilosell,Garrigues,1.52
+252542,Vilanova de la Barca,Segrià,4.5
+252555,Vinaixa,Garrigues,2.64
+259010,Vall de Cardós,Pallars Sobirà,0.56
+259025,Sant Martí de Riucorb,Urgell,3.52
+259031,la Guingueta d'Àneu,Pallars Sobirà,0.63
+259046,Castell de Mur,Pallars Jussà,2
+259059,Ribera d'Ondara,Segarra,5.96
+259062,les Valls d'Aguilar,Alt Urgell,0.67
+259078,Torrefeta i Florejacs,Segarra,9.16
+259084,Fígols i Alinyà,Alt Urgell,1.32
+259097,la Vansa i Fórnols,Alt Urgell,0.74
+259101,Josa i Tuixén,Alt Urgell,0.56
+259118,els Plans de Sió,Segarra,7.11
+259123,Gimenells i el Pla de la Font,Segrià,2.71
+259139,Riu de Cerdanya,Cerdanya,1.05
+430017,Aiguamúrcia,Alt Camp,2.66
+430022,Albinyana,Baix Penedès,4.46
+430038,l'Albiol,Baix Camp,3.58
+430043,Alcanar,Montsià,10.74
+430056,Alcover,Alt Camp,6.5
+430069,Aldover,Baix Ebre,2.45
+430075,l'Aleixar,Baix Camp,4.35
+430081,Alfara de Carles,Baix Ebre,1.29
+430094,Alforja,Baix Camp,3.15
+430108,Alió,Alt Camp,5.17
+430115,Almoster,Baix Camp,7.28
+430120,Altafulla,Tarragonès,5.83
+430136,l'Ametlla de Mar,Baix Ebre,3.75
+430141,Amposta,Montsià,7.86
+430154,Arbolí,Baix Camp,1.97
+430167,l'Arboç,Baix Penedès,8.81
+430173,l'Argentera,Baix Camp,4.25
+430189,Arnes,Terra Alta,0.97
+430192,Ascó,Ribera d'Ebre,2.44
+430206,Banyeres del Penedès,Baix Penedès,6.93
+430213,Barberà de la Conca,Conca de Barberà,6.19
+430228,Batea,Terra Alta,2.13
+430234,Bellmunt del Priorat,Priorat,3.97
+430249,Bellvei,Baix Penedès,8.14
+430252,Benifallet,Baix Ebre,2.39
+430265,Benissanet,Ribera d'Ebre,2.93
+430271,la Bisbal de Falset,Priorat,2.86
+430287,la Bisbal del Penedès,Baix Penedès,4.3
+430290,Blancafort,Conca de Barberà,3.92
+430304,Bonastre,Baix Penedès,4.06
+430311,les Borges del Camp,Baix Camp,5.06
+430326,Bot,Terra Alta,2.67
+430332,Botarell,Baix Camp,5.43
+430347,Bràfim,Alt Camp,4.54
+430350,Cabacés,Priorat,3.78
+430363,Cabra del Camp,Alt Camp,4.44
+430379,Calafell,Baix Penedès,7.68
+430385,Cambrils,Baix Camp,6.24
+430398,Capafonts,Baix Camp,2.73
+430402,Capçanes,Priorat,3.21
+430419,Caseres,Terra Alta,1.82
+430424,Castellvell del Camp,Baix Camp,7.6
+430430,el Catllar,Tarragonès,6.45
+430445,la Sénia,Montsià,1.9
+430458,Colldejou,Baix Camp,3.24
+430461,Conesa,Conca de Barberà,4.12
+430477,Constantí,Tarragonès,10.52
+430483,Corbera d'Ebre,Terra Alta,1.87
+430496,Cornudella de Montsant,Priorat,2.29
+430509,Creixell,Tarragonès,4.75
+430516,Cunit,Baix Penedès,8.5
+430521,Xerta,Baix Ebre,2.27
+430537,Duesaigües,Baix Camp,5.59
+430542,l'Espluga de Francolí,Conca de Barberà,6.53
+430555,Falset,Priorat,5.03
+430568,la Fatarella,Terra Alta,1.72
+430574,la Febró,Baix Camp,2.34
+430580,la Figuera,Priorat,2.73
+430593,Figuerola del Camp,Alt Camp,4.96
+430607,Flix,Ribera d'Ebre,3.99
+430614,Forès,Conca de Barberà,3.66
+430629,Freginals,Montsià,5.83
+430635,la Galera,Montsià,2.91
+430640,Gandesa,Terra Alta,2.86
+430653,Garcia,Ribera d'Ebre,3.17
+430666,els Garidells,Alt Camp,6.5
+430672,Ginestar,Ribera d'Ebre,3.67
+430688,Godall,Montsià,3.51
+430691,Gratallops,Priorat,4.19
+430705,els Guiamets,Priorat,5.94
+430712,Horta de Sant Joan,Terra Alta,1.82
+430727,el Lloar,Priorat,3.06
+430733,Llorac,Conca de Barberà,6.83
+430748,Llorenç del Penedès,Baix Penedès,6.38
+430751,Margalef,Priorat,1.82
+430764,Marçà,Priorat,3.65
+430770,Mas de Barberans,Montsià,2.42
+430786,Masdenverge,Montsià,7.35
+430799,Masllorenç,Baix Penedès,3.92
+430803,la Masó,Alt Camp,8.94
+430810,Maspujols,Baix Camp,4.74
+430825,el Masroig,Priorat,4.58
+430831,el Milà,Alt Camp,8.77
+430846,Miravet,Ribera d'Ebre,2.99
+430859,el Molar,Priorat,3.86
+430862,Montblanc,Conca de Barberà,8.36
+430884,Montbrió del Camp,Baix Camp,6.13
+430897,Montferri,Alt Camp,4.16
+430901,el Montmell,Baix Penedès,3.24
+430918,Mont-ral,Alt Camp,3.65
+430923,Mont-roig del Camp,Baix Camp,6.68
+430939,Móra d'Ebre,Ribera d'Ebre,2.46
+430944,Móra la Nova,Ribera d'Ebre,3.64
+430957,el Morell,Tarragonès,13.6
+430960,la Morera de Montsant,Priorat,1.63
+430976,la Nou de Gaià,Tarragonès,5.96
+430982,Nulles,Alt Camp,4.97
+430995,la Palma d'Ebre,Ribera d'Ebre,4.57
+431009,els Pallaresos,Tarragonès,8.3
+431016,Passanant i Belltall,Conca de Barberà,3.85
+431021,Paüls,Baix Ebre,1.54
+431037,Perafort,Tarragonès,9.44
+431042,el Perelló,Baix Ebre,2.75
+431055,les Piles de Gaià,Conca de Barberà,7.7
+431068,el Pinell de Brai,Terra Alta,2.28
+431074,Pira,Conca de Barberà,7.61
+431080,el Pla de Santa Maria,Alt Camp,6.54
+431093,la Pobla de Mafumet,Tarragonès,17.62
+431107,la Pobla de Massaluca,Terra Alta,1.97
+431114,la Pobla de Montornès,Tarragonès,4.89
+431129,Poboleda,Priorat,2.68
+431135,el Pont d'Armentera,Alt Camp,3.85
+431140,Porrera,Priorat,3.57
+431153,Pradell de la Teixeta,Priorat,4.06
+431166,Prades,Baix Camp,1.92
+431172,Prat de Comte,Terra Alta,2.46
+431188,Pratdip,Baix Camp,4.52
+431191,Puigpelat,Alt Camp,5.31
+431205,Querol,Alt Camp,2.62
+431212,Rasquera,Ribera d'Ebre,2.39
+431227,Renau,Tarragonès,5.22
+431233,Reus,Baix Camp,14.37
+431248,la Riba,Alt Camp,6.48
+431251,Riba-roja d'Ebre,Ribera d'Ebre,1.66
+431264,la Riera de Gaià,Tarragonès,6.54
+431270,Riudecanyes,Baix Camp,9.78
+431286,Riudecols,Baix Camp,3.39
+431299,Riudoms,Baix Camp,8.18
+431303,Rocafort de Queralt,Conca de Barberà,8.76
+431310,Roda de Berà,Tarragonès,4.67
+431325,Rodonyà,Alt Camp,3.77
+431331,Roquetes,Baix Ebre,1.6
+431346,el Rourell,Alt Camp,9.4
+431359,Salomó,Tarragonès,4.5
+431362,la Ràpita,Montsià,6.45
+431378,Sant Jaume dels Domenys,Baix Penedès,5
+431384,Santa Bàrbara,Montsià,5.29
+431397,Santa Coloma de Queralt,Conca de Barberà,6.55
+431401,Santa Oliva,Baix Penedès,7.48
+431418,Pontils,Conca de Barberà,4.31
+431423,Sarral,Conca de Barberà,7.87
+431439,Savallà del Comtat,Conca de Barberà,5.9
+431444,la Secuita,Tarragonès,5.81
+431457,la Selva del Camp,Baix Camp,6.55
+431460,Senan,Conca de Barberà,3.4
+431476,Solivella,Conca de Barberà,4.26
+431482,Tarragona,Tarragonès,13.49
+431495,Tivenys,Baix Ebre,1.89
+431508,Tivissa,Ribera d'Ebre,2.72
+431515,la Torre de Fontaubella,Priorat,3.54
+431520,la Torre de l'Espanyol,Ribera d'Ebre,2.87
+431536,Torredembarra,Tarragonès,5.38
+431541,Torroja del Priorat,Priorat,3.09
+431554,Tortosa,Baix Ebre,2.01
+431567,Ulldecona,Montsià,4.51
+431573,Ulldemolins,Priorat,1.9
+431589,Vallclara,Conca de Barberà,1.61
+431592,Vallfogona de Riucorb,Conca de Barberà,5.02
+431606,Vallmoll,Alt Camp,7.05
+431613,Valls,Alt Camp,7.69
+431628,Vandellòs i l'Hospitalet de l'Infant,Baix Camp,3.14
+431634,el Vendrell,Baix Penedès,6.08
+431649,Vespella de Gaià,Tarragonès,4.98
+431652,Vilabella,Alt Camp,4.72
+431665,Vilallonga del Camp,Tarragonès,9.94
+431671,Vilanova d'Escornalbou,Baix Camp,4.08
+431687,Vilanova de Prades,Conca de Barberà,1.44
+431690,Vilaplana,Baix Camp,2.05
+431704,Vila-rodona,Alt Camp,4.09
+431711,Vila-seca,Tarragonès,7.13
+431726,Vilaverd,Conca de Barberà,6.58
+431732,la Vilella Alta,Priorat,2.89
+431747,la Vilella Baixa,Priorat,4.39
+431750,Vilalba dels Arcs,Terra Alta,1.72
+431763,Vimbodí i Poblet,Conca de Barberà,3.59
+431779,Vinebre,Ribera d'Ebre,4.74
+431785,Vinyols i els Arcs,Baix Camp,7.7
+439018,Deltebre,Baix Ebre,3.25
+439023,Sant Jaume d'Enveja,Montsià,2.48
+439039,Camarles,Baix Ebre,2.92
+439044,l'Aldea,Baix Ebre,7.29
+439057,Salou,Tarragonès,11.28
+439060,l'Ampolla,Baix Ebre,2.7
+439076,la Canonja,Tarragonès,12.48

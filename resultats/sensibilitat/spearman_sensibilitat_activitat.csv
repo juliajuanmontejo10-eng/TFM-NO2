@@ -1,0 +1,19 @@
+escala,bloc,escenari,n,rho,ic_inferior,ic_superior
+Exposició anual (persona-any),Factors I/O,Factor residència: inferior,180,0.9918063314711358,0.9874012721873155,0.993357389554343
+Exposició anual (persona-any),Factors I/O,Factor residència: superior,180,0.9956109756473965,0.9923890296696714,0.9964685946472966
+Exposició anual (persona-any),Factors I/O,Factor oficina: inferior,180,0.9976357294978241,0.995540045454087,0.9981643741035042
+Exposició anual (persona-any),Factors I/O,Factor oficina: superior,180,0.9980987067502083,0.9963923244880072,0.9984504548650408
+Exposició anual (persona-any),Factors I/O,Factor escola: inferior,180,0.9998004053623054,0.999197374347101,0.9999711885981757
+Exposició anual (persona-any),Factors I/O,Factor escola: superior,180,0.9998477319258825,0.9993722981907149,0.9999794205114423
+Exposició anual (persona-any),Temps,Temps: casa -> exterior (1 h),180,0.9999917692932909,0.9999340955744837,1
+Exposició anual (persona-any),Temps,Temps: casa -> feina/escola (1 h),180,0.9999711925265182,0.9998394780525977,0.9999958842531603
+Exposició anual (persona-any),Temps,Temps: feina/escola -> casa (1 h),180,0.9999691348498411,0.9998435984900557,0.99999176835344
+Indicador resum,Factors I/O,Factor residència: inferior,30,0.9870967741935484,0.9505697430553327,0.9959758551307847
+Indicador resum,Factors I/O,Factor residència: superior,30,0.9919911012235818,0.9656455059406627,0.9986562225279064
+Indicador resum,Factors I/O,Factor oficina: inferior,30,0.9933259176863181,0.9665094461083629,0.9986580258425495
+Indicador resum,Factors I/O,Factor oficina: superior,30,0.9964404894327029,0.9798597813512108,0.9991073470902629
+Indicador resum,Factors I/O,Factor escola: inferior,30,0.9986651835372636,0.9879437374413934,1
+Indicador resum,Factors I/O,Factor escola: superior,30,0.999555061179088,0.99330655957162,1
+Indicador resum,Temps,Temps: casa -> exterior (1 h),30,1,0.9999999999999998,1
+Indicador resum,Temps,Temps: casa -> feina/escola (1 h),30,0.999555061179088,0.9933035714285714,1
+Indicador resum,Temps,Temps: feina/escola -> casa (1 h),30,1,0.9999999999999998,1

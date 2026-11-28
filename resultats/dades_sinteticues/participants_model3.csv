@@ -1,0 +1,399 @@
+id_persona,any,situacio_laboral,tipus_dia,dies_per_setmana,hores_casa,hores_feina,hores_exterior,hores_cotxe,hores_autobus,hores_metro,hores_peu,hores_bicicleta,hores_teletreball
+P001,2019,Ocupat - presencial,laborable_presencial,5,13.5,8,1,0,0,1,0.5,0,0
+P001,2019,Ocupat - presencial,cap_setmana,2,21.25,0,2.5,0,0,0,0.25,0,0
+P001,2020,Altres situacions d'inactivitat,laborable_no_presencial,5,22,0,1.5,0,0,0.5,0,0,0
+P001,2020,Altres situacions d'inactivitat,cap_setmana,2,20.75,0,2.5,0,0,0.25,0.5,0,0
+P001,2021,Altres situacions d'inactivitat,laborable_no_presencial,5,22.75,0,1.25,0,0,0,0,0,0
+P001,2021,Altres situacions d'inactivitat,cap_setmana,2,20.5,0,2.5,0,0,0.25,0.75,0,0
+P001,2022,Altres situacions d'inactivitat,laborable_no_presencial,5,22.75,0,1.25,0,0,0,0,0,0
+P001,2022,Altres situacions d'inactivitat,cap_setmana,2,20,0,1.75,0,0,0.75,1.5,0,0
+P001,2023,Altres situacions d'inactivitat,laborable_no_presencial,5,20,0,2.75,0,0,0.75,0.5,0,0
+P001,2023,Altres situacions d'inactivitat,cap_setmana,2,20.75,0,2,0,0,1,0.25,0,0
+P001,2024,Altres situacions d'inactivitat,laborable_no_presencial,5,21.25,0,2,0,0,0.25,0.5,0,0
+P001,2024,Altres situacions d'inactivitat,cap_setmana,2,19.75,0,2.25,0,0,0.25,1.75,0,0
+P002,2019,Estudiant,laborable_presencial,4,17.25,4,1.5,0,0.25,0,0.25,0.75,0
+P002,2019,Estudiant,laborable_no_presencial,1,21,0,2.75,0,0.25,0,0,0,0
+P002,2019,Estudiant,cap_setmana,2,18.25,0,4.5,0,0,0,0.75,0.5,0
+P002,2020,Estudiant,laborable_presencial,4,17,4,1.5,0,0,0.5,0,1,0
+P002,2020,Estudiant,laborable_no_presencial,1,20.75,0,3.25,0,0,0,0,0,0
+P002,2020,Estudiant,cap_setmana,2,16.75,0,6.75,0,0,0.25,0,0.25,0
+P002,2021,Estudiant,laborable_presencial,4,16.75,4,2,0,0.25,0.25,0,0.75,0
+P002,2021,Estudiant,laborable_no_presencial,1,18.25,0,4.5,0,0.5,0.25,0,0.5,0
+P002,2021,Estudiant,cap_setmana,2,19.5,0,3.75,0,0.25,0,0.5,0,0
+P002,2022,Estudiant,laborable_presencial,4,17.25,4,1.5,0,0.25,0.5,0,0.5,0
+P002,2022,Estudiant,laborable_no_presencial,1,17.75,0,4.75,0,0,0.25,0.25,1,0
+P002,2022,Estudiant,cap_setmana,2,19.25,0,3.5,0,0.25,0.25,0.5,0.25,0
+P002,2023,Estudiant,laborable_presencial,4,16.5,4,2,0,0,0.5,0.75,0.25,0
+P002,2023,Estudiant,laborable_no_presencial,1,17,0,6.75,0,0,0.25,0,0,0
+P002,2023,Estudiant,cap_setmana,2,15.25,0,7.75,0,0.25,0.5,0,0.25,0
+P002,2024,Estudiant,laborable_presencial,4,15.75,4,2,0,0.5,1,0.75,0,0
+P002,2024,Estudiant,laborable_no_presencial,1,20,0,4,0,0,0,0,0,0
+P002,2024,Estudiant,cap_setmana,2,19,0,4.5,0,0,0.25,0.25,0,0
+P003,2019,Altres situacions d'inactivitat,laborable_no_presencial,5,21,0,3,0,0,0,0,0,0
+P003,2019,Altres situacions d'inactivitat,cap_setmana,2,20.25,0,3.5,0,0,0,0.25,0,0
+P003,2020,Altres situacions d'inactivitat,laborable_no_presencial,5,18.5,0,5.5,0,0,0,0,0,0
+P003,2020,Altres situacions d'inactivitat,cap_setmana,2,19.75,0,3.25,0,0,0.5,0.5,0,0
+P003,2021,Altres situacions d'inactivitat,laborable_no_presencial,5,20.75,0,2.75,0,0.25,0.25,0,0,0
+P003,2021,Altres situacions d'inactivitat,cap_setmana,2,20.5,0,3.25,0,0,0,0.25,0,0
+P003,2022,Altres situacions d'inactivitat,laborable_no_presencial,5,19.5,0,4.5,0,0,0,0,0,0
+P003,2022,Altres situacions d'inactivitat,cap_setmana,2,18,0,5.75,0,0,0.25,0,0,0
+P003,2023,Altres situacions d'inactivitat,laborable_no_presencial,5,18.25,0,4.75,0,0,1,0,0,0
+P003,2023,Altres situacions d'inactivitat,cap_setmana,2,19.5,0,4,0,0,0.25,0.25,0,0
+P003,2024,Ocupat - presencial,laborable_presencial,5,14,8,1.25,0,0,0.75,0,0,0
+P003,2024,Ocupat - presencial,cap_setmana,2,16,3,4.25,0,0,0.5,0.25,0,0
+P004,2019,Desocupat,laborable_no_presencial,5,20.75,0,3,0.25,0,0,0,0,0
+P004,2019,Desocupat,cap_setmana,2,18,0,4.5,1,0,0,0.5,0,0
+P004,2020,Desocupat,laborable_no_presencial,5,18.5,0,5.25,0,0,0,0.25,0,0
+P004,2020,Desocupat,cap_setmana,2,19.25,0,4.5,0,0,0,0.25,0,0
+P004,2021,Ocupat - presencial,laborable_presencial,4,12.75,8,1.25,1,0,0,1,0,0
+P004,2021,Ocupat - presencial,laborable_no_presencial,1,20.25,0,3.5,0.25,0,0,0,0,0
+P004,2021,Ocupat - presencial,cap_setmana,2,20.25,0,3.75,0,0,0,0,0,0
+P004,2022,Ocupat - presencial,laborable_presencial,4,13.25,8,1.25,1,0,0,0.5,0,0
+P004,2022,Ocupat - presencial,laborable_no_presencial,1,18.75,0,4,0.75,0,0,0.5,0,0
+P004,2022,Ocupat - presencial,cap_setmana,2,21.25,0,2.75,0,0,0,0,0,0
+P004,2023,Ocupat - presencial,laborable_presencial,4,12.75,8,1,0.5,0,0,1.75,0,0
+P004,2023,Ocupat - presencial,laborable_no_presencial,1,19.75,0,3.5,0.25,0,0,0.5,0,0
+P004,2023,Ocupat - presencial,cap_setmana,2,19.25,0,4.5,0,0,0,0.25,0,0
+P004,2024,Altres situacions d'inactivitat,laborable_no_presencial,5,21.5,0,2.25,0.25,0,0,0,0,0
+P004,2024,Altres situacions d'inactivitat,cap_setmana,2,18,0,3.75,1.25,0,0,1,0,0
+P005,2019,Ocupat - presencial,laborable_presencial,5,17,4,1.75,0,0,0,1.25,0,0
+P005,2019,Ocupat - presencial,cap_setmana,2,18,0,4.25,0,0,0,1.75,0,0
+P005,2020,Ocupat - hibrid,laborable_presencial,2,15.75,7,0.75,0,0,0,0.5,0,0
+P005,2020,Ocupat - hibrid,laborable_no_presencial,3,22.25,0,1.5,0,0,0,0.25,0,7
+P005,2020,Ocupat - hibrid,cap_setmana,2,18.5,0,5,0,0,0,0.5,0,0
+P005,2021,Ocupat - hibrid,laborable_presencial,2,15,7,1,0,0,0,1,0,0
+P005,2021,Ocupat - hibrid,laborable_no_presencial,3,22.25,0,1.75,0,0,0,0,0,7
+P005,2021,Ocupat - hibrid,cap_setmana,2,14.25,0,7.5,0,0,0,2.25,0,0
+P005,2022,Ocupat - hibrid,laborable_presencial,2,15.5,7,1,0,0,0,0.5,0,0
+P005,2022,Ocupat - hibrid,laborable_no_presencial,3,22.5,0,1.5,0,0,0,0,0,7
+P005,2022,Ocupat - hibrid,cap_setmana,2,18.75,0,4.25,0,0,0,1,0,0
+P005,2023,Ocupat - presencial,laborable_presencial,5,18.5,3.5,1,0,0,0,1,0,0
+P005,2023,Ocupat - presencial,cap_setmana,2,19,0,4,0,0,0,1,0,0
+P005,2024,Desocupat,laborable_no_presencial,5,19.5,0,4.5,0,0,0,0,0,0
+P005,2024,Desocupat,cap_setmana,2,21,0,2.25,0,0,0,0.75,0,0
+P006,2019,Ocupat - presencial,laborable_presencial,5,10.5,12,0.5,0,0,1,0,0,0
+P006,2019,Ocupat - presencial,cap_setmana,2,21.25,0,2.5,0,0,0.25,0,0,0
+P006,2020,Ocupat - presencial,laborable_presencial,4,15.25,7,0.75,0,0.25,0.5,0.25,0,0
+P006,2020,Ocupat - presencial,laborable_no_presencial,1,22.5,0,1.5,0,0,0,0,0,0
+P006,2020,Ocupat - presencial,cap_setmana,2,20,0,3,0,0,0.75,0.25,0,0
+P006,2021,Ocupat - presencial,laborable_presencial,4,15,7,0.5,0,0,1.5,0,0,0
+P006,2021,Ocupat - presencial,laborable_no_presencial,1,22,0,1.75,0,0,0.25,0,0,0
+P006,2021,Ocupat - presencial,cap_setmana,2,14,6,2.75,0,0,1,0.25,0,0
+P006,2022,Ocupat - hibrid,laborable_presencial,2,15.25,7,0.25,0,0,1,0.5,0,0
+P006,2022,Ocupat - hibrid,laborable_no_presencial,3,21.75,0,1.5,0,0,0,0.75,0,7
+P006,2022,Ocupat - hibrid,cap_setmana,2,21.5,0,1,0,0,0.75,0.75,0,0
+P006,2023,Ocupat - hibrid,laborable_presencial,2,13.75,7,1,0,0,2,0.25,0,0
+P006,2023,Ocupat - hibrid,laborable_no_presencial,3,22.5,0,0.75,0,0.25,0.5,0,0,7
+P006,2023,Ocupat - hibrid,cap_setmana,2,20.25,0,2,0,0.25,0.75,0.75,0,0
+P006,2024,Ocupat - hibrid,laborable_presencial,2,14,7,1,0,0,1.5,0.5,0,0
+P006,2024,Ocupat - hibrid,laborable_no_presencial,3,22,0,1,0,0,0.75,0.25,0,7
+P006,2024,Ocupat - hibrid,cap_setmana,2,17.25,2,2.5,0,0,1.5,0.75,0,0
+P007,2019,Ocupat - presencial,laborable_presencial,5,12.75,8,0.75,0,2.25,0,0.25,0,0
+P007,2019,Ocupat - presencial,cap_setmana,2,20.25,0,3.25,0,0.25,0,0.25,0,0
+P007,2020,Ocupat - presencial,laborable_presencial,5,12.25,8,1.5,0,2.25,0,0,0,0
+P007,2020,Ocupat - presencial,cap_setmana,2,14.25,4,3.5,0,2,0,0.25,0,0
+P007,2021,Ocupat - presencial,laborable_presencial,5,11.5,8,2.5,0,1.75,0,0.25,0,0
+P007,2021,Ocupat - presencial,cap_setmana,2,19.5,0,3.75,0,0.5,0,0.25,0,0
+P007,2022,Ocupat - presencial,laborable_presencial,5,12.25,8,1,0,2.5,0,0.25,0,0
+P007,2022,Ocupat - presencial,cap_setmana,2,15.25,0,6.75,0,1.25,0,0.75,0,0
+P007,2023,Ocupat - presencial,laborable_presencial,5,12.25,8,1,0,1.75,0,1,0,0
+P007,2023,Ocupat - presencial,cap_setmana,2,20.75,0,3.25,0,0,0,0,0,0
+P007,2024,Ocupat - presencial,laborable_presencial,5,13.5,8,0.5,0,1.25,0,0.75,0,0
+P007,2024,Ocupat - presencial,cap_setmana,2,11.75,6,3.25,0,2.25,0,0.75,0,0
+P008,2019,Desocupat,laborable_no_presencial,5,22.25,0,1.25,0,0,0,0.5,0,0
+P008,2019,Desocupat,cap_setmana,2,21.75,0,1.5,0.75,0,0,0,0,0
+P008,2020,Desocupat,laborable_no_presencial,5,22.25,0,1.5,0,0,0,0.25,0,0
+P008,2020,Desocupat,cap_setmana,2,23,0,1,0,0,0,0,0,0
+P008,2021,Desocupat,laborable_no_presencial,5,20.75,0,2.75,0.25,0,0,0.25,0,0
+P008,2021,Desocupat,cap_setmana,2,22,0,1.5,0.5,0,0,0,0,0
+P008,2022,Desocupat,laborable_no_presencial,5,22,0,2,0,0,0,0,0,0
+P008,2022,Desocupat,cap_setmana,2,22.25,0,1,0.25,0,0,0.5,0,0
+P008,2023,Desocupat,laborable_no_presencial,5,22.5,0,1.5,0,0,0,0,0,0
+P008,2023,Desocupat,cap_setmana,2,17,3,2,1.25,0,0,0.75,0,0
+P008,2024,Desocupat,laborable_no_presencial,5,22.5,0,1.5,0,0,0,0,0,0
+P008,2024,Desocupat,cap_setmana,2,21.75,0,1.75,0.5,0,0,0,0,0
+P009,2019,Jubilacio / prejubilacio,laborable_no_presencial,5,21.75,0,2,0,0,0.25,0,0,0
+P009,2019,Jubilacio / prejubilacio,cap_setmana,2,21.5,0,2.5,0,0,0,0,0,0
+P009,2020,Jubilacio / prejubilacio,laborable_no_presencial,5,21.75,0,2.25,0,0,0,0,0,0
+P009,2020,Jubilacio / prejubilacio,cap_setmana,2,21,0,2.75,0,0,0,0.25,0,0
+P009,2021,Jubilacio / prejubilacio,laborable_no_presencial,5,20.25,0,3.75,0,0,0,0,0,0
+P009,2021,Jubilacio / prejubilacio,cap_setmana,2,19,0,4,0,0,0.5,0.5,0,0
+P009,2022,Jubilacio / prejubilacio,laborable_no_presencial,5,19.5,0,3.25,0,0,1,0.25,0,0
+P009,2022,Jubilacio / prejubilacio,cap_setmana,2,20.75,0,2.5,0,0,0.5,0.25,0,0
+P009,2023,Jubilacio / prejubilacio,laborable_no_presencial,5,20.75,0,2.75,0,0,0.5,0,0,0
+P009,2023,Jubilacio / prejubilacio,cap_setmana,2,22.25,0,1.25,0,0,0.5,0,0,0
+P009,2024,Jubilacio / prejubilacio,laborable_no_presencial,5,21.25,0,2.5,0,0,0,0.25,0,0
+P009,2024,Jubilacio / prejubilacio,cap_setmana,2,20.25,0,2.75,0,0,0.75,0.25,0,0
+P010,2019,Ocupat - presencial,laborable_presencial,5,13.5,8,1.25,0,0,0,1.25,0,0
+P010,2019,Ocupat - presencial,cap_setmana,2,20.75,0,2.5,0,0,0,0.75,0,0
+P010,2020,Desocupat,laborable_no_presencial,5,18.75,0,4.25,0,0,0,1,0,0
+P010,2020,Desocupat,cap_setmana,2,19.5,0,4.5,0,0,0,0,0,0
+P010,2021,Desocupat,laborable_no_presencial,5,19.5,0,4,0,0,0,0.5,0,0
+P010,2021,Desocupat,cap_setmana,2,19.75,0,3.5,0,0,0,0.75,0,0
+P010,2022,Desocupat,laborable_no_presencial,5,19.5,0,4.25,0,0,0,0.25,0,0
+P010,2022,Desocupat,cap_setmana,2,18.5,0,3,0,0,0,2.5,0,0
+P010,2023,Desocupat,laborable_no_presencial,5,21,0,3,0,0,0,0,0,0
+P010,2023,Desocupat,cap_setmana,2,19.25,0,4,0,0,0,0.75,0,0
+P010,2024,Desocupat,laborable_no_presencial,5,17.75,0,5.75,0,0,0,0.5,0,0
+P010,2024,Desocupat,cap_setmana,2,18.75,0,4,0,0,0,1.25,0,0
+P011,2019,Jubilacio / prejubilacio,laborable_no_presencial,5,19.75,0,4,0,0.25,0,0,0,0
+P011,2019,Jubilacio / prejubilacio,cap_setmana,2,18,0,5.75,0,0.25,0,0,0,0
+P011,2020,Jubilacio / prejubilacio,laborable_no_presencial,5,21.25,0,2.25,0,0.5,0,0,0,0
+P011,2020,Jubilacio / prejubilacio,cap_setmana,2,21.75,0,2.25,0,0,0,0,0,0
+P011,2021,Jubilacio / prejubilacio,laborable_no_presencial,5,21.5,0,1.75,0,0.25,0,0.5,0,0
+P011,2021,Jubilacio / prejubilacio,cap_setmana,2,20.5,0,3.5,0,0,0,0,0,0
+P011,2022,Jubilacio / prejubilacio,laborable_no_presencial,5,21.25,0,2.75,0,0,0,0,0,0
+P011,2022,Jubilacio / prejubilacio,cap_setmana,2,20.25,0,3.5,0,0.25,0,0,0,0
+P011,2023,Jubilacio / prejubilacio,laborable_no_presencial,5,20.25,0,2.75,0,0.25,0,0.75,0,0
+P011,2023,Jubilacio / prejubilacio,cap_setmana,2,19,0,4.25,0,0.5,0,0.25,0,0
+P011,2024,Jubilacio / prejubilacio,laborable_no_presencial,5,18.75,0,4.25,0,0.5,0,0.5,0,0
+P011,2024,Jubilacio / prejubilacio,cap_setmana,2,19.5,0,3.5,0,0.25,0,0.75,0,0
+P012,2019,Ocupat - presencial,laborable_presencial,5,13,7.5,1,0,0.5,0.5,1.5,0,0
+P012,2019,Ocupat - presencial,cap_setmana,2,18.75,0,5.25,0,0,0,0,0,0
+P012,2020,Ocupat - presencial,laborable_presencial,5,12.75,7.5,1.5,0,0.75,0.5,1,0,0
+P012,2020,Ocupat - presencial,cap_setmana,2,18.5,0,5,0,0,0,0.5,0,0
+P012,2021,Ocupat - presencial,laborable_presencial,5,17.5,4,1.5,0,0.5,0,0.5,0,0
+P012,2021,Ocupat - presencial,cap_setmana,2,20,0,3.25,0,0,0.25,0.5,0,0
+P012,2022,Ocupat - presencial,laborable_presencial,5,18.5,4,0.75,0,0,0.5,0.25,0,0
+P012,2022,Ocupat - presencial,cap_setmana,2,21.25,0,2.75,0,0,0,0,0,0
+P012,2023,Ocupat - presencial,laborable_presencial,5,17.75,4,1.5,0,0.25,0,0.5,0,0
+P012,2023,Ocupat - presencial,cap_setmana,2,20,0,2.75,0,0.5,0.25,0.5,0,0
+P012,2024,Ocupat - presencial,laborable_presencial,5,17.5,4,1.5,0,0.75,0,0.25,0,0
+P012,2024,Ocupat - presencial,cap_setmana,2,19.75,0,4,0,0.25,0,0,0,0
+P013,2019,Altres situacions d'inactivitat,laborable_no_presencial,5,19.75,0,3.5,0,0,0,0.75,0,0
+P013,2019,Altres situacions d'inactivitat,cap_setmana,2,16.25,0,6.75,0,0,0,1,0,0
+P013,2020,Jubilacio / prejubilacio,laborable_no_presencial,5,20,0,3,0,0,0,1,0,0
+P013,2020,Jubilacio / prejubilacio,cap_setmana,2,19.75,0,4,0,0,0,0.25,0,0
+P013,2021,Jubilacio / prejubilacio,laborable_no_presencial,5,21.75,0,2.25,0,0,0,0,0,0
+P013,2021,Jubilacio / prejubilacio,cap_setmana,2,18,0,4.5,0,0,0,1.5,0,0
+P013,2022,Jubilacio / prejubilacio,laborable_no_presencial,5,18.25,0,5,0,0,0,0.75,0,0
+P013,2022,Jubilacio / prejubilacio,cap_setmana,2,21.25,0,2.75,0,0,0,0,0,0
+P013,2023,Jubilacio / prejubilacio,laborable_no_presencial,5,20.25,0,3.5,0,0,0,0.25,0,0
+P013,2023,Jubilacio / prejubilacio,cap_setmana,2,20.5,0,3.25,0,0,0,0.25,0,0
+P013,2024,Jubilacio / prejubilacio,laborable_no_presencial,5,21,0,2.25,0,0,0,0.75,0,0
+P013,2024,Jubilacio / prejubilacio,cap_setmana,2,21,0,2.5,0,0,0,0.5,0,0
+P014,2019,Jubilacio / prejubilacio,laborable_no_presencial,5,20.75,0,2,1.25,0,0,0,0,0
+P014,2019,Jubilacio / prejubilacio,cap_setmana,2,22.75,0,1.25,0,0,0,0,0,0
+P014,2020,Jubilacio / prejubilacio,laborable_no_presencial,5,20.75,0,2.25,0.75,0,0,0.25,0,0
+P014,2020,Jubilacio / prejubilacio,cap_setmana,2,21.5,0,2.25,0.25,0,0,0,0,0
+P014,2021,Jubilacio / prejubilacio,laborable_no_presencial,5,21,0,3,0,0,0,0,0,0
+P014,2021,Jubilacio / prejubilacio,cap_setmana,2,19.25,0,2.5,2,0,0,0.25,0,0
+P014,2022,Jubilacio / prejubilacio,laborable_no_presencial,5,21.5,0,2,0.5,0,0,0,0,0
+P014,2022,Jubilacio / prejubilacio,cap_setmana,2,22.5,0,1.5,0,0,0,0,0,0
+P014,2023,Jubilacio / prejubilacio,laborable_no_presencial,5,20.75,0,2.5,0.75,0,0,0,0,0
+P014,2023,Jubilacio / prejubilacio,cap_setmana,2,22.5,0,1.25,0,0,0,0.25,0,0
+P014,2024,Jubilacio / prejubilacio,laborable_no_presencial,5,22.5,0,1.25,0,0,0,0.25,0,0
+P014,2024,Jubilacio / prejubilacio,cap_setmana,2,21.25,0,2.25,0.5,0,0,0,0,0
+P015,2019,Ocupat - presencial,laborable_presencial,5,15.5,7,0.5,0,0.5,0,0.5,0,0
+P015,2019,Ocupat - presencial,cap_setmana,2,20.5,0,1.75,0,1,0.75,0,0,0
+P015,2020,Ocupat - presencial,laborable_presencial,5,15,7,0.5,0,0.5,1,0,0,0
+P015,2020,Ocupat - presencial,cap_setmana,2,19.75,0,4,0,0.25,0,0,0,0
+P015,2021,Ocupat - presencial,laborable_presencial,5,15.5,7,0.25,0,0.5,0.75,0,0,0
+P015,2021,Ocupat - presencial,cap_setmana,2,21,0,1,0,0.75,0.5,0.75,0,0
+P015,2022,Ocupat - presencial,laborable_presencial,5,15.25,7,0.75,0,0.25,0.25,0.5,0,0
+P015,2022,Ocupat - presencial,cap_setmana,2,21,0,1.75,0,0,0.75,0.5,0,0
+P015,2023,Ocupat - hibrid,laborable_presencial,3,15.5,7.5,0.5,0,0,0.5,0,0,0
+P015,2023,Ocupat - hibrid,laborable_no_presencial,2,22.25,0,0.75,0,0.25,0.5,0.25,0,7.5
+P015,2023,Ocupat - hibrid,cap_setmana,2,21,0,3,0,0,0,0,0,0
+P015,2024,Ocupat - hibrid,laborable_presencial,3,15.5,7.5,0.5,0,0,0.5,0,0,0
+P015,2024,Ocupat - hibrid,laborable_no_presencial,2,23,0,1,0,0,0,0,0,7.5
+P015,2024,Ocupat - hibrid,cap_setmana,2,22,0,2,0,0,0,0,0,0
+P016,2019,Ocupat - presencial,laborable_presencial,5,14,8,1.25,0,0,0.25,0.5,0,0
+P016,2019,Ocupat - presencial,cap_setmana,2,14,0,7.25,0,0,1,1.75,0,0
+P016,2020,Ocupat - presencial,laborable_presencial,4,14.75,7.5,1.25,0,0,0.25,0.25,0,0
+P016,2020,Ocupat - presencial,laborable_no_presencial,1,21.5,0,1.5,0,0,0.75,0.25,0,0
+P016,2020,Ocupat - presencial,cap_setmana,2,16.75,0,6.5,0,0,0.5,0.25,0,0
+P016,2021,Ocupat - presencial,laborable_presencial,4,15,7.5,1,0,0,0.5,0,0,0
+P016,2021,Ocupat - presencial,laborable_no_presencial,1,21.5,0,2,0,0.25,0,0.25,0,0
+P016,2021,Ocupat - presencial,cap_setmana,2,20.5,0,3,0,0,0,0.5,0,0
+P016,2022,Ocupat - presencial,laborable_presencial,4,13.5,7.5,2.25,0,0,0.75,0,0,0
+P016,2022,Ocupat - presencial,laborable_no_presencial,1,20.5,0,3,0,0,0,0.5,0,0
+P016,2022,Ocupat - presencial,cap_setmana,2,17.25,0,6,0,0,0,0.75,0,0
+P016,2023,Ocupat - presencial,laborable_presencial,4,14.75,7,1.25,0,0.25,0.5,0.25,0,0
+P016,2023,Ocupat - presencial,laborable_no_presencial,1,21.5,0,2.5,0,0,0,0,0,0
+P016,2023,Ocupat - presencial,cap_setmana,2,18,0,4.25,0,0.25,0.75,0.75,0,0
+P016,2024,Ocupat - presencial,laborable_presencial,4,14.75,7,1,0,0,0.75,0.5,0,0
+P016,2024,Ocupat - presencial,laborable_no_presencial,1,20.75,0,3,0,0,0,0.25,0,0
+P016,2024,Ocupat - presencial,cap_setmana,2,18.25,2,2.5,0,0,0.5,0.75,0,0
+P017,2019,Altres situacions d'inactivitat,laborable_no_presencial,5,19.75,0,3.75,0,0,0.5,0,0,0
+P017,2019,Altres situacions d'inactivitat,cap_setmana,2,18.5,0,5.25,0,0,0,0.25,0,0
+P017,2020,Altres situacions d'inactivitat,laborable_no_presencial,5,19,0,4.5,0,0,0.5,0,0,0
+P017,2020,Altres situacions d'inactivitat,cap_setmana,2,19,0,4.75,0,0,0.25,0,0,0
+P017,2021,Altres situacions d'inactivitat,laborable_no_presencial,5,19.75,0,2.75,0,0,1,0.5,0,0
+P017,2021,Altres situacions d'inactivitat,cap_setmana,2,19.75,0,4.25,0,0,0,0,0,0
+P017,2022,Altres situacions d'inactivitat,laborable_no_presencial,5,20,0,4,0,0,0,0,0,0
+P017,2022,Altres situacions d'inactivitat,cap_setmana,2,19,0,5,0,0,0,0,0,0
+P017,2023,Altres situacions d'inactivitat,laborable_no_presencial,5,17.5,0,6.5,0,0,0,0,0,0
+P017,2023,Altres situacions d'inactivitat,cap_setmana,2,19.75,0,3.75,0,0,0.25,0.25,0,0
+P017,2024,Altres situacions d'inactivitat,laborable_no_presencial,5,19.5,0,3.25,0,0,1,0.25,0,0
+P017,2024,Altres situacions d'inactivitat,cap_setmana,2,19,0,4.75,0,0,0.25,0,0,0
+P018,2019,Pensio d'invalidesa,laborable_no_presencial,5,21.75,0,2,0,0.25,0,0,0,0
+P018,2019,Pensio d'invalidesa,cap_setmana,2,21.5,0,1.75,0,0.5,0,0.25,0,0
+P018,2020,Pensio d'invalidesa,laborable_no_presencial,5,21.75,0,1.25,0,1,0,0,0,0
+P018,2020,Pensio d'invalidesa,cap_setmana,2,22.25,0,1.5,0,0.25,0,0,0,0
+P018,2021,Pensio d'invalidesa,laborable_no_presencial,5,21.5,0,1.75,0,0.75,0,0,0,0
+P018,2021,Pensio d'invalidesa,cap_setmana,2,22,0,2,0,0,0,0,0,0
+P018,2022,Pensio d'invalidesa,laborable_no_presencial,5,21.5,0,1,0,1.5,0,0,0,0
+P018,2022,Pensio d'invalidesa,cap_setmana,2,19.75,0,2.75,0,1.25,0,0.25,0,0
+P018,2023,Pensio d'invalidesa,laborable_no_presencial,5,22,0,1,0,1,0,0,0,0
+P018,2023,Pensio d'invalidesa,cap_setmana,2,20.25,0,1.5,0,2.25,0,0,0,0
+P018,2024,Pensio d'invalidesa,laborable_no_presencial,5,22,0,1,0,0.75,0,0.25,0,0
+P018,2024,Pensio d'invalidesa,cap_setmana,2,22,0,1.25,0,0.75,0,0,0,0
+P019,2019,Ocupat - presencial,laborable_presencial,5,17,3.5,1.25,0,0,1.75,0.5,0,0
+P019,2019,Ocupat - presencial,cap_setmana,2,17.75,0,3.25,0,0,1.5,1.5,0,0
+P019,2020,Ocupat - hibrid,laborable_presencial,2,13,8.5,1,0,0,1,0.5,0,0
+P019,2020,Ocupat - hibrid,laborable_no_presencial,3,22.5,0,1.5,0,0,0,0,0,8.5
+P019,2020,Ocupat - hibrid,cap_setmana,2,17.25,0,6.25,0,0,0,0.5,0,0
+P019,2021,Ocupat - hibrid,laborable_presencial,2,12.5,8.5,1.5,0,0,0.25,1.25,0,0
+P019,2021,Ocupat - hibrid,laborable_no_presencial,3,21.5,0,1.5,0,0,0.75,0.25,0,8.5
+P019,2021,Ocupat - hibrid,cap_setmana,2,19.5,0,4.5,0,0,0,0,0,0
+P019,2022,Ocupat - hibrid,laborable_presencial,4,14,7.5,1.25,0,0,0.5,0.75,0,0
+P019,2022,Ocupat - hibrid,laborable_no_presencial,1,22,0,1.25,0,0,0.25,0.5,0,7.5
+P019,2022,Ocupat - hibrid,cap_setmana,2,17.75,0,5.75,0,0,0,0.5,0,0
+P019,2023,Ocupat - hibrid,laborable_presencial,4,14.5,7.5,1,0,0,0.5,0.5,0,0
+P019,2023,Ocupat - hibrid,laborable_no_presencial,1,20,0,2.75,0,0,0.75,0.5,0,7.5
+P019,2023,Ocupat - hibrid,cap_setmana,2,18.75,0,5,0,0,0,0.25,0,0
+P019,2024,Ocupat - hibrid,laborable_presencial,4,13.5,7.5,1,0,0,1.25,0.75,0,0
+P019,2024,Ocupat - hibrid,laborable_no_presencial,1,20.25,0,2.75,0,0,0.5,0.5,0,7.5
+P019,2024,Ocupat - hibrid,cap_setmana,2,18.75,0,5,0,0,0,0.25,0,0
+P020,2019,Ocupat - presencial,laborable_presencial,4,17.5,4,1.75,0,0.25,0.25,0.25,0,0
+P020,2019,Ocupat - presencial,laborable_no_presencial,1,18.75,0,5,0,0,0,0.25,0,0
+P020,2019,Ocupat - presencial,cap_setmana,2,15.75,0,8,0,0,0,0.25,0,0
+P020,2020,Ocupat - presencial,laborable_presencial,4,17,4,1.75,0,0,0,1.25,0,0
+P020,2020,Ocupat - presencial,laborable_no_presencial,1,17.75,0,5,0,0,0.25,1,0,0
+P020,2020,Ocupat - presencial,cap_setmana,2,18.75,0,5.25,0,0,0,0,0,0
+P020,2021,Ocupat - presencial,laborable_presencial,4,15.5,4,3.25,0,0,0.25,1,0,0
+P020,2021,Ocupat - presencial,laborable_no_presencial,1,18.75,0,4,0,0.25,0,1,0,0
+P020,2021,Ocupat - presencial,cap_setmana,2,16.5,0,7,0,0,0,0.5,0,0
+P020,2022,Ocupat - presencial,laborable_presencial,4,17.75,4,1.5,0,0,0,0.75,0,0
+P020,2022,Ocupat - presencial,laborable_no_presencial,1,19.75,0,4.25,0,0,0,0,0,0
+P020,2022,Ocupat - presencial,cap_setmana,2,16.5,0,7,0,0,0,0.5,0,0
+P020,2023,Ocupat - presencial,laborable_presencial,5,13,7.5,1.25,0,0,0.75,1.5,0,0
+P020,2023,Ocupat - presencial,cap_setmana,2,17.5,0,6.5,0,0,0,0,0,0
+P020,2024,Ocupat - presencial,laborable_presencial,5,13.5,7.5,1,0,0.25,0,1.75,0,0
+P020,2024,Ocupat - presencial,cap_setmana,2,12,2,8,0,0,0,2,0,0
+P021,2019,Ocupat - presencial,laborable_presencial,5,16.5,6,0.5,0,0.75,0,0.25,0,0
+P021,2019,Ocupat - presencial,cap_setmana,2,21,0,3,0,0,0,0,0,0
+P021,2020,Ocupat - teletreball complet,laborable_no_presencial,5,23,0,1,0,0,0,0,0,4
+P021,2020,Ocupat - teletreball complet,cap_setmana,2,20,0,3,0,0.75,0,0.25,0,2
+P021,2021,Desocupat,laborable_no_presencial,5,21.25,0,2.5,0,0.25,0,0,0,0
+P021,2021,Desocupat,cap_setmana,2,16.25,4,3,0,0.25,0,0.5,0,0
+P021,2022,Ocupat - hibrid,laborable_presencial,1,10.25,12,0.5,0,1.25,0,0,0,0
+P021,2022,Ocupat - hibrid,laborable_no_presencial,4,23,0,1,0,0,0,0,0,12
+P021,2022,Ocupat - hibrid,cap_setmana,2,19.25,0,3.5,0,1.25,0,0,0,4
+P021,2023,Ocupat - hibrid,laborable_presencial,1,9.5,12,0.5,0,1.25,0,0.75,0,0
+P021,2023,Ocupat - hibrid,laborable_no_presencial,4,22,0,1.5,0,0.5,0,0,0,12
+P021,2023,Ocupat - hibrid,cap_setmana,2,18.5,0,4.5,0,0.75,0,0.25,0,0
+P021,2024,Ocupat - hibrid,laborable_presencial,1,8.5,12,0.75,0,2,0,0.75,0,0
+P021,2024,Ocupat - hibrid,laborable_no_presencial,4,22.5,0,1,0,0.5,0,0,0,12
+P021,2024,Ocupat - hibrid,cap_setmana,2,21,0,2.75,0,0.25,0,0,0,0
+P022,2019,Altres situacions d'inactivitat,laborable_no_presencial,5,22,0,2,0,0,0,0,0,0
+P022,2019,Altres situacions d'inactivitat,cap_setmana,2,18.75,0,3.5,0,0,0,1.75,0,0
+P022,2020,Altres situacions d'inactivitat,laborable_no_presencial,5,20.5,0,2.75,0,0,0,0.75,0,0
+P022,2020,Altres situacions d'inactivitat,cap_setmana,2,19.5,0,2.75,0,0,0,1.75,0,0
+P022,2021,Altres situacions d'inactivitat,laborable_no_presencial,5,19.5,0,3.75,0,0,0,0.75,0,0
+P022,2021,Altres situacions d'inactivitat,cap_setmana,2,21.25,0,2.25,0,0,0,0.5,0,0
+P022,2022,Altres situacions d'inactivitat,laborable_no_presencial,5,21.25,0,2.5,0,0,0,0.25,0,0
+P022,2022,Altres situacions d'inactivitat,cap_setmana,2,17.5,0,5.75,0,0,0,0.75,0,0
+P022,2023,Altres situacions d'inactivitat,laborable_no_presencial,5,20.75,0,3,0,0,0,0.25,0,0
+P022,2023,Altres situacions d'inactivitat,cap_setmana,2,18.5,0,5.25,0,0,0,0.25,0,0
+P022,2024,Altres situacions d'inactivitat,laborable_no_presencial,5,21.5,0,2,0,0,0,0.5,0,0
+P022,2024,Altres situacions d'inactivitat,cap_setmana,2,21.75,0,2.25,0,0,0,0,0,0
+P023,2019,Altres situacions d'inactivitat,laborable_no_presencial,5,21.5,0,2,0.25,0,0,0.25,0,0
+P023,2019,Altres situacions d'inactivitat,cap_setmana,2,22,0,2,0,0,0,0,0,0
+P023,2020,Altres situacions d'inactivitat,laborable_no_presencial,5,22.5,0,1.5,0,0,0,0,0,0
+P023,2020,Altres situacions d'inactivitat,cap_setmana,2,20.75,0,1.25,1.5,0,0,0.5,0,0
+P023,2021,Altres situacions d'inactivitat,laborable_no_presencial,5,22,0,2,0,0,0,0,0,0
+P023,2021,Altres situacions d'inactivitat,cap_setmana,2,17.25,2,1.5,3,0,0,0.25,0,0
+P023,2022,Altres situacions d'inactivitat,laborable_no_presencial,5,22.25,0,1.75,0,0,0,0,0,0
+P023,2022,Altres situacions d'inactivitat,cap_setmana,2,23,0,1,0,0,0,0,0,0
+P023,2023,Altres situacions d'inactivitat,laborable_no_presencial,5,22.25,0,1.5,0.25,0,0,0,0,0
+P023,2023,Altres situacions d'inactivitat,cap_setmana,2,20.5,0,3.25,0.25,0,0,0,0,0
+P023,2024,Altres situacions d'inactivitat,laborable_no_presencial,5,21,0,3,0,0,0,0,0,0
+P023,2024,Altres situacions d'inactivitat,cap_setmana,2,22,0,1.75,0.25,0,0,0,0,0
+P024,2019,Ocupat - presencial,laborable_presencial,5,15,8,0.5,0,0,0,0.5,0,0
+P024,2019,Ocupat - presencial,cap_setmana,2,18.75,0,4.5,0,0.25,0,0.5,0,0
+P024,2020,Ocupat - presencial,laborable_presencial,5,14.75,7.5,0.5,0,0.5,0,0.75,0,0
+P024,2020,Ocupat - presencial,cap_setmana,2,20.5,0,3.25,0,0,0,0.25,0,0
+P024,2021,Ocupat - presencial,laborable_presencial,5,14.5,7.5,0.5,0,0.75,0,0.75,0,0
+P024,2021,Ocupat - presencial,cap_setmana,2,21.25,0,2,0,0.25,0,0.5,0,0
+P024,2022,Ocupat - presencial,laborable_presencial,5,13.5,8.5,1.25,0,0.5,0,0.25,0,0
+P024,2022,Ocupat - presencial,cap_setmana,2,21,0,1.25,0,0.75,0,1,0,0
+P024,2023,Ocupat - presencial,laborable_presencial,5,13.5,8.5,0.5,0,0,0,1.5,0,0
+P024,2023,Ocupat - presencial,cap_setmana,2,20.5,0,2.75,0,0,0,0.75,0,0
+P024,2024,Ocupat - presencial,laborable_presencial,5,14.25,8,0.5,0,0,0,1.25,0,0
+P024,2024,Ocupat - presencial,cap_setmana,2,21.25,0,2,0,0.5,0,0.25,0,0
+P025,2019,Jubilacio / prejubilacio,laborable_no_presencial,5,17.75,0,5.25,0,0,1,0,0,0
+P025,2019,Jubilacio / prejubilacio,cap_setmana,2,19,0,4,0,0,0.75,0.25,0,0
+P025,2020,Jubilacio / prejubilacio,laborable_no_presencial,5,19.75,0,4,0,0,0.25,0,0,0
+P025,2020,Jubilacio / prejubilacio,cap_setmana,2,19.75,0,3.25,0,0,1,0,0,0
+P025,2021,Jubilacio / prejubilacio,laborable_no_presencial,5,20.5,0,3.25,0,0,0.25,0,0,0
+P025,2021,Jubilacio / prejubilacio,cap_setmana,2,19.25,0,4,0,0,0.75,0,0,0
+P025,2022,Jubilacio / prejubilacio,laborable_no_presencial,5,15,0,7.75,0,0,1,0.25,0,0
+P025,2022,Jubilacio / prejubilacio,cap_setmana,2,17,0,7,0,0,0,0,0,0
+P025,2023,Jubilacio / prejubilacio,laborable_no_presencial,5,20.5,0,3,0,0,0.5,0,0,0
+P025,2023,Jubilacio / prejubilacio,cap_setmana,2,17.5,0,5,0,0,1.5,0,0,0
+P025,2024,Jubilacio / prejubilacio,laborable_no_presencial,5,18,0,5.5,0,0,0.5,0,0,0
+P025,2024,Jubilacio / prejubilacio,cap_setmana,2,17.75,0,6.25,0,0,0,0,0,0
+P026,2019,Ocupat - presencial,laborable_presencial,5,13,8,0.75,0,0,0,2.25,0,0
+P026,2019,Ocupat - presencial,cap_setmana,2,22,0,1.75,0,0,0,0.25,0,0
+P026,2020,Ocupat - teletreball complet,laborable_no_presencial,5,22.25,0,1.25,0,0,0,0.5,0,8
+P026,2020,Ocupat - teletreball complet,cap_setmana,2,19.75,0,4,0,0,0,0.25,0,0
+P026,2021,Ocupat - teletreball complet,laborable_no_presencial,5,22.75,0,1.25,0,0,0,0,0,8
+P026,2021,Ocupat - teletreball complet,cap_setmana,2,22.5,0,1.5,0,0,0,0,0,0
+P026,2022,Ocupat - teletreball complet,laborable_no_presencial,5,22,0,1,0,0,0,1,0,8
+P026,2022,Ocupat - teletreball complet,cap_setmana,2,20.5,0,3,0,0,0,0.5,0,0
+P026,2023,Ocupat - presencial,laborable_presencial,5,13.5,8,0.5,0,0,0.75,1.25,0,0
+P026,2023,Ocupat - presencial,cap_setmana,2,21,0,1.75,0,0,0,1.25,0,0
+P026,2024,Ocupat - presencial,laborable_presencial,5,13,8,0.75,0,0,0.5,1.75,0,0
+P026,2024,Ocupat - presencial,cap_setmana,2,22,0,1.25,0,0,0,0.75,0,0
+P027,2019,Ocupat - presencial,laborable_presencial,5,13.25,7.5,1.25,0,0,0,2,0,0
+P027,2019,Ocupat - presencial,cap_setmana,2,18.25,0,4.5,0,0,0.25,1,0,0
+P027,2020,Ocupat - presencial,laborable_presencial,5,13,7,2.5,0,0,0.25,1.25,0,0
+P027,2020,Ocupat - presencial,cap_setmana,2,19.5,0,4,0,0,0,0.5,0,0
+P027,2021,Ocupat - presencial,laborable_presencial,5,15.25,7,0.75,0,0,0.25,0.75,0,0
+P027,2021,Ocupat - presencial,cap_setmana,2,17.75,0,5.5,0,0,0,0.75,0,0
+P027,2022,Ocupat - presencial,laborable_presencial,5,13.5,7,1.5,0,0,0.25,1.75,0,0
+P027,2022,Ocupat - presencial,cap_setmana,2,18,0,5.25,0,0,0.25,0.5,0,0
+P027,2023,Estudiant,laborable_presencial,3,14.75,6,1.75,0,0,0.5,1,0,0
+P027,2023,Estudiant,laborable_no_presencial,2,20.25,0,3.5,0,0,0,0.25,0,0
+P027,2023,Estudiant,cap_setmana,2,15.75,0,6.75,0,0,0.25,1.25,0,0
+P027,2024,Estudiant,laborable_presencial,3,14.5,6,2.5,0,0,0.25,0.75,0,0
+P027,2024,Estudiant,laborable_no_presencial,2,20,0,3.75,0,0,0,0.25,0,0
+P027,2024,Estudiant,cap_setmana,2,20,0,3.75,0,0,0,0.25,0,0
+P028,2019,Pensio d'invalidesa,laborable_no_presencial,5,17.5,0,5.5,0,0,0.5,0.5,0,0
+P028,2019,Pensio d'invalidesa,cap_setmana,2,19,0,3,0,0,0.75,1.25,0,0
+P028,2020,Pensio d'invalidesa,laborable_no_presencial,5,18.75,0,4.25,0,0,0.25,0.75,0,0
+P028,2020,Pensio d'invalidesa,cap_setmana,2,16.75,0,5.75,0,0,0.5,1,0,0
+P028,2021,Pensio d'invalidesa,laborable_no_presencial,5,20.75,0,3.25,0,0,0,0,0,0
+P028,2021,Pensio d'invalidesa,cap_setmana,2,18.5,0,4.75,0,0,0,0.75,0,0
+P028,2022,Pensio d'invalidesa,laborable_no_presencial,5,22.25,0,1.75,0,0,0,0,0,0
+P028,2022,Pensio d'invalidesa,cap_setmana,2,17.75,0,6.25,0,0,0,0,0,0
+P028,2023,Pensio d'invalidesa,laborable_no_presencial,5,20.25,0,3.75,0,0,0,0,0,0
+P028,2023,Pensio d'invalidesa,cap_setmana,2,18.5,0,4.75,0,0,0.25,0.5,0,0
+P028,2024,Pensio d'invalidesa,laborable_no_presencial,5,19.5,0,3.75,0,0,0.25,0.5,0,0
+P028,2024,Pensio d'invalidesa,cap_setmana,2,18.5,0,4,0,0,0.75,0.75,0,0
+P029,2019,Altres situacions d'inactivitat,laborable_no_presencial,5,21.25,0,2.25,0.5,0,0,0,0,0
+P029,2019,Altres situacions d'inactivitat,cap_setmana,2,21,0,3,0,0,0,0,0,0
+P029,2020,Altres situacions d'inactivitat,laborable_no_presencial,5,21.25,0,1.5,1.25,0,0,0,0,0
+P029,2020,Altres situacions d'inactivitat,cap_setmana,2,22.25,0,1.75,0,0,0,0,0,0
+P029,2021,Altres situacions d'inactivitat,laborable_no_presencial,5,21.75,0,1.25,0.75,0,0,0.25,0,0
+P029,2021,Altres situacions d'inactivitat,cap_setmana,2,20.25,0,2.75,0.75,0,0,0.25,0,0
+P029,2022,Altres situacions d'inactivitat,laborable_no_presencial,5,22,0,2,0,0,0,0,0,0
+P029,2022,Altres situacions d'inactivitat,cap_setmana,2,20.25,0,2,1.25,0,0,0.5,0,0
+P029,2023,Altres situacions d'inactivitat,laborable_no_presencial,5,20.75,0,1.75,1.5,0,0,0,0,0
+P029,2023,Altres situacions d'inactivitat,cap_setmana,2,20.75,0,2.25,0.75,0,0,0.25,0,0
+P029,2024,Altres situacions d'inactivitat,laborable_no_presencial,5,21,0,2.5,0.25,0,0,0.25,0,0
+P029,2024,Altres situacions d'inactivitat,cap_setmana,2,20.5,0,2.25,1,0,0,0.25,0,0
+P030,2019,Ocupat - presencial,laborable_presencial,5,13.25,8,1,0,0,0,1.75,0,0
+P030,2019,Ocupat - presencial,cap_setmana,2,16,0,7,0,0,0,1,0,0
+P030,2020,Ocupat - teletreball complet,laborable_no_presencial,5,21.25,0,2,0,0,0,0.75,0,8
+P030,2020,Ocupat - teletreball complet,cap_setmana,2,19,0,3.5,0,0,0,1.5,0,0
+P030,2021,Ocupat - teletreball complet,laborable_no_presencial,5,20.25,0,2.75,0,0,0,1,0,8
+P030,2021,Ocupat - teletreball complet,cap_setmana,2,20.25,0,3.5,0,0,0,0.25,0,0
+P030,2022,Ocupat - teletreball complet,laborable_no_presencial,5,20.25,0,3.75,0,0,0,0,0,8
+P030,2022,Ocupat - teletreball complet,cap_setmana,2,18.5,0,5.5,0,0,0,0,0,0
+P030,2023,Ocupat - teletreball complet,laborable_no_presencial,5,22.75,0,1.25,0,0,0,0,0,8
+P030,2023,Ocupat - teletreball complet,cap_setmana,2,17.75,0,5,0,0,0,1.25,0,0
+P030,2024,Ocupat - presencial,laborable_presencial,5,16,5.5,1.5,0,0,0,1,0,0
+P030,2024,Ocupat - presencial,cap_setmana,2,18,0,6,0,0,0,0,0,0
