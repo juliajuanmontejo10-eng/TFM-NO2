@@ -1,31 +1,1001 @@
 id_persona,codi_carrer_actual,carrer_actual,numero_actual,lletra_actual,adreca_actual,districte_postal_actual,districte_actual,barri_actual,longitud_actual,latitud_actual,municipi_actual
-P001,180208,Londres,78,,Londres 78,36,02,08,2.1498152,41.3926215,Barcelona
-P002,309100,Sant Pere,4,,Sant Pere 4,41,07,35,2.1793977,41.4214689,Barcelona
-P003,351901,Valldaura,223,,Valldaura 223,16,08,52,2.1777272,41.4389179,Barcelona
-P004,191204,Mallorca,659,,Mallorca 659,27,09,63,2.189606,41.4142729,Barcelona
-P005,075101,Caçador,7,,Caçador 7,42,08,48,2.1678933,41.4410875,Barcelona
-P006,341409,Torres,21,,Torres 21,42,08,50,2.17748,41.4469392,Barcelona
-P007,013400,Amargós,10,,Amargós 10,02,01,02,2.174221,41.386216,Barcelona
-P008,228508,Nobel,8,,Nobel 8,27,09,61,2.1897026,41.423273,Barcelona
-P009,349706,Comte d'Urgell,210,,Comte d'Urgell 210,36,02,08,2.1503286,41.3885553,Barcelona
-P010,040107,Berguedà,8,,Berguedà 8,29,04,19,2.1377838,41.3873408,Barcelona
-P011,089208,Consorts Sans Bernet,23,,Consorts Sans Bernet 23,32,07,43,2.1581631,41.4314324,Barcelona
-P012,045508,Boqueria,2,,Boqueria 2,02,01,02,2.1736182,41.3813087,Barcelona
-P013,131009,Fontova,5,,Fontova 5,26,10,64,2.1847958,41.4108152,Barcelona
-P014,240900,Palafolls,46,,Palafolls 46,17,05,23,2.11425,41.4107668,Barcelona
-P015,701351,Longitudinal 11,114,,Longitudinal 11 114,40,03,12,2.1207024,41.327116,Barcelona
-P016,224802,Nació,53,,Nació 53,26,10,64,2.1841935,41.4134509,Barcelona
-P017,340304,Torrelles,84,,Torrelles 84,33,08,54,2.178172,41.453007,Barcelona
-P018,236700,Or,34,,Or 34,12,06,31,2.1572351,41.4045758,Barcelona
-P019,300605,Sant Feliu de Guíxols,6,,Sant Feliu de Guíxols 6,28,03,17,2.129018,41.3758676,Barcelona
-P020,073707,Castella,16,,Castella 16,18,10,68,2.1984825,41.4050336,Barcelona
-P021,308800,Sant Pacià,4,,Sant Pacià 4,01,01,01,2.1680327,41.378124,Barcelona
-P022,250802,Peira,58,,Peira 58,31,08,46,2.1689824,41.4322917,Barcelona
-P023,209900,Meridiana,6,,Meridiana 6,18,10,66,2.1871682,41.3923718,Barcelona
-P024,289105,Rosselló,107,,Rosselló 107,29,02,09,2.1485065,41.3868141,Barcelona
-P025,701197,Ítaca,2,,Ítaca 2,39,01,02,2.1830894,41.3771706,Barcelona
-P026,205400,Mateu,11,,Mateu 11,12,06,31,2.1543232,41.404011,Barcelona
-P027,148704,Ciutat de Granada,162,,Ciutat de Granada 162,18,10,66,2.1912155,41.403746,Barcelona
-P028,109906,Energia,35,,Energia 35,38,03,13,2.1352529,41.3597134,Barcelona
-P029,320205,Santuari St Josep Muntanya,19,,Santuari St Josep Muntanya 19,24,06,30,2.1541825,41.4104078,Barcelona
-P030,289105,Rosselló,200,,Rosselló 200,08,02,07,2.1576508,41.3933577,Barcelona
+P001,291800,Sacedón,18,,Sacedón 18,32,07,37,2.1550492,41.4257742,Barcelona
+P002,191204,Mallorca,197,,Mallorca 197,36,02,08,2.1574963,41.3901609,Barcelona
+P003,051205,Buenos Aires,10,,Buenos Aires 10,29,02,08,2.1453891,41.3910711,Barcelona
+P004,269403,Puerto Príncipe,52,,Puerto Príncipe 52,27,09,62,2.1812796,41.4227727,Barcelona
+P005,206403,Gran de Gràcia,112,,Gran de Gràcia 112,12,06,31,2.1542186,41.4010408,Barcelona
+P006,030500,Badajoz,163,,Badajoz 163,18,10,66,2.190518,41.4022065,Barcelona
+P007,186703,Llull,28,,Llull 28,05,10,67,2.1907336,41.3925197,Barcelona
+P008,254803,Peu de la Creu,11,,Peu de la Creu 11,01,01,01,2.1674863,41.3814228,Barcelona
+P009,152905,Guinardó,213,,Guinardó 213,41,07,35,2.1769318,41.4215309,Barcelona
+P010,336806,Can Toda,40,,Can Toda 40,24,06,30,2.1564053,41.4149815,Barcelona
+P011,701881,Gretel Ammann Martínez,1,,Gretel Ammann Martínez 1,20,10,73,2.2068182,41.424538,Barcelona
+P012,033203,Baltasar Gracián,18,,Baltasar Gracián 18,16,08,52,2.1809302,41.4410082,Barcelona
+P013,039709,Berenguer de Palou,23,B,Berenguer de Palou 23 B,27,09,61,2.1916678,41.4232955,Barcelona
+P014,020303,Arc de Sant Agustí,3,,Arc de Sant Agustí 3,01,01,01,2.172284,41.3805211,Barcelona
+P015,090502,Còrsega,309,,Còrsega 309,08,02,07,2.1573288,41.3951521,Barcelona
+P016,143904,General Mitre,200,,General Mitre 200,06,05,27,2.144928,41.4054177,Barcelona
+P017,700744,Diagonal Mar,5,,Diagonal Mar 5,19,10,70,2.2143238,41.4110233,Barcelona
+P018,135509,Font de Canyelles,107,,Font de Canyelles 107,42,08,51,2.1742577,41.4411597,Barcelona
+P019,314905,Santa Engràcia,12,,Santa Engràcia 12,16,08,52,2.177201,41.439277,Barcelona
+P020,297001,Sant Antoni Maria Claret,295,,Sant Antoni Maria Claret 295,27,09,63,2.1846396,41.4190105,Barcelona
+P021,052004,Borriana,18,,Borriana 18,30,09,60,2.1912347,41.4304267,Barcelona
+P022,071600,Casp,102,,Casp 102,10,02,05,2.1774293,41.3942672,Barcelona
+P023,344702,Trèvol,10,K,Trèvol 10 K,32,07,36,2.1670018,41.4258245,Barcelona
+P024,295006,Samaniego,62,,Samaniego 62,35,07,38,2.1445351,41.422916,Barcelona
+P025,264308,Potosí,3,,Potosí 3,30,09,59,2.2004143,41.4430115,Barcelona
+P026,700121,Longitudinal 7,104,,Longitudinal 7 104,40,03,12,2.1187541,41.3281902,Barcelona
+P027,181200,Lucà,15,,Lucà 15,22,05,27,2.1385567,41.411182,Barcelona
+P028,277208,Regàs,13,,Regàs 13,06,05,26,2.1518726,41.3987274,Barcelona
+P029,226207,Navarro i Reverter,3,,Navarro i Reverter 3,17,05,22,2.1054868,41.4147709,Barcelona
+P030,003508,Aigües,199,,Aigües 199,17,05,22,2.118202,41.4136884,Barcelona
+P031,312706,Santa Amàlia,9,,Santa Amàlia 9,31,07,43,2.1642546,41.4303339,Barcelona
+P032,204907,Matanzas,62,,Matanzas 62,27,09,62,2.1824301,41.4241173,Barcelona
+P033,229409,Nou Pins,102,,Nou Pins 102,16,08,52,2.1835076,41.4446781,Barcelona
+P034,226400,Las Navas de Tolosa,391,,Las Navas de Tolosa 391,41,09,63,2.1815076,41.4191935,Barcelona
+P035,344101,Gràcia,295,,Gràcia 295,25,06,32,2.1652076,41.4061038,Barcelona
+P036,157909,Hospital,130,,Hospital 130,01,01,01,2.1669292000000002,41.3795674,Barcelona
+P037,125709,Finestrelles,19,,Finestrelles 19,34,04,21,2.103086,41.3895346,Barcelona
+P038,083303,Coll,53,,Coll 53,27,09,61,2.1883101,41.4245071,Barcelona
+P039,319104,Santa Pau,5,,Santa Pau 5,16,08,44,2.1788717,41.4282277,Barcelona
+P040,076603,Clos de Sant Francesc,30,,Clos de Sant Francesc 30,34,05,23,2.1214322,41.3985729,Barcelona
+P041,107300,Eduardo Conde,11,,Eduardo Conde 11,34,05,23,2.1215865,41.3922607,Barcelona
+P042,222206,Motors,191,,Motors 191,38,03,12,2.1497573,41.3526757,Barcelona
+P043,116800,Est,8,,Est 8,01,01,01,2.1736924,41.3772099,Barcelona
+P044,353805,Vallvidrera,64,,Vallvidrera 64,17,05,23,2.1112874,41.4093541,Barcelona
+P045,349706,Comte d'Urgell,276,,Comte d'Urgell 276,36,02,08,2.1465041,41.3914368,Barcelona
+P046,246394,Parc de la Budellera,6,,Parc de la Budellera 6,17,05,22,2.110826,41.4169756,Barcelona
+P047,151458,Guarderia,14,,Guarderia 14,17,05,23,2.1091334,41.4022876,Barcelona
+P048,048404,Brasil,24,E,Brasil 24 E,28,03,18,2.1304135,41.3769151,Barcelona
+P049,040901,Bernat Martorell,9,,Bernat Martorell 9,19,10,70,2.2123878,41.4186613,Barcelona
+P050,054804,Calàndries,21,,Calàndries 21,34,05,23,2.122663,41.3968444,Barcelona
+P051,312604,Santa Albina,44,B,Santa Albina 44 B,32,07,38,2.15059,41.4241224,Barcelona
+P052,115705,Esquirol,4,,Esquirol 4,03,01,04,2.1797252,41.3843529,Barcelona
+P053,241506,Palau-solità,9,B,Palau-solità 9 B,33,08,54,2.1854521,41.4560319,Barcelona
+P054,702002,25 de Novembre,5,,25 de Novembre 5,20,10,73,2.2060439,41.4236772,Barcelona
+P055,339509,Torre d'en Damians,21,,Torre d'en Damians 21,14,03,15,2.1432447,41.3768548,Barcelona
+P056,025103,August Font,22,,August Font 22,35,06,28,2.1334446,41.4193628,Barcelona
+P057,070108,Casafranca,62,,Casafranca 62,17,05,22,2.1088219,41.4163658,Barcelona
+P058,318000,Santa Perpètua,9,,Santa Perpètua 9,12,06,31,2.1519202,41.407697400000004,Barcelona
+P059,088001,Comtes de Bell-lloc,113,,Comtes de Bell-lloc 113,14,03,18,2.1368019,41.3811214,Barcelona
+P060,236506,Oristà,5,,Oristà 5,33,08,56,2.1843448,41.4632878,Barcelona
+P061,365407,Mare de Déu del Carmel,2,,Mare de Déu del Carmel 2,22,05,27,2.1406606,41.4116104,Barcelona
+P062,105905,Duero,50,,Duero 50,31,07,43,2.1643455,41.4293681,Barcelona
+P063,324104,Serrano,32,,Serrano 32,31,08,44,2.1728747,41.4287714,Barcelona
+P064,125902,Finlàndia,24,,Finlàndia 24,14,03,18,2.1352723,41.3746324,Barcelona
+P065,078405,Cienfuegos,11,,Cienfuegos 11,27,09,61,2.1844083,41.423957,Barcelona
+P066,365804,Mare de Déu de la Pau,10,,Mare de Déu de la Pau 10,22,05,25,2.1317452,41.4043897,Barcelona
+P067,179901,Lisboa,125,,Lisboa 125,32,07,37,2.1517949,41.4263379,Barcelona
+P068,037350,J. V. Foix,33,,J. V. Foix 33,34,05,23,2.1202001,41.3949996,Barcelona
+P069,701441,Parc Logístic,30,,Parc Logístic 30,40,03,12,2.126219,41.3410341,Barcelona
+P070,323203,Sepúlveda,182,,Sepúlveda 182,11,02,10,2.1629362,41.383388,Barcelona
+P071,351708,Pablo Iglesias,13,,Pablo Iglesias 13,16,08,52,2.1810416,41.4430702,Barcelona
+P072,320908,Sarrià a Vallvidrera,128,,Sarrià a Vallvidrera 128,17,05,23,2.1113964,41.4073316,Barcelona
+P073,166400,Japó,6,,Japó 6,16,08,52,2.1775235,41.4405053,Barcelona
+P074,003508,Aigües,81,,Aigües 81,17,05,22,2.1083024,41.4056465,Barcelona
+P075,013909,Amigó,23,,Amigó 23,21,05,26,2.1451233,41.3946861,Barcelona
+P076,349706,Comte d'Urgell,244,,Comte d'Urgell 244,36,02,08,2.1479659,41.3903294,Barcelona
+P077,105304,Dos de Maig,261,,Dos de Maig 261,13,02,06,2.1802629,41.408266,Barcelona
+P078,353656,Valls,9,,Valls 9,04,03,14,2.1480892,41.3708449,Barcelona
+P079,162400,Immaculada,34,,Immaculada 34,17,05,25,2.124612,41.4067222,Barcelona
+P080,701521,Port de Ningbo,11,,Port de Ningbo 11,39,03,12,2.1610845,41.3327181,Barcelona
+P081,301302,Sant Francesc Xavier,11,,Sant Francesc Xavier 11,16,08,52,2.1782913,41.441634,Barcelona
+P082,030602,Badal,27,,Badal 27,14,03,16,2.13406,41.3665146,Barcelona
+P083,133004,Francisco Giner,36,,Francisco Giner 36,12,06,31,2.1587996,41.3994932,Barcelona
+P084,181801,Lugo,33,,Lugo 33,32,07,37,2.1567424,41.4234256,Barcelona
+P085,318600,Santa Teresa,5,A,Santa Teresa 5 A,32,07,37,2.1573951,41.4245142,Barcelona
+P086,034308,Rambla,12,,Rambla 12,02,01,02,2.176414,41.3777077,Barcelona
+P087,301109,Palmeres,5,B,Palmeres 5 B,30,09,60,2.185929,41.4324074,Barcelona
+P088,170758,Josep Soldevila,41,C,Josep Soldevila 41 C,30,09,60,2.1945999,41.4328308,Barcelona
+P089,032109,Baldomer Girona,40,,Baldomer Girona 40,35,07,39,2.1347054,41.4280669,Barcelona
+P090,131600,Formentera,38,,Formentera 38,16,08,52,2.1848933,41.4441892,Barcelona
+P091,270107,Puigcerdà,62,,Puigcerdà 62,19,10,70,2.2137143,41.4122776,Barcelona
+P092,214300,Moles,29,,Moles 29,02,01,02,2.1726676,41.3874456,Barcelona
+P093,022400,Arenys,96,,Arenys 96,35,07,38,2.1467085,41.4230539,Barcelona
+P094,296202,Gran de Sant Andreu,459,,Gran de Sant Andreu 459,30,09,60,2.1880396,41.4422626,Barcelona
+P095,100901,Carrasco i Formiguera,20,,Carrasco i Formiguera 20,17,05,23,2.1221758,41.402326,Barcelona
+P096,234409,Olivé i Maristany,7,,Olivé i Maristany 7,05,10,68,2.2051679,41.4057309,Barcelona
+P097,099303,Desfar,9,,Desfar 9,16,08,44,2.1762726,41.4291396,Barcelona
+P098,700795,Foixarda,8,,Foixarda 8,38,03,11,2.1476103,41.3679188,Barcelona
+P099,143303,General Bassols,9,,General Bassols 9,05,10,67,2.1988421,41.3935854,Barcelona
+P100,234908,Olot,13,,Olot 13,24,06,30,2.1531078,41.4134771,Barcelona
+P1000,251000,Pelfort,14,,Pelfort 14,17,05,22,2.1001781,41.4132419,Barcelona
+P101,275701,Ratés,11,,Ratés 11,18,10,66,2.1890935,41.3990093,Barcelona
+P102,274505,Ramon Albó,47,,Ramon Albó 47,16,08,44,2.1770731,41.4264713,Barcelona
+P103,322754,Sena,5,,Sena 5,28,04,20,2.1168995,41.3776074,Barcelona
+P104,297001,Sant Antoni Maria Claret,211,,Sant Antoni Maria Claret 211,41,07,35,2.1792536,41.4150283,Barcelona
+P105,018505,Aragó,602,,Aragó 602,18,10,65,2.1876794,41.4089901,Barcelona
+P106,274301,Ramis,5,,Ramis 5,12,06,31,2.1612946,41.4025648,Barcelona
+P107,069700,Ca n'Oliva,88,,Ca n'Oliva 88,20,10,73,2.2023398,41.4259668,Barcelona
+P108,320908,Sarrià a Vallvidrera,103,,Sarrià a Vallvidrera 103,17,05,23,2.111944,41.4079809,Barcelona
+P109,078609,Cifuentes,8,,Cifuentes 8,32,07,37,2.1562558,41.4248634,Barcelona
+P110,334505,Teodor Roviralta,27,,Teodor Roviralta 27,22,05,25,2.1333358,41.4137196,Barcelona
+P111,138802,Galileu,184,,Galileu 184,28,04,19,2.1334031,41.3816076,Barcelona
+P112,297001,Sant Antoni Maria Claret,400,,Sant Antoni Maria Claret 400,41,10,64,2.1828771,41.4174537,Barcelona
+P113,076807,Sardenya,441,,Sardenya 441,25,06,32,2.166505,41.4084382,Barcelona
+P114,153158,Guineueta Vella,32,,Guineueta Vella 32,42,08,49,2.1641616,41.44356,Barcelona
+P115,008206,Alella,11,,Alella 11,16,08,45,2.1804682,41.4313848,Barcelona
+P116,148602,Gran Vista,158,,Gran Vista 158,32,07,37,2.1574582,41.4188558,Barcelona
+P117,235740,Orellana,13,,Orellana 13,17,05,22,2.0961289,41.4287894,Barcelona
+P118,151458,Guarderia,12,,Guarderia 12,17,05,23,2.1091334,41.4022876,Barcelona
+P119,701334,Fernando Pessoa,33,,Fernando Pessoa 33,30,09,60,2.19293,41.4416239,Barcelona
+P120,022615,Castell d'Argençola,74,,Castell d'Argençola 74,33,08,54,2.1724183,41.4524494,Barcelona
+P121,128106,Fluvià,64,,Fluvià 64,19,10,69,2.2071037,41.4070377,Barcelona
+P122,356009,Venècia,37,,Venècia 37,31,07,43,2.1548731,41.4353151,Barcelona
+P123,023403,Aribau,68,,Aribau 68,11,02,08,2.1588837,41.3888748,Barcelona
+P124,195103,Mare Eterna,35,,Mare Eterna 35,30,09,59,2.2031929,41.4347618,Barcelona
+P125,156509,Hondures,27,,Hondures 27,27,09,61,2.1902361,41.419441,Barcelona
+P126,185507,Llobet i Vall-llosera,38,,Llobet i Vall-llosera 38,32,07,35,2.1709597,41.4225741,Barcelona
+P127,148704,Ciutat de Granada,79,,Ciutat de Granada 79,05,10,68,2.1962589,41.3996025,Barcelona
+P128,102102,Doctor Giné i Partagàs,66,,Doctor Giné i Partagàs 66,03,01,03,2.1910507,41.3793656,Barcelona
+P129,037601,Béjar,58,,Béjar 58,14,03,15,2.1446485,41.3779185,Barcelona
+P130,305100,Sant Joan,73,,Sant Joan 73,09,02,07,2.1714706,41.397639,Barcelona
+P131,326904,Sol,13,,Sol 13,12,06,31,2.1566607,41.4018904,Barcelona
+P132,279600,República Argentina,22,,República Argentina 22,23,06,28,2.1478158,41.4080046,Barcelona
+P133,114509,Espasa,6,,Espasa 6,34,05,23,2.1144311,41.3966386,Barcelona
+P134,340406,Torrent de les Flors,58,,Torrent de les Flors 58,24,06,31,2.1603096,41.4061785,Barcelona
+P135,062507,Capità Arenas,35,,Capità Arenas 35,34,05,23,2.1252649,41.3918408,Barcelona
+P136,261004,Poeta Cabanyes,32,,Poeta Cabanyes 32,04,03,11,2.1651889,41.3736341,Barcelona
+P137,270901,Pujades,95,,Pujades 95,05,10,68,2.1955766,41.3979392,Barcelona
+P138,131100,Foradada,54,,Foradada 54,33,09,57,2.19158,41.4519726,Barcelona
+P139,014821,Anna Rúbies,5,,Anna Rúbies 5,17,05,22,2.0880546,41.4225887,Barcelona
+P140,271904,Putxet,30,,Putxet 30,23,05,27,2.1432792,41.4057113,Barcelona
+P141,249600,Pere Blai,40,,Pere Blai 40,19,10,70,2.2141562,41.4192812,Barcelona
+P142,305507,Sant Joan de Malta,56,,Sant Joan de Malta 56,18,10,71,2.1941172,41.4074587,Barcelona
+P143,700128,Longitudinal 6,113,,Longitudinal 6 113,40,03,12,2.1129335,41.329432,Barcelona
+P144,261004,Poeta Cabanyes,26,,Poeta Cabanyes 26,04,03,11,2.1653025,41.3738044,Barcelona
+P145,238400,Padilla,359,,Padilla 359,25,07,33,2.1704262,41.4106998,Barcelona
+P146,183603,Llacuna,98,,Llacuna 98,18,10,68,2.1966333,41.4029998,Barcelona
+P147,067307,Carme,52,,Carme 52,01,01,01,2.1682591,41.381342,Barcelona
+P148,140203,Drassanes,24,,Drassanes 24,01,01,01,2.1727878,41.3769398,Barcelona
+P149,701491,Transversal 11,3,,Transversal 11 3,40,03,12,2.1149363,41.3289067,Barcelona
+P150,308505,Sant Pau,103,,Sant Pau 103,01,01,01,2.1686577,41.3757904,Barcelona
+P151,127409,Flors,14,,Flors 14,01,01,01,2.1678315,41.375942,Barcelona
+P152,176903,Safareigs,22,,Safareigs 22,03,01,03,2.1891178,41.380926,Barcelona
+P153,274505,Ramon Albó,38,,Ramon Albó 38,27,09,62,2.1774549,41.4253362,Barcelona
+P154,194406,Maragall,146,,Maragall 146,27,09,62,2.1785835,41.4229619,Barcelona
+P155,198804,Paral·lel,25,,Paral·lel 25,04,03,11,2.173555,41.3745593,Barcelona
+P156,071304,Jean C. N. Forestier,15,,Jean C. N. Forestier 15,38,03,11,2.1531242,41.3696789,Barcelona
+P157,277106,Redemptor,4,,Redemptor 4,24,07,33,2.1627596,41.4133071,Barcelona
+P158,369306,Saragossa,15,,Saragossa 15,06,05,27,2.150569,41.4010599,Barcelona
+P159,173905,Jocs Florals,96,,Jocs Florals 96,14,03,18,2.1353409,41.3725901,Barcelona
+P160,076807,Sardenya,516,,Sardenya 516,24,07,33,2.1632286,41.4114117,Barcelona
+P161,201206,Martí i Alsina,20,,Martí i Alsina 20,31,07,43,2.1609382,41.4322553,Barcelona
+P162,700653,Josep Solé i Barberà,8,,Josep Solé i Barberà 8,42,08,50,2.1735404,41.4451381,Barcelona
+P163,296100,Sant Alexandre,55,,Sant Alexandre 55,31,07,43,2.1637212,41.4290649,Barcelona
+P164,153307,Guitert,2,,Guitert 2,03,01,03,2.190207,41.3800824,Barcelona
+P165,148602,Gran Vista,93,,Gran Vista 93,32,07,37,2.1601493,41.4199484,Barcelona
+P166,350308,València,225,,València 225,07,02,07,2.1610708,41.3911457,Barcelona
+P167,181506,Puig Aguilar,6,,Puig Aguilar 6,34,04,21,2.1041722,41.3885181,Barcelona
+P168,113007,Escoles Pies,42,,Escoles Pies 42,17,05,24,2.1322073,41.3993044,Barcelona
+P169,173009,Joan de Peguera,18,,Joan de Peguera 18,26,10,64,2.1816073,41.4126985,Barcelona
+P170,266405,Prim,127,,Prim 127,20,10,73,2.2071999,41.4198172,Barcelona
+P171,147508,Gomis,18,,Gomis 18,23,06,28,2.1426927,41.4118902,Barcelona
+P172,033305,Baluard,15,,Baluard 15,03,01,03,2.1886294,41.381004,Barcelona
+P173,302509,Sant Genís a Horta,64,,Sant Genís a Horta 64,35,07,41,2.1506441,41.4292134,Barcelona
+P174,241200,Palamós,87,,Palamós 87,33,08,53,2.1872776,41.4525224,Barcelona
+P175,080101,Ciutat d'Asunción,78,,Ciutat d'Asunción 78,30,09,58,2.1987213,41.4462257,Barcelona
+P176,343903,Corts,291,,Corts 291,14,04,19,2.1347624,41.3867784,Barcelona
+P177,087009,Comte Borrell,311,,Comte Borrell 311,29,02,09,2.1457118,41.3899258,Barcelona
+P178,334753,Mare de Déu de Montserrat,66,,Mare de Déu de Montserrat 66,20,09,59,2.2058462,41.4306714,Barcelona
+P179,340304,Torrelles,11,,Torrelles 11,33,08,54,2.1796283,41.4569521,Barcelona
+P180,020100,Volta de la Perdiu,5,,Volta de la Perdiu 5,03,01,04,2.1769675,41.3864576,Barcelona
+P181,101201,Doctor Bové,142,,Doctor Bové 142,32,07,37,2.1596185,41.420394,Barcelona
+P182,122303,Feliu i Codina,52,,Feliu i Codina 52,31,07,43,2.1619379,41.434484,Barcelona
+P183,340701,Torrent de Perera,28,,Torrent de Perera 28,33,09,57,2.1915415,41.4547644,Barcelona
+P184,113404,Escultor Ordóñez,87,,Escultor Ordóñez 87,16,08,45,2.1758016,41.4350288,Barcelona
+P185,042204,Bigai,7,,Bigai 7,22,05,25,2.1328013,41.4052199,Barcelona
+P186,118500,Eusebi Planas,16,,Eusebi Planas 16,14,03,18,2.1377514,41.3766983,Barcelona
+P187,349808,Urrutia,17,,Urrutia 17,42,08,47,2.1649172,41.4362205,Barcelona
+P188,103502,Doctor Roux,32,,Doctor Roux 32,17,05,24,2.131631,41.3963317,Barcelona
+P189,003508,Aigües,162,B,Aigües 162 B,17,05,23,2.1102491,41.4123766,Barcelona
+P190,206505,Major de Sarrià,39,,Major de Sarrià 39,17,05,23,2.1235216,41.3971785,Barcelona
+P191,263203,Portadores,2,,Portadores 2,03,01,04,2.1817406,41.3824786,Barcelona
+P192,003701,Agudes,58,A,Agudes 58 A,33,08,55,2.1786291,41.4632474,Barcelona
+P193,313108,Santa Carolina,46,,Santa Carolina 46,25,07,33,2.1711424,41.4115858,Barcelona
+P194,262200,Pons i Gallarza,83,,Pons i Gallarza 83,30,09,60,2.1858593,41.4354823,Barcelona
+P195,260340,Sant Miquel,20,,Sant Miquel 20,03,01,03,2.1916833,41.3769866,Barcelona
+P196,701525,Port de Miami,13,,Port de Miami 13,39,03,12,2.1587093,41.3333777,Barcelona
+P197,303603,Sant Jaume,16,,Sant Jaume 16,35,07,42,2.1519277,41.4273719,Barcelona
+P198,700090,Lluís Pericot,10,,Lluís Pericot 10,34,04,21,2.1237111,41.3887721,Barcelona
+P199,221000,Móra la Nova,21,,Móra la Nova 21,23,06,29,2.1506908,41.419244,Barcelona
+P200,700682,Fonolleda,11,,Fonolleda 11,17,05,22,2.1002138,41.4127261,Barcelona
+P201,365702,Mare de Déu de Montserrat,58,,Mare de Déu de Montserrat 58,24,07,33,2.1639152,41.4144774,Barcelona
+P202,332204,Tavern,26,,Tavern 26,21,05,26,2.1447652,41.3987054,Barcelona
+P203,367504,Doctor Trueta,79,,Doctor Trueta 79,05,10,67,2.1957998,41.393011,Barcelona
+P204,118306,Europa,10,,Europa 10,28,04,19,2.1284853,41.3866338,Barcelona
+P205,076807,Sardenya,430,,Sardenya 430,25,07,33,2.1669049,41.40841,Barcelona
+P206,097807,Dante Alighieri,73,B,Dante Alighieri 73 B,32,07,43,2.1580799,41.4276241,Barcelona
+P207,700669,Moscou,28,,Moscou 28,05,10,67,2.1941306,41.3901005,Barcelona
+P208,315500,Santa Eulàlia,16,,Santa Eulàlia 16,17,05,23,2.1153712,41.4039778,Barcelona
+P209,011302,Alonso Cano,14,,Alonso Cano 14,42,08,51,2.1733793,41.4416294,Barcelona
+P210,177906,Lleó XIII,11,I,Lleó XIII 11 I,22,05,25,2.1370656,41.4113822,Barcelona
+P211,056005,Callao,15,,Callao 15,14,03,15,2.1429405,41.3761869,Barcelona
+P212,286300,Rogent,70,,Rogent 70,26,10,64,2.1837101,41.4099907,Barcelona
+P213,195409,Maresme,177,,Maresme 177,20,10,73,2.206622,41.4190516,Barcelona
+P214,152905,Guinardó,247,,Guinardó 247,41,07,35,2.177242,41.4231714,Barcelona
+P215,185700,Llobregós,39,,Llobregós 39,32,07,36,2.1605149,41.4264372,Barcelona
+P216,196106,Maria Auxiliadora,22,,Maria Auxiliadora 22,17,05,24,2.1289773,41.3949798,Barcelona
+P217,141501,Garrofers,67,,Garrofers 67,16,08,45,2.1766145,41.4381065,Barcelona
+P218,111351,Trèmol,16,,Trèmol 16,17,05,22,2.0951162,41.4318376,Barcelona
+P219,024100,Harmonia,25,,Harmonia 25,35,07,40,2.1428105,41.4338946,Barcelona
+P220,289105,Rosselló,534,,Rosselló 534,26,10,64,2.1807891,41.410662,Barcelona
+P221,115603,Espronceda,331,,Espronceda 331,27,09,63,2.1906714,41.4157158,Barcelona
+P222,210706,Mig del Turó,30,,Mig del Turó 30,41,07,35,2.1722791,41.4196196,Barcelona
+P223,701999,"Paronas, Francesc Comas",1,,"Paronas, Francesc Comas 1",14,03,16,2.1349848,41.3694665,Barcelona
+P224,239606,Pare Pérez del Pulgar,87,,Pare Pérez del Pulgar 87,33,09,57,2.193255,41.4539004,Barcelona
+P225,115603,Espronceda,243,,Espronceda 243,18,10,65,2.196052,41.4116662,Barcelona
+P226,072307,Castellar,1,,Castellar 1,35,07,43,2.1485379,41.4403835,Barcelona
+P227,133300,Francesc Tàrrega,38,,Francesc Tàrrega 38,27,09,62,2.1804693,41.4233008,Barcelona
+P228,188458,Amarant,5,,Amarant 5,17,05,22,2.0970076,41.4254701,Barcelona
+P229,323203,Sepúlveda,102,,Sepúlveda 102,15,02,10,2.1579388,41.3796305,Barcelona
+P230,307900,Sant Miquel,4,,Sant Miquel 4,02,01,02,2.1776062,41.3818564,Barcelona
+P231,309508,Sant Pere d'Abanto,19,,Sant Pere d'Abanto 19,14,03,15,2.1428648,41.3717739,Barcelona
+P232,333900,Tenor Masini,69,,Tenor Masini 69,28,03,18,2.1315284,41.3779532,Barcelona
+P233,296257,Sant Andreu,69,,Sant Andreu 69,30,09,60,2.1869595,41.4341534,Barcelona
+P234,097807,Dante Alighieri,141,,Dante Alighieri 141,32,07,37,2.1544424,41.4260001,Barcelona
+P235,701486,Transversal 6,22,,Transversal 6 22,40,03,12,2.1135941,41.3334562,Barcelona
+P236,700664,Arquitecte Sert,30,,Arquitecte Sert 30,05,10,67,2.1972372,41.3924693,Barcelona
+P237,338506,Tordera,19,,Tordera 19,12,06,31,2.1606537,41.401009,Barcelona
+P238,202050,Mas Guimbau,42,,Mas Guimbau 42,17,05,22,2.090552,41.4252213,Barcelona
+P239,258702,Pizarro,2,,Pizarro 2,03,01,03,2.1879966,41.3822781,Barcelona
+P240,120807,Favència,56,,Favència 56,42,08,48,2.1650761,41.440033,Barcelona
+P241,363809,Villarroel,253,I,Villarroel 253 I,36,02,08,2.1473319,41.3918057,Barcelona
+P242,164609,Jadraque,3,,Jadraque 3,32,07,37,2.1550254,41.4251186,Barcelona
+P243,311500,Sant Vicenç,8,,Sant Vicenç 8,01,01,01,2.1653918,41.3807857,Barcelona
+P244,213908,Mistral,63,,Mistral 63,15,02,10,2.1546451,41.3759031,Barcelona
+P245,368802,Xuclà,1,,Xuclà 1,01,01,01,2.1709431,41.382957,Barcelona
+P246,010106,Almassora,10,,Almassora 10,33,09,57,2.1899609,41.4516546,Barcelona
+P247,242906,Pallars,109,,Pallars 109,18,10,66,2.1911385,41.3963826,Barcelona
+P248,111351,Trèmol,15,I,Trèmol 15 I,17,05,22,2.0946376,41.4317358,Barcelona
+P249,081002,Claramunt,45,,Claramunt 45,30,09,59,2.206451,41.4370871,Barcelona
+P250,282650,Rio de Janeiro,135,,Rio de Janeiro 135,16,08,52,2.1855173,41.442825,Barcelona
+P251,700654,Litoral,65,,Litoral 65,05,10,68,2.2082033,41.3966999,Barcelona
+P252,314905,Santa Engràcia,119,,Santa Engràcia 119,16,08,52,2.1798979,41.4422865,Barcelona
+P253,148409,Sant Cugat,62,,Sant Cugat 62,35,07,39,2.1381316,41.4208667,Barcelona
+P254,224700,Musitu,15,,Musitu 15,23,05,27,2.1403543,41.4059106,Barcelona
+P255,144601,Diagonal,557,,Diagonal 557,29,04,19,2.1349192,41.3897987,Barcelona
+P256,243400,Panamà,12,,Panamà 12,34,04,21,2.1079836,41.395779,Barcelona
+P257,202504,Mascaró,23,,Mascaró 23,32,07,35,2.1748665,41.4243209,Barcelona
+P258,082504,Colomer,4,,Colomer 4,05,10,68,2.2036947,41.4030391,Barcelona
+P259,082107,Còdols,14,B,Còdols 14 B,02,01,02,2.1781008,41.3796518,Barcelona
+P260,360301,Vidriol,4,,Vidriol 4,14,03,15,2.1458079,41.3745233,Barcelona
+P261,189406,Magdalenes,19,,Magdalenes 19,02,01,02,2.1745391,41.3862812,Barcelona
+P262,329902,Tamarit,118,,Tamarit 118,15,02,10,2.158988,41.377025,Barcelona
+P263,268003,Provença,393,,Provença 393,25,02,06,2.1716426,41.4025101,Barcelona
+P264,361009,Vila i Vilà,42,,Vila i Vilà 42,04,03,11,2.1707881,41.3737104,Barcelona
+P265,346300,Trinquet,2,,Trinquet 2,34,05,23,2.1209191,41.3956322,Barcelona
+P266,348204,Turó de la Rovira,27,,Turó de la Rovira 27,32,07,37,2.1605901,41.4193662,Barcelona
+P267,206356,Major de Can Caralleu,21,,Major de Can Caralleu 21,17,05,23,2.1096484,41.4025373,Barcelona
+P268,282650,Rio de Janeiro,58,,Rio de Janeiro 58,16,08,45,2.1804344,41.4364296,Barcelona
+P269,130607,Fontanet,7,,Fontanet 7,32,07,43,2.1563077,41.4326874,Barcelona
+P270,021805,Ardèvol,14,,Ardèvol 14,30,09,59,2.2055926,41.4373908,Barcelona
+P271,111704,Escòcia,123,,Escòcia 123,16,08,44,2.1776895,41.428581,Barcelona
+P272,314406,Santa Creu Olorda a Sarrià,216,,Santa Creu Olorda a Sarrià 216,17,05,22,2.0821483,41.4093526,Barcelona
+P273,317903,Santa Otília,9,B,Santa Otília 9 B,32,07,36,2.160627,41.4228407,Barcelona
+P274,011903,Alt de Gironella,51,,Alt de Gironella 51,17,05,24,2.1321682,41.3962432,Barcelona
+P275,268003,Provença,194,,Provença 194,36,02,08,2.154612,41.3894163,Barcelona
+P276,293601,Sales i Ferré,20,,Sales i Ferré 20,41,07,35,2.1733674,41.4196865,Barcelona
+P277,286300,Rogent,94,B,Rogent 94 B,26,10,64,2.1827864,41.4109965,Barcelona
+P278,701362,Ponts de La Maquinista,3,,Ponts de La Maquinista 3,30,09,59,2.1980665,41.4407436,Barcelona
+P279,286402,Roger,13,,Roger 13,28,03,17,2.1263025,41.3766874,Barcelona
+P280,169409,Corts Catalanes,781,,Corts Catalanes 781,13,02,05,2.1849921,41.4023094,Barcelona
+P281,092938,Costa Brava,34,,Costa Brava 34,30,09,59,2.2018604,41.4379893,Barcelona
+P282,145105,Getsemaní,2,,Getsemaní 2,35,07,39,2.1397488,41.4248805,Barcelona
+P283,262200,Pons i Gallarza,32,,Pons i Gallarza 32,30,09,60,2.1877681,41.4355074,Barcelona
+P284,148602,Gran Vista,11,,Gran Vista 11,32,07,37,2.1642906,41.4201273,Barcelona
+P285,318906,Santander,134,,Santander 134,30,09,59,2.208481,41.4349306,Barcelona
+P286,007258,Martí i Franquès,23,,Martí i Franquès 23,28,04,20,2.1197216,41.3814723,Barcelona
+P287,190100,Maladeta,44,,Maladeta 44,16,08,45,2.1754667,41.4330574,Barcelona
+P288,012305,Alta de les Roquetes,228,,Alta de les Roquetes 228,33,08,50,2.1678846,41.448495,Barcelona
+P289,076807,Sardenya,119,,Sardenya 119,13,02,05,2.1831432,41.3958359,Barcelona
+P290,111103,Ercilla,49,,Ercilla 49,41,07,35,2.1717484,41.4207544,Barcelona
+P291,322903,Senillosa,1,,Senillosa 1,34,05,23,2.1251105,41.3956575,Barcelona
+P292,296508,Sant Antoni,17,,Sant Antoni 17,11,02,10,2.1631718,41.3806836,Barcelona
+P293,064604,Cardedeu,6,,Cardedeu 6,23,06,28,2.1446567,41.4151276,Barcelona
+P294,240900,Palafolls,49,,Palafolls 49,17,05,23,2.114258,41.4109032,Barcelona
+P295,073900,Castillejos,223,,Castillejos 223,13,02,06,2.1815383,41.4039108,Barcelona
+P296,031707,Sant Pere Més Baix,42,,Sant Pere Més Baix 42,03,01,04,2.1777591,41.3874291,Barcelona
+P297,023200,Argullós,87,,Argullós 87,16,08,52,2.1813242,41.4417755,Barcelona
+P298,120909,Alexandre Galí,3,,Alexandre Galí 3,27,09,62,2.1812228,41.4239782,Barcelona
+P299,268808,Portal de l'Àngel,24,,Portal de l'Àngel 24,02,01,02,2.1728671,41.3859101,Barcelona
+P300,157308,Horta a Cerdanyola,157,,Horta a Cerdanyola 157,35,07,43,2.1433509,41.4466129,Barcelona
+P301,342503,Treball,75,,Treball 75,19,10,71,2.2087086,41.4106563,Barcelona
+P302,044403,Bolívia,75,,Bolívia 75,18,10,66,2.1919454,41.4036959,Barcelona
+P303,228803,Nogués,42,,Nogués 42,25,06,32,2.1658281,41.408479,Barcelona
+P304,354502,Varsòvia,5,,Varsòvia 5,41,07,35,2.1765841,41.4238594,Barcelona
+P305,349808,Urrutia,1,,Urrutia 1,42,08,47,2.1635801,41.436521,Barcelona
+P306,078802,Cisell,618,,Cisell 618,38,03,12,2.1429999,41.3530247,Barcelona
+P307,356905,Verdum,53,,Verdum 53,42,08,48,2.1731462,41.4369691,Barcelona
+P308,294874,Salvat Papasseit,12,,Salvat Papasseit 12,03,01,03,2.1914168,41.3818157,Barcelona
+P309,214605,Molí,41,,Molí 41,16,08,52,2.1802609,41.4435341,Barcelona
+P310,032404,Baliarda,70,,Baliarda 70,30,09,60,2.1864683,41.4370116,Barcelona
+P311,062700,Bosch i Gimpera,18,,Bosch i Gimpera 18,34,05,23,2.1184487,41.3948717,Barcelona
+P312,191204,Mallorca,662,,Mallorca 662,27,10,65,2.1898654,41.4141895,Barcelona
+P313,050905,Ventura Plaja,30,,Ventura Plaja 30,28,03,17,2.1259747,41.3745582,Barcelona
+P314,001808,Acer,7,,Acer 7,38,03,12,2.1388318,41.3495225,Barcelona
+P315,331507,Tarragona,82,,Tarragona 82,15,02,09,2.1458618,41.3783611,Barcelona
+P316,015201,Andrade,184,,Andrade 184,20,10,72,2.2033705,41.4175115,Barcelona
+P317,116300,Estadella,17,,Estadella 17,30,09,59,2.1956066,41.43377,Barcelona
+P318,347948,Turó de l'Alzina,16,,Turó de l'Alzina 16,17,05,22,2.0838405,41.4253593,Barcelona
+P319,132806,Francesc Alegre,31,I,Francesc Alegre 31 I,24,07,34,2.1650278,41.4168281,Barcelona
+P320,137800,Fusteria,12,,Fusteria 12,02,01,02,2.1810632,41.3812379,Barcelona
+P321,089004,Consell de Cent,613,,Consell de Cent 613,26,10,65,2.1856506000000002,41.4062786,Barcelona
+P322,065200,Cardenal Reig,44,,Cardenal Reig 44,28,04,20,2.1182407,41.3788149,Barcelona
+P323,004001,Agullana,11,,Agullana 11,31,08,47,2.167943,41.4348002,Barcelona
+P324,078700,Cinca,3,,Cinca 3,30,09,60,2.1919779,41.4354673,Barcelona
+P325,290308,Rubén Darío,30,,Rubén Darío 30,30,09,60,2.18829,41.4342046,Barcelona
+P326,209900,Meridiana,155,,Meridiana 155,26,10,64,2.1864655,41.4121077,Barcelona
+P327,260500,Plom,2,,Plom 2,38,03,12,2.1360372,41.3517076,Barcelona
+P328,286504,Roger de Flor,138,,Roger de Flor 138,13,02,07,2.1759336,41.3964478,Barcelona
+P329,086902,Nou de la Rambla,114,,Nou de la Rambla 114,04,03,11,2.1692813,41.3743751,Barcelona
+P330,255602,Pineda,161,,Pineda 161,33,08,56,2.1848403,41.4666448,Barcelona
+P331,086108,Concepción Arenal,252,,Concepción Arenal 252,30,09,60,2.1844931,41.4317471,Barcelona
+P332,131600,Formentera,2,C,Formentera 2 C,16,08,52,2.1842622,41.4423386,Barcelona
+P333,224802,Nació,5,,Nació 5,26,10,64,2.1862523,41.4124394,Barcelona
+P334,700122,Longitudinal 5,53,,Longitudinal 5 53,40,03,12,2.1193951,41.3309113,Barcelona
+P335,213307,Miramar,12,,Miramar 12,38,03,11,2.161579,41.3686439,Barcelona
+P336,186102,Llorens i Barba,47,,Llorens i Barba 47,25,07,33,2.1704883,41.4121374,Barcelona
+P337,033509,Ballester,54,B,Ballester 54 B,23,05,27,2.1473238,41.4080814,Barcelona
+P338,701609,Willy Brandt,10,,Willy Brandt 10,19,10,69,2.2180256,41.4093313,Barcelona
+P339,169409,Corts Catalanes,308,,Corts Catalanes 308,04,03,14,2.1464701,41.3727003,Barcelona
+P340,157909,Hospital,132,,Hospital 132,01,01,01,2.1668637,41.3795616,Barcelona
+P341,040300,Berlín,69,,Berlín 69,29,04,19,2.1397344,41.3837445,Barcelona
+P342,169409,Corts Catalanes,338,,Corts Catalanes 338,04,03,11,2.1477924,41.3736997,Barcelona
+P343,700662,Salvador Espriu,83,,Salvador Espriu 83,05,10,67,2.2005918,41.3918411,Barcelona
+P344,365702,Mare de Déu de Montserrat,242,,Mare de Déu de Montserrat 242,41,07,35,2.1748103,41.4223366,Barcelona
+P345,303705,Sant Jaume,2,,Sant Jaume 2,02,01,02,2.1769151,41.3823272,Barcelona
+P346,360505,Vent,36,,Vent 36,31,07,43,2.1614597,41.4321017,Barcelona
+P347,210207,Hostal de Sant Antoni,6,,Hostal de Sant Antoni 6,03,01,04,2.181874,41.3858006,Barcelona
+P348,174205,Julià,6,,Julià 6,04,03,11,2.1612641,41.3701275,Barcelona
+P349,119003,Fabra i Puig,253,,Fabra i Puig 253,31,08,44,2.1725147,41.4302201,Barcelona
+P350,352507,Vall d'Hebron,15,,Vall d'Hebron 15,35,06,28,2.1365623,41.4162332,Barcelona
+P351,028305,Ausiàs Marc,27,,Ausiàs Marc 27,10,02,07,2.1751874,41.3911649,Barcelona
+P352,114203,Esparreguera,1,,Esparreguera 1,12,06,31,2.1568445,41.3983567,Barcelona
+P353,131600,Formentera,47,,Formentera 47,16,08,52,2.1848591,41.4444503,Barcelona
+P354,182509,Lluís Dalmau,40,,Lluís Dalmau 40,19,10,70,2.212334,41.4187982,Barcelona
+P355,265300,Prada,2,,Prada 2,19,10,70,2.2119841,41.4193611,Barcelona
+P356,044709,Bonanova,67,,Bonanova 67,17,05,24,2.1268398,41.4028167,Barcelona
+P357,349105,Universal,27,,Universal 27,31,07,43,2.1620939,41.4371473,Barcelona
+P358,109101,Enamorats,128,B,Enamorats 128 B,26,10,64,2.1843634,41.4076558,Barcelona
+P359,077107,Turó de la Trinitat,92,,Turó de la Trinitat 92,33,09,57,2.191507,41.4528764,Barcelona
+P360,128208,Foc Follet,78,,Foc Follet 78,30,09,59,2.2054433,41.4344731,Barcelona
+P361,096407,Xile,42,,Xile 42,28,04,20,2.1133635,41.3788629,Barcelona
+P362,068707,Carroç,16,,Carroç 16,17,05,23,2.1077727,41.4083519,Barcelona
+P363,134404,Freixa,54,,Freixa 54,21,05,26,2.1399906,41.3992384,Barcelona
+P364,089004,Consell de Cent,254,,Consell de Cent 254,11,02,08,2.161084,41.3874819,Barcelona
+P365,148409,Sant Cugat,337,,Sant Cugat 337,35,07,39,2.1312024,41.4315507,Barcelona
+P366,201603,Onze de Setembre,6,,Onze de Setembre 6,30,09,60,2.1945972,41.4301384,Barcelona
+P367,267000,Riera de Cassoles,7,,Riera de Cassoles 7,12,05,27,2.1509735,41.4015465,Barcelona
+P368,239209,Pare Laínez,41,,Pare Laínez 41,25,06,32,2.1659057,41.407387,Barcelona
+P369,298401,Sant Cebrià,110,I,Sant Cebrià 110 I,35,07,40,2.1370025,41.4371734,Barcelona
+P370,222705,Mozart,14,,Mozart 14,12,06,31,2.1583931,41.3992752,Barcelona
+P371,340009,Torre Vélez,6,,Torre Vélez 6,41,07,35,2.1775422,41.4160966,Barcelona
+P372,177101,Laietana,24,B,Laietana 24 B,03,01,04,2.1783244,41.3844124,Barcelona
+P373,036201,Bassols,15,,Bassols 15,26,10,64,2.1839134,41.4090214,Barcelona
+P374,073900,Castillejos,423,,Castillejos 423,24,07,33,2.1690558,41.4134134,Barcelona
+P375,356803,Verdi,179,,Verdi 179,12,06,31,2.1528357,41.407867,Barcelona
+P376,073900,Castillejos,156,,Castillejos 156,13,02,05,2.1856587,41.4010409,Barcelona
+P377,287201,Roma,128,,Roma 128,15,02,09,2.1541815,41.3849698,Barcelona
+P378,203904,Massens,77,B,Massens 77 B,24,06,31,2.1556572,41.4091748,Barcelona
+P379,226400,Las Navas de Tolosa,276,,Las Navas de Tolosa 276,27,09,63,2.1872528,41.4151585,Barcelona
+P380,282004,Riells,53,,Riells 53,31,08,47,2.1674247,41.434718,Barcelona
+P381,285807,Rocafort,107,,Rocafort 107,15,02,09,2.1524184,41.3798231,Barcelona
+P382,701311,Isadora Duncan,67,,Isadora Duncan 67,35,07,41,2.1464705,41.4286542,Barcelona
+P383,206505,Major de Sarrià,44,,Major de Sarrià 44,17,05,23,2.1236189,41.3972829,Barcelona
+P384,128106,Fluvià,192,B,Fluvià 192 B,20,10,72,2.1986184,41.4134994,Barcelona
+P385,003701,Agudes,10,,Agudes 10,33,08,55,2.1762903,41.4616797,Barcelona
+P386,332000,Taulat,5,S,Taulat 5 S,05,10,68,2.200795,41.3958756,Barcelona
+P387,305100,Sant Joan,191,,Sant Joan 191,37,06,32,2.1633102,41.4038056,Barcelona
+P388,197302,Marina,73,,Marina 73,05,10,66,2.1896028,41.3924168,Barcelona
+P389,109804,Alzinar,18,B,Alzinar 18 B,33,08,56,2.1828262,41.4619607,Barcelona
+P390,157308,Horta a Cerdanyola,156,,Horta a Cerdanyola 156,35,07,43,2.1410158,41.4471505,Barcelona
+P391,140101,García-Mariño,2,,García-Mariño 2,22,05,25,2.1358033,41.4124157,Barcelona
+P392,180401,Lope de Vega,139,,Lope de Vega 139,05,10,68,2.2013972,41.4059206,Barcelona
+P393,202297,Solé i Pla,26,,Solé i Pla 26,17,05,22,2.0893508,41.426289,Barcelona
+P394,243909,Pantà de Tremp,24,,Pantà de Tremp 24,32,07,37,2.1547234,41.4252683,Barcelona
+P395,004409,Aiguablava,66,,Aiguablava 66,33,08,53,2.1861933,41.4509774,Barcelona
+P396,348306,Turull,26,,Turull 26,23,06,28,2.1481797,41.4145188,Barcelona
+P397,700662,Salvador Espriu,85,,Salvador Espriu 85,05,10,67,2.2005918,41.3918411,Barcelona
+P398,057904,Campo Florido,2,,Campo Florido 2,27,09,62,2.1831272,41.4214007,Barcelona
+P399,262302,Pons i Serra,4,,Pons i Serra 4,34,05,23,2.1155989,41.3975135,Barcelona
+P400,347948,Turó de l'Alzina,22,,Turó de l'Alzina 22,17,05,22,2.0838405,41.4253593,Barcelona
+P401,113801,Espaseria,7,,Espaseria 7,03,01,04,2.1823405,41.3833282,Barcelona
+P402,065607,Carders,34,,Carders 34,03,01,04,2.1804087,41.3870001,Barcelona
+P403,294105,Salses,78,,Salses 78,31,07,43,2.1567986,41.4347587,Barcelona
+P404,321401,Scala Dei,33,,Scala Dei 33,35,07,43,2.1555537,41.4401496,Barcelona
+P405,329108,Súria,9,,Súria 9,14,03,16,2.1337672,41.3700151,Barcelona
+P406,269902,Puig de Jorba,31,B,Puig de Jorba 31 B,33,08,56,2.1804423,41.4662228,Barcelona
+P407,097807,Dante Alighieri,177,,Dante Alighieri 177,32,07,37,2.1525282,41.4249875,Barcelona
+P408,177101,Laietana,36,,Laietana 36,03,01,04,2.1767029,41.3857804,Barcelona
+P409,353500,Vallmajor,7,,Vallmajor 7,21,05,26,2.1386538,41.3971985,Barcelona
+P410,349003,Unió,16,,Unió 16,05,10,68,2.2053467,41.4011537,Barcelona
+P411,701510,Ernest Lluch i Martín,9,,Ernest Lluch i Martín 9,19,10,70,2.2220771,41.4123379,Barcelona
+P412,003406,Agricultura,225,,Agricultura 225,20,10,72,2.2019825,41.4174452,Barcelona
+P413,263000,Porta,20,,Porta 20,16,08,45,2.1744618,41.432644,Barcelona
+P414,283801,Riudecanyes,5,,Riudecanyes 5,33,08,54,2.1792981,41.4525836,Barcelona
+P415,700654,Litoral,111,,Litoral 111,19,10,70,2.2221245,41.4089301,Barcelona
+P416,361100,Viladecans,4,,Viladecans 4,14,03,16,2.139358,41.36935,Barcelona
+P417,189100,Mestres Casals i Martorell,13,,Mestres Casals i Martorell 13,03,01,04,2.1786014,41.3871448,Barcelona
+P418,286402,Roger,1,,Roger 1,28,03,17,2.1254613,41.3763539,Barcelona
+P419,004908,Àlaba,83,,Àlaba 83,18,10,66,2.1922586,41.3975689,Barcelona
+P420,186204,Lloret de Mar,71,,Lloret de Mar 71,31,07,43,2.1575756,41.4360592,Barcelona
+P421,314701,Santa Dorotea,3,,Santa Dorotea 3,04,03,14,2.1455419,41.3716513,Barcelona
+P422,261150,Boix,9,,Boix 9,17,05,22,2.0993726,41.4253112,Barcelona
+P423,270107,Puigcerdà,249,,Puigcerdà 249,20,10,73,2.2031244,41.4199991,Barcelona
+P424,147600,Gomis,2,,Gomis 2,23,06,28,2.1411933,41.4121661,Barcelona
+P425,081909,Cobalt,23,,Cobalt 23,38,03,12,2.1387014,41.3548051,Barcelona
+P426,269902,Puig de Jorba,41,,Puig de Jorba 41,33,08,56,2.1808519,41.4667636,Barcelona
+P427,320908,Sarrià a Vallvidrera,90,,Sarrià a Vallvidrera 90,17,05,23,2.1109406,41.4083959,Barcelona
+P428,041008,Bernat Desclot,12,,Bernat Desclot 12,19,10,70,2.2117951,41.4195678,Barcelona
+P429,219100,Montnegre,24,,Montnegre 24,29,04,19,2.1384863,41.3869335,Barcelona
+P430,185143,Lliçà,36,,Lliçà 36,33,08,54,2.171755,41.4537455,Barcelona
+P431,172403,Joan Güell,222,,Joan Güell 222,28,04,19,2.1296859,41.3863834,Barcelona
+P432,081603,Clot,69,,Clot 69,18,10,65,2.1884471,41.4084959,Barcelona
+P433,090502,Còrsega,267,,Còrsega 267,08,02,08,2.1553788,41.3936819,Barcelona
+P434,119003,Fabra i Puig,383,,Fabra i Puig 383,31,07,43,2.1630144,41.4331864,Barcelona
+P435,700832,Josep Pallach,19,,Josep Pallach 19,35,07,41,2.1499919,41.4336161,Barcelona
+P436,701635,Cel del Tibidabo,4,,Cel del Tibidabo 4,35,05,22,2.1195184,41.4228128,Barcelona
+P437,074506,Catalunya,22,,Catalunya 22,07,02,07,2.1664359,41.3890998,Barcelona
+P438,031707,Sant Pere Més Baix,75,,Sant Pere Més Baix 75,03,01,04,2.1792946,41.3890207,Barcelona
+P439,194406,Maragall,180,,Maragall 180,27,09,62,2.1764822,41.4253388,Barcelona
+P440,344000,Dalt,10,,Dalt 10,24,06,31,2.1518096,41.4082006,Barcelona
+P441,033305,Baluard,49,,Baluard 49,03,01,03,2.1897269,41.3782313,Barcelona
+P442,143802,General Mendoza,10,,General Mendoza 10,35,06,28,2.1414968,41.4214048,Barcelona
+P443,314100,Santa Coloma,120,,Santa Coloma 120,30,09,58,2.200596,41.4484301,Barcelona
+P444,354502,Varsòvia,148,,Varsòvia 148,41,07,35,2.1726664,41.4185095,Barcelona
+P445,701578,Raïm,1,,Raïm 1,42,08,50,2.1734326,41.4461239,Barcelona
+P446,025103,August Font,6,,August Font 6,35,06,28,2.1341995,41.4196305,Barcelona
+P447,194202,Mar,80,,Mar 80,03,01,03,2.1884875,41.3782422,Barcelona
+P448,229908,Mare de Déu del Coll,92,,Mare de Déu del Coll 92,23,06,28,2.1470551,41.4118227,Barcelona
+P449,355709,Vèlia,11,,Vèlia 11,27,08,44,2.1806226,41.4279129,Barcelona
+P450,368507,Xifré,2,,Xifré 2,26,10,64,2.1840331,41.4085649,Barcelona
+P451,255500,Piferrer,116,,Piferrer 116,16,08,45,2.1784252,41.4333824,Barcelona
+P452,054509,Calàbria,31,,Calàbria 31,15,02,10,2.1590815,41.3764946,Barcelona
+P453,344407,Sant Antoni,17,,Sant Antoni 17,12,06,31,2.1541843,41.4025164,Barcelona
+P454,292802,Sagués,1,,Sagués 1,21,05,26,2.1454924,41.3937505,Barcelona
+P455,170703,Josep Sangenís,22,,Josep Sangenís 22,32,07,38,2.1490549,41.4239544,Barcelona
+P456,030089,B Zona Franca,20,,B Zona Franca 20,40,03,12,2.1364231,41.3326641,Barcelona
+P457,350909,Valeta d'Arquer,20,,Valeta d'Arquer 20,17,05,25,2.1253885,41.4085748,Barcelona
+P458,214150,Mogent,11,,Mogent 11,19,10,70,2.2143212,41.4159402,Barcelona
+P459,117405,Estel,1,,Estel 1,01,01,01,2.1711046,41.3763546,Barcelona
+P460,012702,Alumini,74,,Alumini 74,38,03,13,2.1334166,41.3586189,Barcelona
+P461,206505,Major de Sarrià,220,,Major de Sarrià 220,17,05,23,2.1180761,41.4030736,Barcelona
+P462,195409,Maresme,238,,Maresme 238,20,10,73,2.204613,41.4208527,Barcelona
+P463,027302,Astúries,58,,Astúries 58,12,06,31,2.1560283,41.404379,Barcelona
+P464,288102,Ros de Olano,16,,Ros de Olano 16,12,06,31,2.1556508,41.4015191,Barcelona
+P465,070108,Casafranca,40,,Casafranca 40,17,05,22,2.1063943,41.4163514,Barcelona
+P466,248108,Pearson,108,,Pearson 108,34,04,21,2.1019056,41.3937949,Barcelona
+P467,701352,Gaziel,34,,Gaziel 34,17,05,25,2.1232705,41.4107964,Barcelona
+P468,224100,Múrcia,3,,Múrcia 3,27,09,63,2.1880704,41.4148202,Barcelona
+P469,351402,Vallbona,36,,Vallbona 36,33,08,54,2.1830784,41.4591109,Barcelona
+P470,198407,Marquès de Campo Sagrado,15,,Marquès de Campo Sagrado 15,15,02,10,2.1639572,41.3759435,Barcelona
+P471,083904,Coll i Vehí,102,,Coll i Vehí 102,26,10,64,2.1838538,41.4152612,Barcelona
+P472,072409,Castellbell,37,,Castellbell 37,30,09,60,2.18609,41.4345479,Barcelona
+P473,302203,Sant Gervasi de Cassoles,86,,Sant Gervasi de Cassoles 86,22,05,25,2.1356437,41.4061532,Barcelona
+P474,313006,Santa Anna,28,,Santa Anna 28,02,01,02,2.1719178,41.3856171,Barcelona
+P475,052605,Caballero,77,,Caballero 77,14,04,19,2.137344,41.3836466,Barcelona
+P476,033509,Ballester,40,,Ballester 40,23,05,27,2.146629,41.4074843,Barcelona
+P477,050803,Buenaventura Muñoz,9,,Buenaventura Muñoz 9,18,10,66,2.1838433,41.3910419,Barcelona
+P478,151505,Guàrdia,13,,Guàrdia 13,01,01,01,2.1741549,41.377772,Barcelona
+P479,134958,Fructuós Gelabert,3,,Fructuós Gelabert 3,14,03,18,2.1369142,41.375075,Barcelona
+P480,113007,Escoles Pies,45,,Escoles Pies 45,17,05,24,2.1325311,41.398762,Barcelona
+P481,224802,Nació,53,,Nació 53,26,10,64,2.1841935,41.4134509,Barcelona
+P482,351901,Valldaura,26,,Valldaura 26,31,07,43,2.1564091,41.437590899999996,Barcelona
+P483,315806,Santa Fe de Nou Mèxic,16,I,Santa Fe de Nou Mèxic 16 I,17,05,26,2.1374959,41.3939905,Barcelona
+P484,005809,Albert Pinyol,5,,Albert Pinyol 5,29,04,19,2.140364,41.3851473,Barcelona
+P485,318600,Santa Teresa,15,,Santa Teresa 15,32,07,37,2.1564818,41.4240721,Barcelona
+P486,182702,Lluís Muntadas,9,,Lluís Muntadas 9,35,05,25,2.1334143,41.4159805,Barcelona
+P487,070709,Enric Casanovas,78,,Enric Casanovas 78,16,08,52,2.1801231,41.4412934,Barcelona
+P488,700067,Mare de Déu de la Mercè,88,,Mare de Déu de la Mercè 88,34,04,21,2.1046922,41.3888207,Barcelona
+P489,288805,Rosari,8,,Rosari 8,17,05,24,2.1283697,41.3954319,Barcelona
+P490,347802,Túria,6,,Túria 6,38,03,13,2.1413665,41.3647133,Barcelona
+P491,134109,Celestí Boada Salvador,13,,Celestí Boada Salvador 13,30,09,59,2.2042301,41.4387865,Barcelona
+P492,160200,Ca l'Iglésies,7,,Ca l'Iglésies 7,35,07,42,2.1544313,41.430281,Barcelona
+P493,044403,Bolívia,57,,Bolívia 57,18,10,66,2.1910842,41.4030562,Barcelona
+P494,194406,Maragall,117,,Maragall 117,41,07,35,2.1805488,41.4194767,Barcelona
+P495,700061,Filatures,2,,Filatures 2,30,09,60,2.1853519,41.4299372,Barcelona
+P496,097206,Vallès i Ribot,9,,Vallès i Ribot 9,27,09,61,2.1887879,41.4232092,Barcelona
+P497,242906,Pallars,67,,Pallars 67,18,10,66,2.1885074,41.3944903,Barcelona
+P498,107900,Eiximenis,29,,Eiximenis 29,30,09,60,2.1892034,41.4415901,Barcelona
+P499,701567,Mart,3,,Mart 3,17,05,22,2.0983587,41.4297246,Barcelona
+P500,090502,Còrsega,484,,Còrsega 484,25,06,32,2.1694022,41.4039653,Barcelona
+P501,149300,Granollers,46,,Granollers 46,32,07,43,2.1604327,41.4273006,Barcelona
+P502,034308,Rambla,140,,Rambla 140,02,01,02,2.170542,41.3852369,Barcelona
+P503,162002,Josep Tarradellas,30,,Josep Tarradellas 30,29,02,09,2.1427551,41.3827633,Barcelona
+P504,366002,Mare de Déu de la Salut,1,,Mare de Déu de la Salut 1,24,06,30,2.1548845,41.4103611,Barcelona
+P505,223606,Muntaner,297,,Muntaner 297,21,05,26,2.146059,41.3965892,Barcelona
+P506,282401,Riera de Sant Miquel,42,,Riera de Sant Miquel 42,06,06,31,2.1563367,41.3980805,Barcelona
+P507,322754,Sena,4,,Sena 4,28,04,20,2.116948,41.3775052,Barcelona
+P508,269902,Puig de Jorba,26,,Puig de Jorba 26,33,08,56,2.1808198,41.4664139,Barcelona
+P509,125403,Filipines,2,C,Filipines 2 C,27,09,61,2.1875646,41.4236914,Barcelona
+P510,125607,Finestrelles,67,,Finestrelles 67,33,09,57,2.1906126,41.4530627,Barcelona
+P511,111908,Escolapi Càncer,192,,Escolapi Càncer 192,33,08,54,2.1743567,41.4533431,Barcelona
+P512,096021,Cusco,35,,Cusco 35,30,09,59,2.2057083,41.4411282,Barcelona
+P513,300106,Sant Frederic,50,,Sant Frederic 50,28,03,17,2.126532,41.3726643,Barcelona
+P514,217705,Montclar,22,,Montclar 22,17,05,23,2.1132087,41.4094683,Barcelona
+P515,101507,Doctor Coll,4,,Doctor Coll 4,32,07,36,2.1648738,41.4230891,Barcelona
+P516,091403,Coroleu,39,,Coroleu 39,30,09,60,2.1871448,41.432851,Barcelona
+P517,040708,Bernardí Martorell,6,,Bernardí Martorell 6,01,01,01,2.1694412,41.3797524,Barcelona
+P518,041100,Bernat Metge,11,,Bernat Metge 11,19,10,70,2.2117317,41.4203908,Barcelona
+P519,211108,Miquel dels Sants Oliver,2,,Miquel dels Sants Oliver 2,24,07,34,2.1607975,41.4143504,Barcelona
+P520,061901,Cap del Món,4,,Cap del Món 4,03,01,04,2.1814155,41.3830154,Barcelona
+P521,271303,Pujol,27,,Pujol 27,22,05,25,2.1361823,41.4051449,Barcelona
+P522,286300,Rogent,51,B,Rogent 51 B,26,10,64,2.1829462,41.4103785,Barcelona
+P523,103706,Doctor Santponç,69,,Doctor Santponç 69,30,09,60,2.1918897,41.4317504,Barcelona
+P524,127205,Flor de Neu,12,,Flor de Neu 12,16,08,52,2.1857561,41.4443181,Barcelona
+P525,250904,Pelai,17,,Pelai 17,01,02,07,2.1688593,41.3857077,Barcelona
+P526,301007,Sant Francesc,5,,Sant Francesc 5,34,04,21,2.1058164,41.3960679,Barcelona
+P527,237906,Pau Feu,12,,Pau Feu 12,17,05,23,2.1078976,41.4086849,Barcelona
+P528,129754,Font del Mont,24,,Font del Mont 24,17,05,22,2.1120179,41.4133604,Barcelona
+P529,187105,Madrazo,30,,Madrazo 30,06,05,26,2.1492859,41.400554,Barcelona
+P530,298809,Sant Cristòfol,21,,Sant Cristòfol 21,12,06,31,2.1541372,41.3996205,Barcelona
+P531,322608,Selva de Mar,132,,Selva de Mar 132,20,10,71,2.2034746,41.4131899,Barcelona
+P532,349808,Urrutia,11,,Urrutia 11,42,08,47,2.1635801,41.436521,Barcelona
+P533,190700,Malgrat,32,,Malgrat 32,16,08,44,2.1798975,41.428017,Barcelona
+P534,195409,Maresme,245,,Maresme 245,20,10,73,2.2040636,41.420993,Barcelona
+P535,134404,Freixa,49,,Freixa 49,21,05,26,2.1400408,41.399367,Barcelona
+P536,110803,Entença,58,,Entença 58,15,02,09,2.1524342,41.3783868,Barcelona
+P537,195409,Maresme,229,,Maresme 229,20,10,73,2.2045128,41.4206508,Barcelona
+P538,110304,Enric Granados,98,,Enric Granados 98,08,02,08,2.155388,41.3932237,Barcelona
+P539,083904,Coll i Vehí,60,,Coll i Vehí 60,26,10,64,2.1829453,41.4137782,Barcelona
+P540,313108,Santa Carolina,97,,Santa Carolina 97,25,07,33,2.1721648,41.4125022,Barcelona
+P541,226400,Las Navas de Tolosa,331,,Las Navas de Tolosa 331,26,10,64,2.1849365,41.4166196,Barcelona
+P542,068230,Carreras,23,,Carreras 23,33,08,54,2.1818862,41.4569401,Barcelona
+P543,700664,Arquitecte Sert,22,,Arquitecte Sert 22,05,10,67,2.1972372,41.3924693,Barcelona
+P544,012407,Sant Pere Més Alt,41,,Sant Pere Més Alt 41,03,01,04,2.1769034,41.3886714,Barcelona
+P545,368959,Y Zona Franca,14,,Y Zona Franca 14,40,03,12,2.1426055,41.327572,Barcelona
+P546,314100,Santa Coloma,94,,Santa Coloma 94,30,09,58,2.1984124,41.447781,Barcelona
+P547,325005,Sicília,211,,Sicília 211,13,02,06,2.1737519,41.4012354,Barcelona
+P548,293000,Sagunt,82,,Sagunt 82,14,03,18,2.1356079,41.372506,Barcelona
+P549,112208,Escudellers,14,,Escudellers 14,02,01,02,2.176465,41.3796795,Barcelona
+P550,312400,Sants,263,,Sants 263,28,03,17,2.1301126,41.3754223,Barcelona
+P551,142504,Gaiarre,84,,Gaiarre 84,14,03,16,2.1412114,41.3721878,Barcelona
+P552,347507,Trullols,7,I,Trullols 7 I,35,06,28,2.1371447,41.4198295,Barcelona
+P553,242407,Paloma,14,,Paloma 14,01,01,01,2.1649625,41.3823925,Barcelona
+P554,353408,Vallirana,11,,Vallirana 11,06,05,27,2.1491853,41.4030611,Barcelona
+P555,025103,August Font,4,I,August Font 4 I,35,06,28,2.1344758,41.4196315,Barcelona
+P556,024803,Vall d'Aro,2,,Vall d'Aro 2,33,08,53,2.1824462,41.4475359,Barcelona
+P557,044403,Bolívia,121,,Bolívia 121,18,10,71,2.1963865,41.4070529,Barcelona
+P558,291402,Sa Tuna,8,,Sa Tuna 8,33,08,53,2.1872313,41.4521696,Barcelona
+P559,202901,Masnou,37,,Masnou 37,14,03,15,2.140831,41.3760284,Barcelona
+P560,177906,Lleó XIII,12,,Lleó XIII 12,22,05,25,2.1373272,41.4118981,Barcelona
+P561,149503,Grases,14,,Grases 14,04,03,11,2.1566392,41.3727065,Barcelona
+P562,241506,Palau-solità,67,,Palau-solità 67,33,08,54,2.1828026,41.4580773,Barcelona
+P563,187579,Maduixer,14,B,Maduixer 14 B,35,06,28,2.1330049,41.4195258,Barcelona
+P564,231309,Nou de Santa Eulàlia,1,,Nou de Santa Eulàlia 1,17,05,23,2.1184461,41.4030133,Barcelona
+P565,121300,Felanitx,8,,Felanitx 8,16,08,45,2.1729346,41.4354144,Barcelona
+P566,161101,Independència,266,,Independència 266,26,10,64,2.1838222,41.4075867,Barcelona
+P567,194406,Maragall,281,,Maragall 281,32,07,36,2.1717226,41.4265646,Barcelona
+P568,087009,Comte Borrell,238,,Comte Borrell 238,29,02,09,2.14987,41.3871371,Barcelona
+P569,037306,Beatriu,1,,Beatriu 1,32,07,37,2.1571812,41.4280783,Barcelona
+P570,080101,Ciutat d'Asunción,67,,Ciutat d'Asunción 67,30,09,59,2.1996291,41.4422272,Barcelona
+P571,230000,Mare de Déu del Coll,98,,Mare de Déu del Coll 98,23,06,29,2.1481019,41.4183581,Barcelona
+P572,012407,Sant Pere Més Alt,25,,Sant Pere Més Alt 25,03,01,04,2.176278,41.388154,Barcelona
+P573,169409,Corts Catalanes,206,,Corts Catalanes 206,04,03,14,2.1414788,41.368948,Barcelona
+P574,211403,Miracle,51,,Miracle 51,28,03,18,2.1348644,41.3774315,Barcelona
+P575,070403,Casals i Cuberó,221,,Casals i Cuberó 221,42,08,51,2.1755584,41.4415356,Barcelona
+P576,078008,Cid,9,,Cid 9,01,01,01,2.1739926,41.3757884,Barcelona
+P577,700130,Longitudinal 10,37,,Longitudinal 10 37,40,03,12,2.1136596,41.3349156,Barcelona
+P578,172902,Joan de Palomar,15,,Joan de Palomar 15,19,10,70,2.216343,41.4156692,Barcelona
+P579,238400,Padilla,382,,Padilla 382,25,07,33,2.1689707,41.4121091,Barcelona
+P580,266405,Prim,87,,Prim 87,19,10,70,2.2118121,41.4164864,Barcelona
+P581,296202,Gran de Sant Andreu,466,,Gran de Sant Andreu 466,30,09,60,2.1883861,41.4417862,Barcelona
+P582,274709,Ramon Batlle,49,,Ramon Batlle 49,30,09,60,2.1916777,41.4320747,Barcelona
+P583,148001,Gósol,19,,Gósol 19,17,05,24,2.1280211,41.3962825,Barcelona
+P584,106103,Sarrià,8,,Sarrià 8,17,05,23,2.1220136,41.3997918,Barcelona
+P585,700021,Andreu Nin,3,,Andreu Nin 3,16,08,45,2.1809024,41.4327086,Barcelona
+P586,270901,Pujades,33,,Pujades 33,18,10,66,2.1905502,41.3943576,Barcelona
+P587,178807,Leiva,51,,Leiva 51,14,03,15,2.1457366,41.3741742,Barcelona
+P588,033305,Baluard,50,,Baluard 50,03,01,03,2.1891108,41.3795335,Barcelona
+P589,290308,Rubén Darío,49,,Rubén Darío 49,30,09,60,2.187742,41.4341937,Barcelona
+P590,004908,Àlaba,15,,Àlaba 15,05,10,67,2.1978135,41.3934196,Barcelona
+P591,125607,Finestrelles,39,,Finestrelles 39,33,09,57,2.1901785,41.4520071,Barcelona
+P592,235208,Olzinelles,81,,Olzinelles 81,14,03,16,2.1373492,41.3712959,Barcelona
+P593,067307,Carme,7,,Carme 7,01,01,01,2.171148,41.3826874,Barcelona
+P594,037350,J. V. Foix,16,,J. V. Foix 16,34,05,23,2.1207629,41.3946577,Barcelona
+P595,700122,Longitudinal 5,137,,Longitudinal 5 137,40,03,12,2.1170806,41.3266978,Barcelona
+P596,027302,Astúries,52,,Astúries 52,12,06,31,2.1551794,41.4038559,Barcelona
+P597,160007,Església,18,,Església 18,17,05,22,2.1043083,41.4156151,Barcelona
+P598,322608,Selva de Mar,58,,Selva de Mar 58,19,10,71,2.2078024,41.4099233,Barcelona
+P599,147701,Góngora,17,,Góngora 17,42,08,51,2.174148,41.4429291,Barcelona
+P600,148001,Gósol,21,,Gósol 21,17,05,24,2.1279676,41.396313,Barcelona
+P601,357602,Verneda,100,,Verneda 100,20,09,59,2.2044669,41.4293664,Barcelona
+P602,054000,Cadí,56,,Cadí 56,31,08,46,2.1700144,41.4327674,Barcelona
+P603,187105,Madrazo,139,,Madrazo 139,21,05,26,2.1440377,41.396412,Barcelona
+P604,340009,Torre Vélez,2,,Torre Vélez 2,41,07,35,2.1775422,41.4160966,Barcelona
+P605,309701,Sant Pere Màrtir,33,,Sant Pere Màrtir 33,12,06,31,2.1570021,41.3997358,Barcelona
+P606,370531,Número 6 Zona Franca,109,,Número 6 Zona Franca 109,40,03,12,2.1142276,41.3264979,Barcelona
+P607,356803,Verdi,168,,Verdi 168,12,06,31,2.1526245,41.4082183,Barcelona
+P608,129700,Font d'en Magués,90,,Font d'en Magués 90,33,08,54,2.1753164,41.4532723,Barcelona
+P609,274108,Puig d'Óssa,20,,Puig d'Óssa 20,34,04,21,2.1046183,41.3886871,Barcelona
+P610,305904,Sant Llàtzer,3,,Sant Llàtzer 3,35,07,43,2.1588372,41.4427335,Barcelona
+P611,146006,Giralt el Pellisser,13,,Giralt el Pellisser 13,03,01,04,2.1787769,41.386389,Barcelona
+P612,369408,Zona Franca,68,,Zona Franca 68,38,03,13,2.1428039,41.3553452,Barcelona
+P613,162002,Josep Tarradellas,139,C,Josep Tarradellas 139 C,29,04,19,2.1427973,41.3896631,Barcelona
+P614,357657,Verns,10,B,Verns 10 B,17,05,22,2.0884447,41.4264207,Barcelona
+P615,351107,Vallseca,15,,Vallseca 15,24,07,34,2.1617983,41.414601,Barcelona
+P616,238308,Pacífic,54,,Pacífic 54,27,09,61,2.1883038,41.4262497,Barcelona
+P617,138008,Guillem Abiell,6,,Guillem Abiell 6,23,06,29,2.1494098,41.4183608,Barcelona
+P618,003803,Àliga,27,,Àliga 27,14,03,15,2.1432885,41.3741128,Barcelona
+P619,369408,Zona Franca,62,,Zona Franca 62,38,03,13,2.1433128,41.3546518,Barcelona
+P620,105304,Dos de Maig,299,,Dos de Maig 299,25,02,06,2.1782443,41.4097919,Barcelona
+P621,358004,Vesuvi,8,,Vesuvi 8,16,08,52,2.1837648,41.4458089,Barcelona
+P622,158504,Huelva,75,,Huelva 75,20,10,72,2.1966667,41.4179089,Barcelona
+P623,337401,Tolrà,34,,Tolrà 34,32,07,37,2.1565763,41.4259895,Barcelona
+P624,339101,Torras i Bages,78,,Torras i Bages 78,30,09,60,2.1911798,41.4396824,Barcelona
+P625,363605,Villar,52,,Villar 52,41,07,35,2.1776333,41.4172292,Barcelona
+P626,268808,Portal de l'Àngel,32,,Portal de l'Àngel 32,02,01,02,2.1724425,41.3862627,Barcelona
+P627,248800,Pedrell,19,,Pedrell 19,32,07,36,2.1679247,41.4244213,Barcelona
+P628,018505,Aragó,47,,Aragó 47,15,02,09,2.1486654,41.3801068,Barcelona
+P629,701327,Ferran Turné,1,,Ferran Turné 1,27,09,61,2.1929283,41.424735,Barcelona
+P630,256900,Pintor Mir,10,,Pintor Mir 10,31,08,44,2.166718,41.4280987,Barcelona
+P631,201807,Martorelles,9,,Martorelles 9,33,08,54,2.1826573,41.4588009,Barcelona
+P632,201308,Martí Molins,24,,Martí Molins 24,27,09,61,2.1896988,41.4240732,Barcelona
+P633,018902,Arbeca,33,,Arbeca 33,30,09,59,2.208221,41.4381872,Barcelona
+P634,085003,Comas d'Argemí,7,D,Comas d'Argemí 7 D,32,07,35,2.1732269,41.4247635,Barcelona
+P635,161407,Indústria,281,,Indústria 281,41,10,64,2.1812683,41.4150187,Barcelona
+P636,054509,Calàbria,218,,Calàbria 218,29,02,09,2.147997,41.3851446,Barcelona
+P637,266904,Princesa,23,,Princesa 23,03,01,04,2.1803088,41.3852994,Barcelona
+P638,299007,Sant Cugat,36,,Sant Cugat 36,35,05,22,2.1163573,41.4220498,Barcelona
+P639,225805,Narcís Oller,1,,Narcís Oller 1,06,06,31,2.1552029,41.3970049,Barcelona
+P640,140407,Garcilaso,222,,Garcilaso 222,27,09,62,2.1788774,41.4237363,Barcelona
+P641,214740,Molins de Rei,32,,Molins de Rei 32,17,05,22,2.1052422,41.4135001,Barcelona
+P642,308709,Sant Pau,71,I,Sant Pau 71 I,15,02,10,2.1632648,41.3778956,Barcelona
+P643,144601,Diagonal,472,,Diagonal 472,06,06,31,2.1560859,41.3959149,Barcelona
+P644,356803,Verdi,43,,Verdi 43,12,06,31,2.1565382,41.4040837,Barcelona
+P645,267907,Provençals,119,,Provençals 119,19,10,71,2.2043218,41.4105617,Barcelona
+P646,012203,Alt de Pedrell,112,,Alt de Pedrell 112,32,07,36,2.1709991,41.4235149,Barcelona
+P647,133004,Francisco Giner,34,,Francisco Giner 34,12,06,31,2.1588528,41.3994451,Barcelona
+P648,086200,Concili de Trento,192,,Concili de Trento 192,20,10,72,2.2010379,41.4174663,Barcelona
+P649,303308,Sant Ildefons,1,,Sant Ildefons 1,30,09,60,2.1912485,41.4289341,Barcelona
+P650,176506,Lanzarote,19,,Lanzarote 19,30,09,60,2.1898544,41.4391787,Barcelona
+P651,701351,Longitudinal 11,80,,Longitudinal 11 80,40,03,12,2.1217116,41.3288313,Barcelona
+P652,150852,Vivendes la Pau,26,,Vivendes la Pau 26,20,10,73,2.2076061,41.4233498,Barcelona
+P653,004001,Agullana,7,,Agullana 7,31,08,47,2.1681295,41.4347501,Barcelona
+P654,086800,Comtal,34,,Comtal 34,02,01,02,2.1745922,41.3868567,Barcelona
+P655,038309,Bellmunt,7,,Bellmunt 7,30,09,59,2.2060755,41.437296,Barcelona
+P656,289105,Rosselló,78,,Rosselló 78,29,02,09,2.1489342,41.3868557,Barcelona
+P657,073139,Vimetera,29,,Vimetera 29,17,05,22,2.089139,41.4234449,Barcelona
+P658,005707,Albert Llanas,10,,Albert Llanas 10,24,07,34,2.1586794,41.4156286,Barcelona
+P659,299007,Sant Cugat,1,,Sant Cugat 1,35,05,22,2.1169381,41.4192611,Barcelona
+P660,016907,Anglí,17,,Anglí 17,17,05,24,2.1264801,41.3994871,Barcelona
+P661,089707,Constitució,36,,Constitució 36,14,03,16,2.1366395,41.3698997,Barcelona
+P662,333900,Tenor Masini,73,,Tenor Masini 73,28,03,18,2.1313997,41.3782583,Barcelona
+P663,171207,Joan Alcover,5,,Joan Alcover 5,31,08,44,2.1736167,41.4298116,Barcelona
+P664,700067,Mare de Déu de la Mercè,15,,Mare de Déu de la Mercè 15,34,04,21,2.1038396,41.3895418,Barcelona
+P665,362001,Vilamarí,46,,Vilamarí 46,15,02,09,2.1514472,41.3774289,Barcelona
+P666,208205,Menorca,29,,Menorca 29,20,10,72,2.198483,41.4210036,Barcelona
+P667,098300,Josep M. Sert,36,,Josep M. Sert 36,35,06,28,2.1352417,41.4178345,Barcelona
+P668,161101,Independència,356,,Independència 356,26,10,64,2.1786023,41.4115687,Barcelona
+P669,041303,Bertran,113,,Bertran 113,23,05,27,2.1396459,41.4094272,Barcelona
+P670,700168,Múrgola,3,,Múrgola 3,17,05,22,2.0985764,41.4127698,Barcelona
+P671,120603,Fastenrath,131,I,Fastenrath 131 I,35,07,38,2.1499849,41.4230849,Barcelona
+P672,174307,Júlia,162,,Júlia 162,16,08,52,2.1793288,41.4447814,Barcelona
+P673,700969,Gaspar Cassadó,16,,Gaspar Cassadó 16,34,05,23,2.1132445,41.3986536,Barcelona
+P674,700654,Litoral,109,,Litoral 109,19,10,70,2.2221245,41.4089301,Barcelona
+P675,314406,Santa Creu Olorda a Sarrià,276,,Santa Creu Olorda a Sarrià 276,17,05,22,2.0804598,41.4133727,Barcelona
+P676,161407,Indústria,200,,Indústria 200,26,10,64,2.1769446,41.4113233,Barcelona
+P677,171309,Joan d'Alòs,51,I,Joan d'Alòs 51 I,34,04,21,2.1102607,41.3944103,Barcelona
+P678,107208,Edison,14,,Edison 14,18,10,65,2.1924132,41.409535,Barcelona
+P679,700815,Miguel Hernández,12,,Miguel Hernández 12,42,08,49,2.1642111,41.4423493,Barcelona
+P680,320704,Sarrià,47,,Sarrià 47,29,04,19,2.1430242,41.390467,Barcelona
+P681,270402,Puigmadrona,30,,Puigmadrona 30,26,10,64,2.184652,41.4116968,Barcelona
+P682,298401,Sant Cebrià,127,,Sant Cebrià 127,35,07,40,2.1334028,41.4401554,Barcelona
+P683,201909,Martras,21,,Martras 21,04,03,11,2.1596777,41.370152,Barcelona
+P684,186703,Llull,134,,Llull 134,05,10,68,2.1981577,41.3978655,Barcelona
+P685,701532,Tísner,3,,Tísner 3,18,10,66,2.1937597,41.4005005,Barcelona
+P686,342707,Travau,69,,Travau 69,31,08,46,2.1657203,41.4316324,Barcelona
+P687,008308,Alfambra,2,,Alfambra 2,34,04,21,2.1131019,41.3856308,Barcelona
+P688,332703,Teide,5,,Teide 5,31,08,44,2.1693067,41.4299329,Barcelona
+P689,239901,Pare Secchi,41,,Pare Secchi 41,30,09,60,2.1865502,41.4339642,Barcelona
+P690,174103,Julià,2,,Julià 2,04,03,11,2.1617723,41.3702941,Barcelona
+P691,119105,Fàbrica,11,,Fàbrica 11,30,09,60,2.1909325,41.4346298,Barcelona
+P692,033509,Ballester,52,,Ballester 52,23,05,27,2.1471891,41.4079686,Barcelona
+P693,161407,Indústria,246,,Indústria 246,26,10,64,2.1784891,41.4125694,Barcelona
+P694,325504,Sigüenza,30,,Sigüenza 30,32,07,37,2.1549003,41.4245442,Barcelona
+P695,044403,Bolívia,9,,Bolívia 9,18,10,66,2.1884722,41.4010999,Barcelona
+P696,003100,Agregació,31,,Agregació 31,41,07,35,2.1762886,41.4223931,Barcelona
+P697,138100,Gabriel y Galán,24,,Gabriel y Galán 24,26,10,65,2.1877501,41.4118082,Barcelona
+P698,101303,Doctor Cadevall,5,,Doctor Cadevall 5,41,07,35,2.1690341,41.4182251,Barcelona
+P699,228009,Nil,24,,Nil 24,31,08,46,2.1716881,41.434192,Barcelona
+P700,218300,Montsió,1,,Montsió 1,02,01,02,2.1733315,41.3855866,Barcelona
+P701,049757,Brull,14,,Brull 14,33,08,54,2.1755895,41.4582184,Barcelona
+P702,701478,Longitudinal 3,90,,Longitudinal 3 90,40,03,12,2.1169905,41.3290677,Barcelona
+P703,107853,Menta,45,,Menta 45,17,05,22,2.1009249,41.4289329,Barcelona
+P704,202264,Reineta,35,B,Reineta 35 B,17,05,22,2.096959,41.4171916,Barcelona
+P705,157308,Horta a Cerdanyola,167,,Horta a Cerdanyola 167,35,07,43,2.1433509,41.4466129,Barcelona
+P706,323203,Sepúlveda,113,,Sepúlveda 113,15,02,10,2.1589764,41.3806882,Barcelona
+P707,150400,Greco,20,,Greco 20,31,08,44,2.1711338,41.427325,Barcelona
+P708,314508,Sta Creu Olorda Vallvidrera,5,,Sta Creu Olorda Vallvidrera 5,17,05,22,2.1009478,41.4091619,Barcelona
+P709,701163,Miguel de Unamuno,4,,Miguel de Unamuno 4,42,08,49,2.1692176,41.4433501,Barcelona
+P710,190303,Malats,76,,Malats 76,30,09,60,2.1868417,41.4365739,Barcelona
+P711,184402,Llança,6,,Llança 6,15,02,10,2.1514746,41.375711,Barcelona
+P712,000408,Abat Samsó,23,,Abat Samsó 23,17,05,23,2.1257798,41.3963262,Barcelona
+P713,700812,Can Marcet,32,,Can Marcet 32,35,07,41,2.1497024,41.4343006,Barcelona
+P714,060705,Cànoves,18,,Cànoves 18,35,07,39,2.1342533,41.4269713,Barcelona
+P715,172200,Juan de Garay,97,,Juan de Garay 97,27,09,61,2.1855342,41.4222067,Barcelona
+P716,052605,Caballero,5,,Caballero 5,14,04,19,2.1335413,41.3821098,Barcelona
+P717,092938,Costa Brava,17,,Costa Brava 17,30,09,59,2.2017467,41.4371614,Barcelona
+P718,039709,Berenguer de Palou,112,,Berenguer de Palou 112,27,09,61,2.1917555,41.4271791,Barcelona
+P719,087100,Comte de Güell,56,,Comte de Güell 56,28,04,20,2.1234593,41.376468,Barcelona
+P720,700827,Cardenal Vidal i Barraquer,44,,Cardenal Vidal i Barraquer 44,35,07,41,2.1513267,41.4319643,Barcelona
+P721,318305,Santa Rosalia,49,,Santa Rosalia 49,35,07,38,2.1464249,41.4217067,Barcelona
+P722,365407,Mare de Déu del Carmel,6,,Mare de Déu del Carmel 6,22,05,27,2.1405022,41.4115001,Barcelona
+P723,225500,Nàpols,125,,Nàpols 125,13,02,05,2.1786357,41.3958264,Barcelona
+P724,342503,Treball,230,,Treball 230,20,10,72,2.1997047,41.4178365,Barcelona
+P725,272452,Quetzal,30,,Quetzal 30,14,03,16,2.134801,41.3677952,Barcelona
+P726,194100,La Maquinista,25,F,La Maquinista 25 F,03,01,03,2.1893928,41.3817003,Barcelona
+P727,195409,Maresme,132,,Maresme 132,19,10,70,2.2106951,41.4162586,Barcelona
+P728,058408,Camprodon,15,,Camprodon 15,12,06,31,2.1638921,41.4008064,Barcelona
+P729,008705,Alfons el Magnànim,53,,Alfons el Magnànim 53,19,10,70,2.2157906,41.415102,Barcelona
+P730,225500,Nàpols,207,,Nàpols 207,13,02,07,2.1739523,41.3993286,Barcelona
+P731,095801,Pellaires,23,,Pellaires 23,19,10,69,2.2100341,41.4044933,Barcelona
+P732,136002,Font d'en Fargas,26,,Font d'en Fargas 26,32,07,36,2.1654913,41.425282,Barcelona
+P733,003406,Agricultura,63,,Agricultura 63,19,10,69,2.2110877,41.4106396,Barcelona
+P734,274505,Ramon Albó,50,,Ramon Albó 50,27,09,62,2.1774296,41.4258771,Barcelona
+P735,018301,Francesc Bolòs,18,,Francesc Bolòs 18,31,08,44,2.1726094,41.4289481,Barcelona
+P736,180208,Londres,90,,Londres 90,36,02,08,2.1503973,41.3930616,Barcelona
+P737,189202,Magalhães,18,,Magalhães 18,04,03,11,2.1647809,41.3718988,Barcelona
+P738,109101,Enamorats,44,,Enamorats 44,13,02,06,2.1811348,41.4035946,Barcelona
+P739,161407,Indústria,172,,Indústria 172,25,02,06,2.1752956,41.4100744,Barcelona
+P740,004500,Aiguafreda,24,A,Aiguafreda 24 A,32,07,43,2.1609792,41.4273033,Barcelona
+P741,131100,Foradada,8,,Foradada 8,33,09,57,2.1900131,41.450808,Barcelona
+P742,267850,Tossal,48,,Tossal 48,33,09,57,2.1923747,41.448318,Barcelona
+P743,323000,Sentís,40,,Sentís 40,30,09,59,2.2078953,41.4388409,Barcelona
+P744,700055,Camí del Mas Sauró,20,,Camí del Mas Sauró 20,17,05,22,2.0954492,41.4151379,Barcelona
+P745,110009,Ramon Turró,89,,Ramon Turró 89,05,10,67,2.1954804,41.39445,Barcelona
+P746,346402,Trinxant,111,,Trinxant 111,41,10,64,2.1825409,41.416715,Barcelona
+P747,367402,Volart,96,,Volart 96,41,07,35,2.1744468,41.4176557,Barcelona
+P748,352653,Vall d'Ordesa,37,,Vall d'Ordesa 37,31,08,46,2.1638448,41.4319551,Barcelona
+P749,001309,Acàcies,10,,Acàcies 10,27,09,62,2.1782872,41.4242451,Barcelona
+P750,106861,E Zona Franca,60,,E Zona Franca 60,40,03,12,2.1289939,41.3347864,Barcelona
+P751,294105,Salses,102,,Salses 102,31,07,43,2.1558039,41.435359,Barcelona
+P752,701392,Gernika,8,,Gernika 8,38,03,13,2.1360544,41.3600497,Barcelona
+P753,282650,Rio de Janeiro,101,,Rio de Janeiro 101,16,08,52,2.1827222,41.4404485,Barcelona
+P754,166808,Jerez,4,,Jerez 4,32,07,43,2.1552093,41.4315016,Barcelona
+P755,178400,Lleida,15,,Lleida 15,04,03,11,2.1551086,41.3732743,Barcelona
+P756,044221,Bohemis,55,,Bohemis 55,17,05,22,2.0976804,41.425674,Barcelona
+P757,009209,Alí Bei,115,I,Alí Bei 115 I,13,02,05,2.1836554,41.3962648,Barcelona
+P758,283608,Riudarenes,2,,Riudarenes 2,02,01,02,2.1798171,41.3809814,Barcelona
+P759,073900,Castillejos,398,,Castillejos 398,25,07,33,2.1701602,41.4128576,Barcelona
+P760,309600,Sant Pere Claver,27,,Sant Pere Claver 27,17,05,23,2.1166421,41.4075886,Barcelona
+P761,008909,Algarves,15,,Algarves 15,17,05,22,2.1074978,41.4149725,Barcelona
+P762,136104,Font d'en Fargas,7,,Font d'en Fargas 7,32,07,36,2.1640445,41.4214514,Barcelona
+P763,095200,Cubelles,1,,Cubelles 1,31,08,44,2.1750728,41.4261754,Barcelona
+P764,278007,Reina Elisenda de Montcada,20,,Reina Elisenda de Montcada 20,34,05,23,2.1180161,41.3982391,Barcelona
+P765,011200,Almogàvers,132,,Almogàvers 132,18,10,66,2.1913594,41.3979334,Barcelona
+P766,134801,Freser,202,,Freser 202,26,10,64,2.1826301,41.4154989,Barcelona
+P767,350308,València,611,,València 611,26,10,64,2.1859561,41.4098303,Barcelona
+P768,253505,Perla,15,,Perla 15,12,06,31,2.1573622,41.4035991,Barcelona
+P769,284804,Robador,47,,Robador 47,01,01,01,2.1713055,41.3789763,Barcelona
+P770,042306,Bilbao,160,,Bilbao 160,18,10,71,2.1957562,41.4087656,Barcelona
+P771,213409,Miramar,5,,Miramar 5,38,03,11,2.171325,41.3659313,Barcelona
+P772,258509,Pitàgores,16,,Pitàgores 16,31,08,44,2.1659481,41.4284808,Barcelona
+P773,172200,Juan de Garay,25,,Juan de Garay 25,27,09,63,2.1823154,41.4190258,Barcelona
+P774,341409,Torres,96,,Torres 96,42,08,50,2.1719275,41.4466978,Barcelona
+P775,305100,Sant Joan,91,,Sant Joan 91,09,02,07,2.1703289,41.3984943,Barcelona
+P776,073707,Castella,28,,Castella 28,18,10,68,2.1978534,41.4055169,Barcelona
+P777,107208,Edison,5,,Edison 5,18,10,65,2.1920087,41.4093482,Barcelona
+P778,062755,Riera de Tena,20,,Riera de Tena 20,14,03,16,2.1338115,41.3708023,Barcelona
+P779,108302,Elies Pagès,61,,Elies Pagès 61,35,07,39,2.1320642,41.4289343,Barcelona
+P780,184800,Llerona,111,,Llerona 111,33,08,54,2.1808538,41.4562813,Barcelona
+P781,128503,Folgueroles,40,,Folgueroles 40,22,05,25,2.1369826,41.4074964,Barcelona
+P782,093500,Crèdit,1,,Crèdit 1,02,01,02,2.1764658,41.3818286,Barcelona
+P783,365702,Mare de Déu de Montserrat,114,,Mare de Déu de Montserrat 114,41,07,35,2.1699023,41.4159751,Barcelona
+P784,200600,Marroc,42,,Marroc 42,18,10,71,2.2010791,41.4086025,Barcelona
+P785,222400,Democràcia,22,,Democràcia 22,18,10,65,2.1924036,41.4096934,Barcelona
+P786,274800,Ramón y Cajal,16,,Ramón y Cajal 16,12,06,31,2.1581604,41.4022646,Barcelona
+P787,028000,Augusta,153,,Augusta 153,21,05,26,2.1436494,41.3989879,Barcelona
+P788,027404,Vallvidrera,19,,Vallvidrera 19,17,05,23,2.1085911,41.4110171,Barcelona
+P789,028000,Augusta,118,,Augusta 118,06,05,27,2.1479958,41.4013306,Barcelona
+P790,166400,Japó,24,,Japó 24,16,08,52,2.1779301,41.440977,Barcelona
+P791,056504,Camèlies,30,,Camèlies 30,24,06,32,2.1597644,41.4112976,Barcelona
+P792,218005,Montecassino,6,,Montecassino 6,06,05,26,2.1418697,41.4019194,Barcelona
+P793,122303,Feliu i Codina,46,,Feliu i Codina 46,31,07,43,2.1617052,41.4341406,Barcelona
+P794,700443,Roser,5,,Roser 5,34,05,23,2.1213797,41.3995523,Barcelona
+P795,140804,Garigliano,2,,Garigliano 2,42,08,50,2.1714096,41.4456574,Barcelona
+P796,234602,Om,10,,Om 10,01,01,01,2.1720905,41.3759568,Barcelona
+P797,113007,Escoles Pies,4,,Escoles Pies 4,17,05,26,2.136535,41.3946725,Barcelona
+P798,057904,Campo Florido,44,,Campo Florido 44,27,09,62,2.1813806,41.4215735,Barcelona
+P799,252900,Perelló,16,,Perelló 16,05,10,68,2.2074977,41.3996077,Barcelona
+P800,290104,Rovira,5,,Rovira 5,05,10,68,2.2024712,41.4040478,Barcelona
+P801,370531,Número 6 Zona Franca,75,,Número 6 Zona Franca 75,40,03,12,2.1230494,41.3231688,Barcelona
+P802,209900,Meridiana,273,,Meridiana 273,27,09,61,2.1866144,41.4221528,Barcelona
+P803,257142,Pintor Ribalta,14,,Pintor Ribalta 14,28,04,20,2.1137711,41.3791945,Barcelona
+P804,275600,Rasos de Peguera,11,,Rasos de Peguera 11,33,08,55,2.1779401,41.4611368,Barcelona
+P805,169409,Corts Catalanes,236,,Corts Catalanes 236,04,03,14,2.1429815,41.3700763,Barcelona
+P806,278007,Reina Elisenda de Montcada,21,,Reina Elisenda de Montcada 21,34,05,23,2.1171273,41.3976863,Barcelona
+P807,365305,Mare Déu dels Desemparats,3,H,Mare Déu dels Desemparats 3 H,12,06,31,2.1591064,41.4013155,Barcelona
+P808,068401,Carreras i Candi,18,,Carreras i Candi 18,28,03,17,2.1263419,41.3748271,Barcelona
+P809,310700,Sant Roc,25,,Sant Roc 25,14,03,15,2.145538,41.374005,Barcelona
+P810,181801,Lugo,18,,Lugo 18,32,07,37,2.157141,41.4237518,Barcelona
+P811,054101,Cadis,18,,Cadis 18,23,05,27,2.1429923,41.4065896,Barcelona
+P812,318804,Santaló,35,,Santaló 35,21,05,26,2.1457576,41.3955594,Barcelona
+P813,185507,Llobet i Vall-llosera,61,,Llobet i Vall-llosera 61,32,07,36,2.1699263,41.4228682,Barcelona
+P814,101201,Doctor Bové,130,,Doctor Bové 130,32,07,37,2.1600579,41.4206104,Barcelona
+P815,169409,Corts Catalanes,1006,,Corts Catalanes 1006,20,10,71,2.1990487,41.4116836,Barcelona
+P816,080101,Ciutat d'Asunción,85,,Ciutat d'Asunción 85,30,09,58,2.1985134,41.445825,Barcelona
+P817,181608,Roc Boronat,62,,Roc Boronat 62,05,10,68,2.1986983,41.3997356,Barcelona
+P818,309701,Sant Pere Màrtir,12,,Sant Pere Màrtir 12,12,06,31,2.1580163,41.3988387,Barcelona
+P819,069700,Ca n'Oliva,11,,Ca n'Oliva 11,20,10,73,2.2084534,41.4212425,Barcelona
+P820,098209,Degà Bahí,23,,Degà Bahí 23,26,10,64,2.1835205,41.4111401,Barcelona
+P821,700121,Longitudinal 7,133,,Longitudinal 7 133,40,03,12,2.1182331,41.3264899,Barcelona
+P822,118408,Eusebi Güell,6,,Eusebi Güell 6,34,04,21,2.1143984,41.3904096,Barcelona
+P823,102306,Doctor Marañón,1,,Doctor Marañón 1,28,04,20,2.1180203,41.3806393,Barcelona
+P824,116901,Esteve Terradas,17,,Esteve Terradas 17,23,06,28,2.1415549,41.4129052,Barcelona
+P825,349105,Universal,43,,Universal 43,31,07,43,2.1611595,41.4376877,Barcelona
+P826,165703,Jaume Pinent,28,,Jaume Pinent 28,42,08,50,2.1754497,41.4470995,Barcelona
+P827,363809,Villarroel,78,,Villarroel 78,11,02,08,2.1581606,41.3842905,Barcelona
+P828,111103,Ercilla,55,,Ercilla 55,41,07,35,2.1717484,41.4207544,Barcelona
+P829,212508,Minerva,23,,Minerva 23,06,06,31,2.1555978,41.3967626,Barcelona
+P830,106409,Duc,15,,Duc 15,02,01,02,2.1729075,41.3846909,Barcelona
+P831,195500,Margarit,34,,Margarit 34,04,03,11,2.1633575,41.3732663,Barcelona
+P832,299007,Sant Cugat,34,,Sant Cugat 34,35,05,22,2.1162704,41.4220136,Barcelona
+P833,090105,Copèrnic,36,,Copèrnic 36,21,05,26,2.1390837,41.4002155,Barcelona
+P834,134903,Frígola,6,,Frígola 6,24,06,31,2.1531473,41.4080323,Barcelona
+P835,252706,Pere Pau,16,,Pere Pau 16,32,07,43,2.1598388,41.4300517,Barcelona
+P836,329902,Tamarit,142,B,Tamarit 142 B,15,02,10,2.1602558,41.3779868,Barcelona
+P837,332805,Telègraf,15,,Telègraf 15,41,07,35,2.1752941,41.4164567,Barcelona
+P838,333309,Tenerife,50,I,Tenerife 50 I,24,07,34,2.1635531,41.4170407,Barcelona
+P839,140407,Garcilaso,210,,Garcilaso 210,27,09,62,2.1788774,41.4237363,Barcelona
+P840,111103,Ercilla,53,,Ercilla 53,41,07,35,2.1717484,41.4207544,Barcelona
+P841,700105,Guineueta Grup,100,,Guineueta Grup 100,42,08,48,2.1691545,41.4419819,Barcelona
+P842,351300,Valladolid,36,,Valladolid 36,14,03,18,2.1369281,41.3779599,Barcelona
+P843,213704,Mireia,26,C,Mireia 26 C,33,09,57,2.1896369,41.451265,Barcelona
+P844,249304,Pere IV,87,,Pere IV 87,18,10,66,2.194038,41.3984831,Barcelona
+P845,111704,Escòcia,39,,Escòcia 39,16,08,44,2.1819233,41.4285633,Barcelona
+P846,066304,Cariteo,14,,Cariteo 14,04,03,11,2.1603873,41.3703966,Barcelona
+P847,038105,Bellesguard,49,,Bellesguard 49,35,05,25,2.1243952,41.411529,Barcelona
+P848,311408,Sant Elm,70,,Sant Elm 70,03,01,03,2.1892775,41.3767295,Barcelona
+P849,001808,Acer,9,,Acer 9,38,03,12,2.1388318,41.3495225,Barcelona
+P850,141603,Garrofers,25,,Garrofers 25,41,07,35,2.1726112,41.4186257,Barcelona
+P851,079000,Cinc Torres,5,,Cinc Torres 5,29,04,19,2.1392153,41.3902122,Barcelona
+P852,100800,Diputació,257,,Diputació 257,07,02,07,2.1660616,41.3897939,Barcelona
+P853,105701,Dublín,23,,Dublín 23,27,09,61,2.1854547,41.428546,Barcelona
+P854,209900,Meridiana,269,,Meridiana 269,27,09,61,2.1864684,41.4220262,Barcelona
+P855,267816,Nou Barris,1,,Nou Barris 1,42,08,50,2.1800399,41.4473526,Barcelona
+P856,070800,Casanovas,10,,Casanovas 10,25,07,33,2.1710394,41.4111611,Barcelona
+P857,303807,Sant Jaume Apòstol,3,,Sant Jaume Apòstol 3,17,05,23,2.1081891,41.4092378,Barcelona
+P858,077107,Turó de la Trinitat,109,,Turó de la Trinitat 109,33,09,57,2.191403,41.4529477,Barcelona
+P859,214150,Mogent,10,,Mogent 10,19,10,70,2.2147211,41.4158015,Barcelona
+P860,247400,Pastrana,20,,Pastrana 20,32,07,37,2.1557393,41.4252732,Barcelona
+P861,044403,Bolívia,182,,Bolívia 182,18,10,71,2.198665,41.4084348,Barcelona
+P862,119105,Fàbrica,9,,Fàbrica 9,30,09,60,2.1909325,41.4346298,Barcelona
+P863,226706,Negociant,4,,Negociant 4,17,05,22,2.1030479,41.412249,Barcelona
+P864,015700,Andreví,13,,Andreví 13,26,10,64,2.1823543,41.4147173,Barcelona
+P865,143904,General Mitre,101,,General Mitre 101,22,05,25,2.1348133,41.4002179,Barcelona
+P866,357602,Verneda,169,,Verneda 169,30,09,59,2.1984612,41.4317733,Barcelona
+P867,294659,Salvador Seguí,15,,Salvador Seguí 15,01,01,01,2.1707019,41.3790393,Barcelona
+P868,311408,Sant Elm,12,,Sant Elm 12,03,01,03,2.1883637,41.3790336,Barcelona
+P869,330800,Taquígraf Martí,13,,Taquígraf Martí 13,28,04,19,2.1297108,41.3851028,Barcelona
+P870,060807,Cantàbria,38,,Cantàbria 38,20,10,73,2.2009038,41.4204189,Barcelona
+P871,039709,Berenguer de Palou,60,,Berenguer de Palou 60,27,09,61,2.1919363,41.4235532,Barcelona
+P872,123601,Fernando Poo,51,,Fernando Poo 51,05,10,68,2.2059873,41.3989975,Barcelona
+P873,184800,Llerona,130,,Llerona 130,33,08,54,2.1818861,41.4543798,Barcelona
+P874,055603,Calvet,63,,Calvet 63,21,05,26,2.1414072,41.3963431,Barcelona
+P875,238400,Padilla,284,,Padilla 284,25,02,06,2.1750542,41.407463,Barcelona
+P876,270901,Pujades,273,,Pujades 273,05,10,68,2.2054239,41.4054194,Barcelona
+P877,700966,Mar Roja,26,,Mar Roja 26,40,03,12,2.1437006,41.3232211,Barcelona
+P878,313505,Santa Caterina de Siena,26,,Santa Caterina de Siena 26,34,04,21,2.1109703,41.389739,Barcelona
+P879,109203,Encarnació,31,,Encarnació 31,12,06,31,2.1591548,41.4059047,Barcelona
+P880,342900,Trafalgar,50,,Trafalgar 50,10,01,04,2.1769824,41.389656,Barcelona
+P881,014107,Amílcar,17,,Amílcar 17,31,08,44,2.1720581,41.4296754,Barcelona
+P882,322903,Senillosa,7,,Senillosa 7,34,05,23,2.1247171,41.3954178,Barcelona
+P883,226400,Las Navas de Tolosa,300,,Las Navas de Tolosa 300,27,09,63,2.1854788,41.4164915,Barcelona
+P884,344407,Sant Antoni,14,,Sant Antoni 14,12,06,31,2.1541788,41.4026346,Barcelona
+P885,248800,Pedrell,109,,Pedrell 109,32,07,36,2.1631404,41.4240206,Barcelona
+P886,700134,Transversal 8,43,,Transversal 8 43,40,03,12,2.1125994,41.3323186,Barcelona
+P887,103502,Doctor Roux,54,,Doctor Roux 54,17,05,24,2.1305236,41.3974814,Barcelona
+P888,055603,Calvet,57,,Calvet 57,21,05,26,2.1417181,41.3960586,Barcelona
+P889,219100,Montnegre,43,,Montnegre 43,29,04,19,2.1398654,41.3884018,Barcelona
+P890,111908,Escolapi Càncer,163,,Escolapi Càncer 163,33,08,54,2.1740115,41.4531381,Barcelona
+P891,353000,Vallfogona,9,,Vallfogona 9,12,06,31,2.1572225,41.4029563,Barcelona
+P892,001900,Actor Morano,4,,Actor Morano 4,17,05,22,2.1053727,41.4132044,Barcelona
+P893,186703,Llull,90,,Llull 90,05,10,67,2.1956117,41.3960194,Barcelona
+P894,357103,Vergós,12,,Vergós 12,17,05,24,2.1306828,41.3995326,Barcelona
+P895,139703,Gandesa,6,,Gandesa 6,28,04,19,2.1305331,41.3878184,Barcelona
+P896,025103,August Font,8,,August Font 8,35,06,28,2.1341456,41.4196682,Barcelona
+P897,701321,São Paulo,26,,São Paulo 26,30,09,59,2.1984008,41.4388322,Barcelona
+P898,027302,Astúries,18,,Astúries 18,12,06,31,2.1536848,41.4029153,Barcelona
+P899,211301,Milà i Fontanals,62,,Milà i Fontanals 62,12,06,31,2.1613672,41.4021853,Barcelona
+P900,171900,Joan Cortada,13,,Joan Cortada 13,24,07,34,2.1595345,41.4158021,Barcelona
+P901,140305,Garcia i Robles,9,,Garcia i Robles 9,23,06,30,2.148777,41.4106184,Barcelona
+P902,296600,Sant Antoni Abat,61,,Sant Antoni Abat 61,01,01,01,2.1637079,41.3788151,Barcelona
+P903,178909,Llibertat,36,,Llibertat 36,12,06,31,2.1619104,41.4001512,Barcelona
+P904,231502,Numància,14,I,Numància 14 I,29,03,18,2.1416752,41.3824475,Barcelona
+P905,375900,Número 62 Zona Franca,10,,Número 62 Zona Franca 10,40,03,12,2.1402288,41.3450167,Barcelona
+P906,083303,Coll,7,,Coll 7,27,09,61,2.1905985,41.4245672,Barcelona
+P907,321605,Pau Alsina,68,,Pau Alsina 68,24,06,32,2.1632641,41.4093306,Barcelona
+P908,362602,Vilardell,11,,Vilardell 11,14,03,15,2.1423381,41.3746158,Barcelona
+P909,178400,Lleida,32,,Lleida 32,04,03,11,2.1548157,41.3732942,Barcelona
+P910,289105,Rosselló,281,,Rosselló 281,08,02,07,2.1615981,41.3966737,Barcelona
+P911,197302,Marina,344,,Marina 344,25,02,06,2.1706585,41.4075247,Barcelona
+P912,341409,Torres,9,,Torres 9,42,08,50,2.1781035,41.4469839,Barcelona
+P913,217206,Muntanya,83,,Muntanya 83,41,07,35,2.1752914,41.4200793,Barcelona
+P914,297409,Sant Benet,5,,Sant Benet 5,03,01,04,2.17915,41.3902422,Barcelona
+P915,301302,Sant Francesc Xavier,81,,Sant Francesc Xavier 81,16,08,52,2.1801296,41.4396261,Barcelona
+P916,167403,Cadernera,11,,Cadernera 11,32,07,37,2.1596767,41.4209224,Barcelona
+P917,700825,Granja Vella,7,,Granja Vella 7,35,07,41,2.1475581,41.4265745,Barcelona
+P918,230601,Mare de Déu de Port,290,,Mare de Déu de Port 290,38,03,13,2.1396332,41.3626984,Barcelona
+P919,008079,Malva,15,,Malva 15,17,05,22,2.0936619,41.4311616,Barcelona
+P920,179209,Llibreteria,3,,Llibreteria 3,02,01,02,2.1777672,41.3835843,Barcelona
+P921,084102,Collblanc,82,,Collblanc 82,28,04,20,2.1162963,41.3759081,Barcelona
+P922,168406,Jorba,8,,Jorba 8,30,09,60,2.1865329,41.4346967,Barcelona
+P923,029501,Avió Plus Ultra,3,,Avió Plus Ultra 3,17,05,23,2.1218568,41.4004116,Barcelona
+P924,137209,Fulton,6,,Fulton 6,31,07,43,2.1618821,41.429814,Barcelona
+P925,140509,Garcini,4,,Garcini 4,41,07,35,2.1797716,41.4174728,Barcelona
+P926,253902,Perú,244,,Perú 244,20,10,71,2.204708,41.4147299,Barcelona
+P927,054101,Cadis,11,,Cadis 11,23,05,27,2.1433118,41.4065606,Barcelona
+P928,089004,Consell de Cent,523,,Consell de Cent 523,13,02,06,2.1804151,41.4022723,Barcelona
+P929,242702,Palou,1,,Palou 1,23,06,28,2.1431024,41.4193564,Barcelona
+P930,162909,Iradier,13,,Iradier 13,17,05,25,2.1251684,41.4045964,Barcelona
+P931,201308,Martí Molins,47,,Martí Molins 47,27,09,61,2.1873096,41.4239003,Barcelona
+P932,367504,Doctor Trueta,77,,Doctor Trueta 77,05,10,67,2.1957998,41.393011,Barcelona
+P933,700756,Marítim del Bogatell,99,,Marítim del Bogatell 99,05,10,68,2.2070974,41.395447,Barcelona
+P934,167108,Jerusalem,3,,Jerusalem 3,01,01,01,2.1715049,41.3811232,Barcelona
+P935,300503,Sant Feliu de Codines,213,B,Sant Feliu de Codines 213 B,33,08,54,2.1731242,41.452344,Barcelona
+P936,275600,Rasos de Peguera,218,,Rasos de Peguera 218,33,08,55,2.171932,41.4602303,Barcelona
+P937,701334,Fernando Pessoa,17,,Fernando Pessoa 17,30,09,60,2.1930977,41.4392584,Barcelona
+P938,100800,Diputació,324,,Diputació 324,09,02,07,2.1729316,41.3946788,Barcelona
+P939,352507,Vall d'Hebron,12,,Vall d'Hebron 12,23,06,28,2.1381366,41.4160523,Barcelona
+P940,037951,Bellavista,7,,Bellavista 7,17,05,23,2.1093637,41.4031167,Barcelona
+P941,701382,Número 2,1,,Número 2 1,40,03,12,2.1278339,41.3397602,Barcelona
+P942,216600,Montmany,22,,Montmany 22,12,06,31,2.1603467,41.4042026,Barcelona
+P943,158209,Hostafrancs de Sió,13,,Hostafrancs de Sió 13,14,03,15,2.144092,41.3740052,Barcelona
+P944,015755,Andròmeda,7,,Andròmeda 7,42,08,51,2.1764534,41.4431354,Barcelona
+P945,018505,Aragó,157,,Aragó 157,11,02,08,2.1554947,41.3852495,Barcelona
+P946,261478,Polvorí,10,,Polvorí 10,38,03,13,2.1428854,41.3636489,Barcelona
+P947,095007,Quatre Camins,14,,Quatre Camins 14,22,05,25,2.1294108,41.4088518,Barcelona
+P948,042306,Bilbao,130,,Bilbao 130,18,10,71,2.1978767,41.4071826,Barcelona
+P949,206607,Mecànica,22,,Mecànica 22,38,03,13,2.1377031,41.3593696,Barcelona
+P950,139805,Ganduxer,137,,Ganduxer 137,22,05,24,2.1307311,41.4035982,Barcelona
+P951,025500,Arquitectura,16,B,Arquitectura 16 B,35,07,40,2.140449,41.4295435,Barcelona
+P952,161407,Indústria,72,,Indústria 72,25,06,32,2.169256,41.4055375,Barcelona
+P953,225500,Nàpols,308,,Nàpols 308,25,06,32,2.1681265,41.4040636,Barcelona
+P954,240503,Palla,4,,Palla 4,02,01,02,2.1742341,41.382788,Barcelona
+P955,210808,Miquel Àngel,57,,Miquel Àngel 57,28,03,18,2.1327507,41.3775553,Barcelona
+P956,028600,Avellà,6,,Avellà 6,03,01,04,2.1778929,41.3857504,Barcelona
+P957,015700,Andreví,8,,Andreví 8,26,10,64,2.182438,41.4147672,Barcelona
+P958,044301,Bolívar,48,,Bolívar 48,23,06,28,2.1461278,41.4105378,Barcelona
+P959,148307,Gràcia,56,,Gràcia 56,07,02,07,2.1648675,41.3926133,Barcelona
+P960,357806,Verònica,2,,Verònica 2,02,01,02,2.177445,41.3809114,Barcelona
+P961,221407,Moratín,28,,Moratín 28,32,07,37,2.1531029,41.4249225,Barcelona
+P962,089004,Consell de Cent,299,,Consell de Cent 299,07,02,08,2.1622978,41.3886724,Barcelona
+P963,354900,Veciana,18,,Veciana 18,23,06,28,2.1420124,41.4197295,Barcelona
+P964,144805,Gènova,20,,Gènova 20,41,07,35,2.1699826,41.4176557,Barcelona
+P965,268003,Provença,132,,Provença 132,29,02,09,2.1509199,41.3866419,Barcelona
+P966,245008,Passerell,63,,Passerell 63,32,07,37,2.1591572,41.4209663,Barcelona
+P967,009708,Magatzems,14,,Magatzems 14,03,01,03,2.1881486,41.3809995,Barcelona
+P968,090502,Còrsega,496,,Còrsega 496,25,06,32,2.1702074,41.4045718,Barcelona
+P969,298707,Sant Crispí,2,,Sant Crispí 2,35,07,38,2.146898,41.422236,Barcelona
+P970,301608,Sant Fructuós,59,,Sant Fructuós 59,04,03,14,2.1457916,41.3708861,Barcelona
+P971,249304,Pere IV,323,I,Pere IV 323 I,20,10,71,2.2030103,41.4109131,Barcelona
+P972,328003,Sor Eulàlia d'Anzizu,33,,Sor Eulàlia d'Anzizu 33,34,04,21,2.1115052,41.3894575,Barcelona
+P973,152508,Guillem Tell,21,,Guillem Tell 21,06,05,27,2.1490231,41.4026539,Barcelona
+P974,206458,Major del Rectoret,183,,Major del Rectoret 183,17,05,22,2.095361,41.4326119,Barcelona
+P975,332204,Tavern,58,,Tavern 58,06,05,26,2.1426967,41.4004296,Barcelona
+P976,004001,Agullana,2,,Agullana 2,31,08,47,2.1684323,41.4347516,Barcelona
+P977,026300,Artemis,17,,Artemis 17,27,09,63,2.1823144,41.4196376,Barcelona
+P978,701278,Taulat,156,,Taulat 156,05,10,69,2.2098143,41.4022207,Barcelona
+P979,131600,Formentera,15,,Formentera 15,16,08,52,2.1845069,41.4434526,Barcelona
+P980,341704,Torres de Marina,20,,Torres de Marina 20,38,03,12,2.1486303,41.352561,Barcelona
+P981,350308,València,165,,València 165,11,02,08,2.1570354,41.3881343,Barcelona
+P982,235740,Orellana,43,,Orellana 43,17,05,22,2.0969889,41.4314235,Barcelona
+P983,314406,Santa Creu Olorda a Sarrià,209,,Santa Creu Olorda a Sarrià 209,17,05,22,2.0821744,41.4092031,Barcelona
+P984,092202,Cortada,70,,Cortada 70,35,07,38,2.1484455,41.4246285,Barcelona
+P985,214605,Molí,25,,Molí 25,16,08,52,2.1796974,41.4428733,Barcelona
+P986,183603,Llacuna,115,,Llacuna 115,18,10,66,2.1950063,41.4034225,Barcelona
+P987,257302,Pintor Tapiró,2,,Pintor Tapiró 2,28,04,20,2.118765,41.3782416,Barcelona
+P988,060308,Canonge Pibernat,16,,Canonge Pibernat 16,28,03,17,2.129536,41.3762858,Barcelona
+P989,143904,General Mitre,67,,General Mitre 67,17,05,24,2.1326348,41.397176,Barcelona
+P990,090502,Còrsega,436,,Còrsega 436,37,06,32,2.1667921,41.4019154,Barcelona
+P991,701152,Joaquim Xirau i Palau,4,,Joaquim Xirau i Palau 4,02,01,02,2.1763103,41.3783429,Barcelona
+P992,254406,Petrarca,9,,Petrarca 9,31,08,44,2.1666212,41.4297765,Barcelona
+P993,035606,Barri Vermell,31,,Barri Vermell 31,30,09,59,2.2030675,41.4340903,Barcelona
+P994,165408,Jaume Fabre,11,,Jaume Fabre 11,19,10,70,2.2191475,41.415435,Barcelona
+P995,238308,Pacífic,13,,Pacífic 13,27,09,61,2.1905692,41.4256706,Barcelona
+P996,238400,Padilla,390,,Padilla 390,25,07,33,2.1686137,41.4123834,Barcelona
+P997,120807,Favència,257,,Favència 257,42,08,50,2.1789597,41.4463167,Barcelona
+P998,243501,Panissars,176,,Panissars 176,28,03,18,2.1327972,41.3756958,Barcelona
+P999,009800,Almagro,9,,Almagro 9,42,08,51,2.1734086,41.442576,Barcelona

@@ -8,9 +8,14 @@
 
 # 0. Paràmetres de configuració 
 
+# Mesura del temps d'execució
+
+temps_inici <- proc.time()
+data_execucio <- Sys.time()
+
 library(here)
 
-n_participants <- 30L          
+n_participants <- 1000L          
 llavor <- 20270107L
 
 data_inici_estudi <- as.Date("2019-01-01")
@@ -853,8 +858,6 @@ valida(nrow(patrons_segona_residencia) == sum(amb_segona) * length(anys_estudi),
        "El patró de segona residència no té una fila per persona i any.")
 
 # Proporció de segones residències: prova binomial exacta contra 17,97 %
-# Amb pocs participants NO s'exigeix coincidencia exacta; nomes s'avisa si la
-# desviació es molt improbable sota la probabilitat teòrica (p < 0,01)
 
 p_obs_sr <- mean(participants_segona_residencia$te_segona_residencia)
 bt_sr <- stats::binom.test(sum(participants_segona_residencia$te_segona_residencia),
@@ -872,6 +875,38 @@ valida(nrow(distinct(situacio_laboral_anual, id_persona, any)) ==
        "Hi ha persones amb més d'una categoria laboral en un mateix any.")
 valida(setequal(unique(situacio_laboral_anual$any), anys_estudi),
        "Els anys de la situacio laboral no coincideixen amb 2019-2024.")
+
+# Distribució del nombre de canvis residencials vs. probabilitats fixades
+
+p_canvis <- c(0.70, 0.20, 0.07, 0.03)
+ct_canvis <- chisq.test(
+  as.vector(table(factor(n_canvis_persona, levels = 0:3))),
+  p = p_canvis
+)
+avisa(ct_canvis$p.value >= 0.01,
+      sprintf("Distribució del nombre de canvis residencials molt allunyada de la fixada (p = %.4f).",
+              ct_canvis$p.value))
+
+# Situació laboral: distribució de cada any vs. percentatges fixats
+
+for (a in anys_estudi) {
+  obs <- table(factor(
+    situacio_laboral_anual$situacio_laboral[situacio_laboral_anual$any == a],
+    levels = cats))
+  ct <- chisq.test(as.vector(obs), p = prob_laboral[as.character(a), ])
+  avisa(ct$p.value >= 0.01,
+        sprintf("Situació laboral %d molt allunyada dels percentatges fixats (p = %.4f).",
+                a, ct$p.value))
+}
+
+# Perfils de mobilitat vs. probabilitats fixades
+
+obs_perfils <- table(factor(trets_individuals$perfil_mobilitat,
+                            levels = perfils_mobilitat$nom))
+ct_perfils <- chisq.test(as.vector(obs_perfils), p = perfils_mobilitat$prob)
+avisa(ct_perfils$p.value >= 0.01,
+      sprintf("Perfils de mobilitat molt allunyats de les probabilitats fixades (p = %.4f).",
+              ct_perfils$p.value))
 
 # Hores: totals de 24 h i absència de valors negatius
 
@@ -1062,3 +1097,22 @@ readr::write_csv(resum_hores_tipus_dia,
                  file.path(carpeta_sortida, "resum_hores_tipus_dia.csv"))
 readr::write_csv(resum_hores_perfil,
                  file.path(carpeta_sortida, "resum_hores_perfil.csv"))
+
+# 13. Registre del temps d'execució
+
+temps_total <- proc.time() - temps_inici
+
+resultat_temps <- tibble(
+  participants = n_participants,
+  temps_segons = unname(temps_total["elapsed"]),
+  temps_minuts = unname(temps_total["elapsed"]) / 60,
+  data_execucio = data_execucio
+)
+
+readr::write_csv(
+  resultat_temps,
+  file.path(carpeta_sortida, "temps_execucio.csv")
+)
+
+print(resultat_temps)
+

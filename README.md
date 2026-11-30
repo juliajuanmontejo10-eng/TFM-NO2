@@ -44,6 +44,7 @@ no com estimacions representatives de l'exposició de la població.
 │   └── segona_residencia/     # només necessari per a l'script 00
 └── resultats/                 # sortides dels scripts
     ├── dades_sinteticues/
+    ├── descriptiva/
     ├── model1/ model2/ model3/
     ├── indicador/ comparacio/
     └── sensibilitat/ covid/
@@ -73,17 +74,19 @@ install.packages(c("here", "sf", "dplyr", "readr", "tibble", "tidyr",
 | `06_comparacio.R` | Comparació entre models (diferències, Bland-Altman, Spearman) | `resultats/comparacio/` |
 | `07_sensibilitat.R` | Sensibilitat del Model 3 als factors dels microambients i al temps | `resultats/sensibilitat/` |
 | `08_covid.R` | Escenari hipotètic de confinament de la COVID-19 (2020) | `resultats/covid/` |
+| `09_descriptiva_cohort.R` | Descriptiva de les dades sintètiques | `resultats/descriptiva/` |
 
 Els scripts 06, 07 i 08 són independents entre ells, però necessiten haver
-executat abans del 01 al 05.
+executat abans del 01 al 05.L'script 09 només necessita les dades generades 
+pel 01.
 
 ## Reproductibilitat
 
 - Les dades sintètiques es generen amb llavor fixa (`set.seed`). Per obtenir
   exactament les mateixes dades cal usar els mateixos fitxers d'entrada i una
   versió d'R compatible. 
-- Cada script comprova els resultats amb validacions automàtiques i s'atura
-  amb un missatge d'error si alguna falla.
+- Els scripts de generació i dels models comproven els resultats amb validacions 
+  automàtiques i s'aturen amb un missatge d'error si alguna falla.
 
 ## Dades d'entrada
 
