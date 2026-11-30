@@ -11,6 +11,11 @@
 #   - exposicio_no2_per_domicili_i_any.csv
 #   - validacio_espacial_model2.csv
 
+# Mesura del temps d'execució
+
+temps_inici <- proc.time()
+data_execucio <- Sys.time()
+
 library(here)
 library(sf)
 library(dplyr)
@@ -534,7 +539,7 @@ if (any(index_anual$dies_any != index_anual$dies_esperats)) {
   stop("Alguna persona no té tots els dies de residència d'algun any.")
 }
 
-print(index_anual, n = Inf)
+print(index_anual, n = 20)
 
 # 11. Sis valors anuals per participant 
 
@@ -591,3 +596,19 @@ write_csv(exposicio_domicilis,
           file.path(carpeta_resultats, "exposicio_no2_per_domicili_i_any.csv"))
 write_csv(validacio_espacial,
           file.path(carpeta_resultats, "validacio_espacial_model2.csv"))
+
+# 13. Registre del temps d'execució
+
+temps_total <- proc.time() - temps_inici
+
+resultat_temps <- tibble::tibble(
+  script = "03_model2.R",
+  participants = length(ids),
+  temps_segons = unname(temps_total["elapsed"]),
+  temps_minuts = unname(temps_total["elapsed"]) / 60,
+  data_execucio = data_execucio
+)
+
+readr::write_csv(resultat_temps,
+                 file.path(carpeta_resultats, "temps_execucio.csv"))
+print(resultat_temps)

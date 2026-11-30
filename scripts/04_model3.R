@@ -12,6 +12,11 @@
 #   - exposicio_NO2_sis_valors_model3_global.csv
 #   - resum_per_situacio_laboral_model3.csv
 
+# Mesura del temps d'execució
+
+temps_inici <- proc.time()
+data_execucio <- Sys.time()
+
 library(here)
 library(dplyr)
 library(readr)
@@ -378,3 +383,19 @@ write_csv(sis_valors_global,
           file.path(carpeta_resultats, "exposicio_NO2_sis_valors_model3_global.csv"))
 write_csv(resum_per_situacio,
           file.path(carpeta_resultats, "resum_per_situacio_laboral_model3.csv"))
+
+# 12. Registre del temps d'execució
+
+temps_total <- proc.time() - temps_inici
+
+resultat_temps <- tibble::tibble(
+  script = "04_model3.R",
+  participants = length(ids),
+  temps_segons = unname(temps_total["elapsed"]),
+  temps_minuts = unname(temps_total["elapsed"]) / 60,
+  data_execucio = data_execucio
+)
+
+readr::write_csv(resultat_temps,
+                 file.path(carpeta_resultats, "temps_execucio.csv"))
+print(resultat_temps)

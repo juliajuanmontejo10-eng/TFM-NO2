@@ -11,6 +11,11 @@
 #   - validacio_espacial_model1.csv
 #   - exposicio_NO2_sis_valors_model1.csv
 
+# Mesura del temps d'execució
+
+temps_inici <- proc.time()
+data_execucio <- Sys.time()
+
 library(here)
 library(sf)
 library(dplyr)
@@ -368,3 +373,19 @@ write_csv(
   exposicio_sis_valors,
   file.path(carpeta_resultats, "exposicio_NO2_sis_valors_model1.csv")
 )
+
+# 7. Registre del temps d'execució
+
+temps_total <- proc.time() - temps_inici
+
+resultat_temps <- tibble::tibble(
+  script = "02_model1.R",
+  participants = nrow(adreces),
+  temps_segons = unname(temps_total["elapsed"]),
+  temps_minuts = unname(temps_total["elapsed"]) / 60,
+  data_execucio = data_execucio
+)
+
+readr::write_csv(resultat_temps,
+                 file.path(carpeta_resultats, "temps_execucio.csv"))
+print(resultat_temps)

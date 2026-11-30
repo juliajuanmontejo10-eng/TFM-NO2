@@ -1,31 +1,1001 @@
 id,adreca,lon,lat
-P001,"Londres, 78, Barcelona, Spain",2.1498152,41.3926215
-P002,"Sant Pere, 4, Barcelona, Spain",2.1793977,41.4214689
-P003,"Valldaura, 223, Barcelona, Spain",2.1777272,41.4389179
-P004,"Mallorca, 659, Barcelona, Spain",2.189606,41.4142729
-P005,"Caçador, 7, Barcelona, Spain",2.1678933,41.4410875
-P006,"Torres, 21, Barcelona, Spain",2.17748,41.4469392
-P007,"Amargós, 10, Barcelona, Spain",2.174221,41.386216
-P008,"Nobel, 8, Barcelona, Spain",2.1897026,41.423273
-P009,"Comte d'Urgell, 210, Barcelona, Spain",2.1503286,41.3885553
-P010,"Berguedà, 8, Barcelona, Spain",2.1377838,41.3873408
-P011,"Consorts Sans Bernet, 23, Barcelona, Spain",2.1581631,41.4314324
-P012,"Boqueria, 2, Barcelona, Spain",2.1736182,41.3813087
-P013,"Fontova, 5, Barcelona, Spain",2.1847958,41.4108152
-P014,"Palafolls, 46, Barcelona, Spain",2.11425,41.4107668
-P015,"Longitudinal 11, 114, Barcelona, Spain",2.1207024,41.327116
-P016,"Nació, 53, Barcelona, Spain",2.1841935,41.4134509
-P017,"Torrelles, 84, Barcelona, Spain",2.178172,41.453007
-P018,"Or, 34, Barcelona, Spain",2.1572351,41.4045758
-P019,"Sant Feliu de Guíxols, 6, Barcelona, Spain",2.129018,41.3758676
-P020,"Castella, 16, Barcelona, Spain",2.1984825,41.4050336
-P021,"Sant Pacià, 4, Barcelona, Spain",2.1680327,41.378124
-P022,"Peira, 58, Barcelona, Spain",2.1689824,41.4322917
-P023,"Meridiana, 6, Barcelona, Spain",2.1871682,41.3923718
-P024,"Rosselló, 107, Barcelona, Spain",2.1485065,41.3868141
-P025,"Ítaca, 2, Barcelona, Spain",2.1830894,41.3771706
-P026,"Mateu, 11, Barcelona, Spain",2.1543232,41.404011
-P027,"Ciutat de Granada, 162, Barcelona, Spain",2.1912155,41.403746
-P028,"Energia, 35, Barcelona, Spain",2.1352529,41.3597134
-P029,"Santuari St Josep Muntanya, 19, Barcelona, Spain",2.1541825,41.4104078
-P030,"Rosselló, 200, Barcelona, Spain",2.1576508,41.3933577
+P001,"Sacedón, 18, Barcelona, Spain",2.1550492,41.4257742
+P002,"Mallorca, 197, Barcelona, Spain",2.1574963,41.3901609
+P003,"Buenos Aires, 10, Barcelona, Spain",2.1453891,41.3910711
+P004,"Puerto Príncipe, 52, Barcelona, Spain",2.1812796,41.4227727
+P005,"Gran de Gràcia, 112, Barcelona, Spain",2.1542186,41.4010408
+P006,"Badajoz, 163, Barcelona, Spain",2.190518,41.4022065
+P007,"Llull, 28, Barcelona, Spain",2.1907336,41.3925197
+P008,"Peu de la Creu, 11, Barcelona, Spain",2.1674863,41.3814228
+P009,"Guinardó, 213, Barcelona, Spain",2.1769318,41.4215309
+P010,"Can Toda, 40, Barcelona, Spain",2.1564053,41.4149815
+P011,"Gretel Ammann Martínez, 1, Barcelona, Spain",2.2068182,41.424538
+P012,"Baltasar Gracián, 18, Barcelona, Spain",2.1809302,41.4410082
+P013,"Berenguer de Palou, 23B, Barcelona, Spain",2.1916678,41.4232955
+P014,"Arc de Sant Agustí, 3, Barcelona, Spain",2.172284,41.3805211
+P015,"Còrsega, 309, Barcelona, Spain",2.1573288,41.3951521
+P016,"General Mitre, 200, Barcelona, Spain",2.144928,41.4054177
+P017,"Diagonal Mar, 5, Barcelona, Spain",2.2143238,41.4110233
+P018,"Font de Canyelles, 107, Barcelona, Spain",2.1742577,41.4411597
+P019,"Santa Engràcia, 12, Barcelona, Spain",2.177201,41.439277
+P020,"Sant Antoni Maria Claret, 295, Barcelona, Spain",2.1846396,41.4190105
+P021,"Borriana, 18, Barcelona, Spain",2.1912347,41.4304267
+P022,"Casp, 102, Barcelona, Spain",2.1774293,41.3942672
+P023,"Trèvol, 10K, Barcelona, Spain",2.1670018,41.4258245
+P024,"Samaniego, 62, Barcelona, Spain",2.1445351,41.422916
+P025,"Potosí, 3, Barcelona, Spain",2.2004143,41.4430115
+P026,"Longitudinal 7, 104, Barcelona, Spain",2.1187541,41.3281902
+P027,"Lucà, 15, Barcelona, Spain",2.1385567,41.411182
+P028,"Regàs, 13, Barcelona, Spain",2.1518726,41.3987274
+P029,"Navarro i Reverter, 3, Barcelona, Spain",2.1054868,41.4147709
+P030,"Aigües, 199, Barcelona, Spain",2.118202,41.4136884
+P031,"Santa Amàlia, 9, Barcelona, Spain",2.1642546,41.4303339
+P032,"Matanzas, 62, Barcelona, Spain",2.1824301,41.4241173
+P033,"Nou Pins, 102, Barcelona, Spain",2.1835076,41.4446781
+P034,"Las Navas de Tolosa, 391, Barcelona, Spain",2.1815076,41.4191935
+P035,"Gràcia, 295, Barcelona, Spain",2.1652076,41.4061038
+P036,"Hospital, 130, Barcelona, Spain",2.1669292000000002,41.3795674
+P037,"Finestrelles, 19, Barcelona, Spain",2.103086,41.3895346
+P038,"Coll, 53, Barcelona, Spain",2.1883101,41.4245071
+P039,"Santa Pau, 5, Barcelona, Spain",2.1788717,41.4282277
+P040,"Clos de Sant Francesc, 30, Barcelona, Spain",2.1214322,41.3985729
+P041,"Eduardo Conde, 11, Barcelona, Spain",2.1215865,41.3922607
+P042,"Motors, 191, Barcelona, Spain",2.1497573,41.3526757
+P043,"Est, 8, Barcelona, Spain",2.1736924,41.3772099
+P044,"Vallvidrera, 64, Barcelona, Spain",2.1112874,41.4093541
+P045,"Comte d'Urgell, 276, Barcelona, Spain",2.1465041,41.3914368
+P046,"Parc de la Budellera, 6, Barcelona, Spain",2.110826,41.4169756
+P047,"Guarderia, 14, Barcelona, Spain",2.1091334,41.4022876
+P048,"Brasil, 24E, Barcelona, Spain",2.1304135,41.3769151
+P049,"Bernat Martorell, 9, Barcelona, Spain",2.2123878,41.4186613
+P050,"Calàndries, 21, Barcelona, Spain",2.122663,41.3968444
+P051,"Santa Albina, 44B, Barcelona, Spain",2.15059,41.4241224
+P052,"Esquirol, 4, Barcelona, Spain",2.1797252,41.3843529
+P053,"Palau-solità, 9B, Barcelona, Spain",2.1854521,41.4560319
+P054,"25 de Novembre, 5, Barcelona, Spain",2.2060439,41.4236772
+P055,"Torre d'en Damians, 21, Barcelona, Spain",2.1432447,41.3768548
+P056,"August Font, 22, Barcelona, Spain",2.1334446,41.4193628
+P057,"Casafranca, 62, Barcelona, Spain",2.1088219,41.4163658
+P058,"Santa Perpètua, 9, Barcelona, Spain",2.1519202,41.407697400000004
+P059,"Comtes de Bell-lloc, 113, Barcelona, Spain",2.1368019,41.3811214
+P060,"Oristà, 5, Barcelona, Spain",2.1843448,41.4632878
+P061,"Mare de Déu del Carmel, 2, Barcelona, Spain",2.1406606,41.4116104
+P062,"Duero, 50, Barcelona, Spain",2.1643455,41.4293681
+P063,"Serrano, 32, Barcelona, Spain",2.1728747,41.4287714
+P064,"Finlàndia, 24, Barcelona, Spain",2.1352723,41.3746324
+P065,"Cienfuegos, 11, Barcelona, Spain",2.1844083,41.423957
+P066,"Mare de Déu de la Pau, 10, Barcelona, Spain",2.1317452,41.4043897
+P067,"Lisboa, 125, Barcelona, Spain",2.1517949,41.4263379
+P068,"J. V. Foix, 33, Barcelona, Spain",2.1202001,41.3949996
+P069,"Parc Logístic, 30, Barcelona, Spain",2.126219,41.3410341
+P070,"Sepúlveda, 182, Barcelona, Spain",2.1629362,41.383388
+P071,"Pablo Iglesias, 13, Barcelona, Spain",2.1810416,41.4430702
+P072,"Sarrià a Vallvidrera, 128, Barcelona, Spain",2.1113964,41.4073316
+P073,"Japó, 6, Barcelona, Spain",2.1775235,41.4405053
+P074,"Aigües, 81, Barcelona, Spain",2.1083024,41.4056465
+P075,"Amigó, 23, Barcelona, Spain",2.1451233,41.3946861
+P076,"Comte d'Urgell, 244, Barcelona, Spain",2.1479659,41.3903294
+P077,"Dos de Maig, 261, Barcelona, Spain",2.1802629,41.408266
+P078,"Valls, 9, Barcelona, Spain",2.1480892,41.3708449
+P079,"Immaculada, 34, Barcelona, Spain",2.124612,41.4067222
+P080,"Port de Ningbo, 11, Barcelona, Spain",2.1610845,41.3327181
+P081,"Sant Francesc Xavier, 11, Barcelona, Spain",2.1782913,41.441634
+P082,"Badal, 27, Barcelona, Spain",2.13406,41.3665146
+P083,"Francisco Giner, 36, Barcelona, Spain",2.1587996,41.3994932
+P084,"Lugo, 33, Barcelona, Spain",2.1567424,41.4234256
+P085,"Santa Teresa, 5A, Barcelona, Spain",2.1573951,41.4245142
+P086,"Rambla, 12, Barcelona, Spain",2.176414,41.3777077
+P087,"Palmeres, 5B, Barcelona, Spain",2.185929,41.4324074
+P088,"Josep Soldevila, 41C, Barcelona, Spain",2.1945999,41.4328308
+P089,"Baldomer Girona, 40, Barcelona, Spain",2.1347054,41.4280669
+P090,"Formentera, 38, Barcelona, Spain",2.1848933,41.4441892
+P091,"Puigcerdà, 62, Barcelona, Spain",2.2137143,41.4122776
+P092,"Moles, 29, Barcelona, Spain",2.1726676,41.3874456
+P093,"Arenys, 96, Barcelona, Spain",2.1467085,41.4230539
+P094,"Gran de Sant Andreu, 459, Barcelona, Spain",2.1880396,41.4422626
+P095,"Carrasco i Formiguera, 20, Barcelona, Spain",2.1221758,41.402326
+P096,"Olivé i Maristany, 7, Barcelona, Spain",2.2051679,41.4057309
+P097,"Desfar, 9, Barcelona, Spain",2.1762726,41.4291396
+P098,"Foixarda, 8, Barcelona, Spain",2.1476103,41.3679188
+P099,"General Bassols, 9, Barcelona, Spain",2.1988421,41.3935854
+P100,"Olot, 13, Barcelona, Spain",2.1531078,41.4134771
+P1000,"Pelfort, 14, Barcelona, Spain",2.1001781,41.4132419
+P101,"Ratés, 11, Barcelona, Spain",2.1890935,41.3990093
+P102,"Ramon Albó, 47, Barcelona, Spain",2.1770731,41.4264713
+P103,"Sena, 5, Barcelona, Spain",2.1168995,41.3776074
+P104,"Sant Antoni Maria Claret, 211, Barcelona, Spain",2.1792536,41.4150283
+P105,"Aragó, 602, Barcelona, Spain",2.1876794,41.4089901
+P106,"Ramis, 5, Barcelona, Spain",2.1612946,41.4025648
+P107,"Ca n'Oliva, 88, Barcelona, Spain",2.2023398,41.4259668
+P108,"Sarrià a Vallvidrera, 103, Barcelona, Spain",2.111944,41.4079809
+P109,"Cifuentes, 8, Barcelona, Spain",2.1562558,41.4248634
+P110,"Teodor Roviralta, 27, Barcelona, Spain",2.1333358,41.4137196
+P111,"Galileu, 184, Barcelona, Spain",2.1334031,41.3816076
+P112,"Sant Antoni Maria Claret, 400, Barcelona, Spain",2.1828771,41.4174537
+P113,"Sardenya, 441, Barcelona, Spain",2.166505,41.4084382
+P114,"Guineueta Vella, 32, Barcelona, Spain",2.1641616,41.44356
+P115,"Alella, 11, Barcelona, Spain",2.1804682,41.4313848
+P116,"Gran Vista, 158, Barcelona, Spain",2.1574582,41.4188558
+P117,"Orellana, 13, Barcelona, Spain",2.0961289,41.4287894
+P118,"Guarderia, 12, Barcelona, Spain",2.1091334,41.4022876
+P119,"Fernando Pessoa, 33, Barcelona, Spain",2.19293,41.4416239
+P120,"Castell d'Argençola, 74, Barcelona, Spain",2.1724183,41.4524494
+P121,"Fluvià, 64, Barcelona, Spain",2.2071037,41.4070377
+P122,"Venècia, 37, Barcelona, Spain",2.1548731,41.4353151
+P123,"Aribau, 68, Barcelona, Spain",2.1588837,41.3888748
+P124,"Mare Eterna, 35, Barcelona, Spain",2.2031929,41.4347618
+P125,"Hondures, 27, Barcelona, Spain",2.1902361,41.419441
+P126,"Llobet i Vall-llosera, 38, Barcelona, Spain",2.1709597,41.4225741
+P127,"Ciutat de Granada, 79, Barcelona, Spain",2.1962589,41.3996025
+P128,"Doctor Giné i Partagàs, 66, Barcelona, Spain",2.1910507,41.3793656
+P129,"Béjar, 58, Barcelona, Spain",2.1446485,41.3779185
+P130,"Sant Joan, 73, Barcelona, Spain",2.1714706,41.397639
+P131,"Sol, 13, Barcelona, Spain",2.1566607,41.4018904
+P132,"República Argentina, 22, Barcelona, Spain",2.1478158,41.4080046
+P133,"Espasa, 6, Barcelona, Spain",2.1144311,41.3966386
+P134,"Torrent de les Flors, 58, Barcelona, Spain",2.1603096,41.4061785
+P135,"Capità Arenas, 35, Barcelona, Spain",2.1252649,41.3918408
+P136,"Poeta Cabanyes, 32, Barcelona, Spain",2.1651889,41.3736341
+P137,"Pujades, 95, Barcelona, Spain",2.1955766,41.3979392
+P138,"Foradada, 54, Barcelona, Spain",2.19158,41.4519726
+P139,"Anna Rúbies, 5, Barcelona, Spain",2.0880546,41.4225887
+P140,"Putxet, 30, Barcelona, Spain",2.1432792,41.4057113
+P141,"Pere Blai, 40, Barcelona, Spain",2.2141562,41.4192812
+P142,"Sant Joan de Malta, 56, Barcelona, Spain",2.1941172,41.4074587
+P143,"Longitudinal 6, 113, Barcelona, Spain",2.1129335,41.329432
+P144,"Poeta Cabanyes, 26, Barcelona, Spain",2.1653025,41.3738044
+P145,"Padilla, 359, Barcelona, Spain",2.1704262,41.4106998
+P146,"Llacuna, 98, Barcelona, Spain",2.1966333,41.4029998
+P147,"Carme, 52, Barcelona, Spain",2.1682591,41.381342
+P148,"Drassanes, 24, Barcelona, Spain",2.1727878,41.3769398
+P149,"Transversal 11, 3, Barcelona, Spain",2.1149363,41.3289067
+P150,"Sant Pau, 103, Barcelona, Spain",2.1686577,41.3757904
+P151,"Flors, 14, Barcelona, Spain",2.1678315,41.375942
+P152,"Safareigs, 22, Barcelona, Spain",2.1891178,41.380926
+P153,"Ramon Albó, 38, Barcelona, Spain",2.1774549,41.4253362
+P154,"Maragall, 146, Barcelona, Spain",2.1785835,41.4229619
+P155,"Paral·lel, 25, Barcelona, Spain",2.173555,41.3745593
+P156,"Jean C. N. Forestier, 15, Barcelona, Spain",2.1531242,41.3696789
+P157,"Redemptor, 4, Barcelona, Spain",2.1627596,41.4133071
+P158,"Saragossa, 15, Barcelona, Spain",2.150569,41.4010599
+P159,"Jocs Florals, 96, Barcelona, Spain",2.1353409,41.3725901
+P160,"Sardenya, 516, Barcelona, Spain",2.1632286,41.4114117
+P161,"Martí i Alsina, 20, Barcelona, Spain",2.1609382,41.4322553
+P162,"Josep Solé i Barberà, 8, Barcelona, Spain",2.1735404,41.4451381
+P163,"Sant Alexandre, 55, Barcelona, Spain",2.1637212,41.4290649
+P164,"Guitert, 2, Barcelona, Spain",2.190207,41.3800824
+P165,"Gran Vista, 93, Barcelona, Spain",2.1601493,41.4199484
+P166,"València, 225, Barcelona, Spain",2.1610708,41.3911457
+P167,"Puig Aguilar, 6, Barcelona, Spain",2.1041722,41.3885181
+P168,"Escoles Pies, 42, Barcelona, Spain",2.1322073,41.3993044
+P169,"Joan de Peguera, 18, Barcelona, Spain",2.1816073,41.4126985
+P170,"Prim, 127, Barcelona, Spain",2.2071999,41.4198172
+P171,"Gomis, 18, Barcelona, Spain",2.1426927,41.4118902
+P172,"Baluard, 15, Barcelona, Spain",2.1886294,41.381004
+P173,"Sant Genís a Horta, 64, Barcelona, Spain",2.1506441,41.4292134
+P174,"Palamós, 87, Barcelona, Spain",2.1872776,41.4525224
+P175,"Ciutat d'Asunción, 78, Barcelona, Spain",2.1987213,41.4462257
+P176,"Corts, 291, Barcelona, Spain",2.1347624,41.3867784
+P177,"Comte Borrell, 311, Barcelona, Spain",2.1457118,41.3899258
+P178,"Mare de Déu de Montserrat, 66, Barcelona, Spain",2.2058462,41.4306714
+P179,"Torrelles, 11, Barcelona, Spain",2.1796283,41.4569521
+P180,"Volta de la Perdiu, 5, Barcelona, Spain",2.1769675,41.3864576
+P181,"Doctor Bové, 142, Barcelona, Spain",2.1596185,41.420394
+P182,"Feliu i Codina, 52, Barcelona, Spain",2.1619379,41.434484
+P183,"Torrent de Perera, 28, Barcelona, Spain",2.1915415,41.4547644
+P184,"Escultor Ordóñez, 87, Barcelona, Spain",2.1758016,41.4350288
+P185,"Bigai, 7, Barcelona, Spain",2.1328013,41.4052199
+P186,"Eusebi Planas, 16, Barcelona, Spain",2.1377514,41.3766983
+P187,"Urrutia, 17, Barcelona, Spain",2.1649172,41.4362205
+P188,"Doctor Roux, 32, Barcelona, Spain",2.131631,41.3963317
+P189,"Aigües, 162B, Barcelona, Spain",2.1102491,41.4123766
+P190,"Major de Sarrià, 39, Barcelona, Spain",2.1235216,41.3971785
+P191,"Portadores, 2, Barcelona, Spain",2.1817406,41.3824786
+P192,"Agudes, 58A, Barcelona, Spain",2.1786291,41.4632474
+P193,"Santa Carolina, 46, Barcelona, Spain",2.1711424,41.4115858
+P194,"Pons i Gallarza, 83, Barcelona, Spain",2.1858593,41.4354823
+P195,"Sant Miquel, 20, Barcelona, Spain",2.1916833,41.3769866
+P196,"Port de Miami, 13, Barcelona, Spain",2.1587093,41.3333777
+P197,"Sant Jaume, 16, Barcelona, Spain",2.1519277,41.4273719
+P198,"Lluís Pericot, 10, Barcelona, Spain",2.1237111,41.3887721
+P199,"Móra la Nova, 21, Barcelona, Spain",2.1506908,41.419244
+P200,"Fonolleda, 11, Barcelona, Spain",2.1002138,41.4127261
+P201,"Mare de Déu de Montserrat, 58, Barcelona, Spain",2.1639152,41.4144774
+P202,"Tavern, 26, Barcelona, Spain",2.1447652,41.3987054
+P203,"Doctor Trueta, 79, Barcelona, Spain",2.1957998,41.393011
+P204,"Europa, 10, Barcelona, Spain",2.1284853,41.3866338
+P205,"Sardenya, 430, Barcelona, Spain",2.1669049,41.40841
+P206,"Dante Alighieri, 73B, Barcelona, Spain",2.1580799,41.4276241
+P207,"Moscou, 28, Barcelona, Spain",2.1941306,41.3901005
+P208,"Santa Eulàlia, 16, Barcelona, Spain",2.1153712,41.4039778
+P209,"Alonso Cano, 14, Barcelona, Spain",2.1733793,41.4416294
+P210,"Lleó XIII, 11I, Barcelona, Spain",2.1370656,41.4113822
+P211,"Callao, 15, Barcelona, Spain",2.1429405,41.3761869
+P212,"Rogent, 70, Barcelona, Spain",2.1837101,41.4099907
+P213,"Maresme, 177, Barcelona, Spain",2.206622,41.4190516
+P214,"Guinardó, 247, Barcelona, Spain",2.177242,41.4231714
+P215,"Llobregós, 39, Barcelona, Spain",2.1605149,41.4264372
+P216,"Maria Auxiliadora, 22, Barcelona, Spain",2.1289773,41.3949798
+P217,"Garrofers, 67, Barcelona, Spain",2.1766145,41.4381065
+P218,"Trèmol, 16, Barcelona, Spain",2.0951162,41.4318376
+P219,"Harmonia, 25, Barcelona, Spain",2.1428105,41.4338946
+P220,"Rosselló, 534, Barcelona, Spain",2.1807891,41.410662
+P221,"Espronceda, 331, Barcelona, Spain",2.1906714,41.4157158
+P222,"Mig del Turó, 30, Barcelona, Spain",2.1722791,41.4196196
+P223,"Paronas, Francesc Comas, 1, Barcelona, Spain",2.1349848,41.3694665
+P224,"Pare Pérez del Pulgar, 87, Barcelona, Spain",2.193255,41.4539004
+P225,"Espronceda, 243, Barcelona, Spain",2.196052,41.4116662
+P226,"Castellar, 1, Barcelona, Spain",2.1485379,41.4403835
+P227,"Francesc Tàrrega, 38, Barcelona, Spain",2.1804693,41.4233008
+P228,"Amarant, 5, Barcelona, Spain",2.0970076,41.4254701
+P229,"Sepúlveda, 102, Barcelona, Spain",2.1579388,41.3796305
+P230,"Sant Miquel, 4, Barcelona, Spain",2.1776062,41.3818564
+P231,"Sant Pere d'Abanto, 19, Barcelona, Spain",2.1428648,41.3717739
+P232,"Tenor Masini, 69, Barcelona, Spain",2.1315284,41.3779532
+P233,"Sant Andreu, 69, Barcelona, Spain",2.1869595,41.4341534
+P234,"Dante Alighieri, 141, Barcelona, Spain",2.1544424,41.4260001
+P235,"Transversal 6, 22, Barcelona, Spain",2.1135941,41.3334562
+P236,"Arquitecte Sert, 30, Barcelona, Spain",2.1972372,41.3924693
+P237,"Tordera, 19, Barcelona, Spain",2.1606537,41.401009
+P238,"Mas Guimbau, 42, Barcelona, Spain",2.090552,41.4252213
+P239,"Pizarro, 2, Barcelona, Spain",2.1879966,41.3822781
+P240,"Favència, 56, Barcelona, Spain",2.1650761,41.440033
+P241,"Villarroel, 253I, Barcelona, Spain",2.1473319,41.3918057
+P242,"Jadraque, 3, Barcelona, Spain",2.1550254,41.4251186
+P243,"Sant Vicenç, 8, Barcelona, Spain",2.1653918,41.3807857
+P244,"Mistral, 63, Barcelona, Spain",2.1546451,41.3759031
+P245,"Xuclà, 1, Barcelona, Spain",2.1709431,41.382957
+P246,"Almassora, 10, Barcelona, Spain",2.1899609,41.4516546
+P247,"Pallars, 109, Barcelona, Spain",2.1911385,41.3963826
+P248,"Trèmol, 15I, Barcelona, Spain",2.0946376,41.4317358
+P249,"Claramunt, 45, Barcelona, Spain",2.206451,41.4370871
+P250,"Rio de Janeiro, 135, Barcelona, Spain",2.1855173,41.442825
+P251,"Litoral, 65, Barcelona, Spain",2.2082033,41.3966999
+P252,"Santa Engràcia, 119, Barcelona, Spain",2.1798979,41.4422865
+P253,"Sant Cugat, 62, Barcelona, Spain",2.1381316,41.4208667
+P254,"Musitu, 15, Barcelona, Spain",2.1403543,41.4059106
+P255,"Diagonal, 557, Barcelona, Spain",2.1349192,41.3897987
+P256,"Panamà, 12, Barcelona, Spain",2.1079836,41.395779
+P257,"Mascaró, 23, Barcelona, Spain",2.1748665,41.4243209
+P258,"Colomer, 4, Barcelona, Spain",2.2036947,41.4030391
+P259,"Còdols, 14B, Barcelona, Spain",2.1781008,41.3796518
+P260,"Vidriol, 4, Barcelona, Spain",2.1458079,41.3745233
+P261,"Magdalenes, 19, Barcelona, Spain",2.1745391,41.3862812
+P262,"Tamarit, 118, Barcelona, Spain",2.158988,41.377025
+P263,"Provença, 393, Barcelona, Spain",2.1716426,41.4025101
+P264,"Vila i Vilà, 42, Barcelona, Spain",2.1707881,41.3737104
+P265,"Trinquet, 2, Barcelona, Spain",2.1209191,41.3956322
+P266,"Turó de la Rovira, 27, Barcelona, Spain",2.1605901,41.4193662
+P267,"Major de Can Caralleu, 21, Barcelona, Spain",2.1096484,41.4025373
+P268,"Rio de Janeiro, 58, Barcelona, Spain",2.1804344,41.4364296
+P269,"Fontanet, 7, Barcelona, Spain",2.1563077,41.4326874
+P270,"Ardèvol, 14, Barcelona, Spain",2.2055926,41.4373908
+P271,"Escòcia, 123, Barcelona, Spain",2.1776895,41.428581
+P272,"Santa Creu Olorda a Sarrià, 216, Barcelona, Spain",2.0821483,41.4093526
+P273,"Santa Otília, 9B, Barcelona, Spain",2.160627,41.4228407
+P274,"Alt de Gironella, 51, Barcelona, Spain",2.1321682,41.3962432
+P275,"Provença, 194, Barcelona, Spain",2.154612,41.3894163
+P276,"Sales i Ferré, 20, Barcelona, Spain",2.1733674,41.4196865
+P277,"Rogent, 94B, Barcelona, Spain",2.1827864,41.4109965
+P278,"Ponts de La Maquinista, 3, Barcelona, Spain",2.1980665,41.4407436
+P279,"Roger, 13, Barcelona, Spain",2.1263025,41.3766874
+P280,"Corts Catalanes, 781, Barcelona, Spain",2.1849921,41.4023094
+P281,"Costa Brava, 34, Barcelona, Spain",2.2018604,41.4379893
+P282,"Getsemaní, 2, Barcelona, Spain",2.1397488,41.4248805
+P283,"Pons i Gallarza, 32, Barcelona, Spain",2.1877681,41.4355074
+P284,"Gran Vista, 11, Barcelona, Spain",2.1642906,41.4201273
+P285,"Santander, 134, Barcelona, Spain",2.208481,41.4349306
+P286,"Martí i Franquès, 23, Barcelona, Spain",2.1197216,41.3814723
+P287,"Maladeta, 44, Barcelona, Spain",2.1754667,41.4330574
+P288,"Alta de les Roquetes, 228, Barcelona, Spain",2.1678846,41.448495
+P289,"Sardenya, 119, Barcelona, Spain",2.1831432,41.3958359
+P290,"Ercilla, 49, Barcelona, Spain",2.1717484,41.4207544
+P291,"Senillosa, 1, Barcelona, Spain",2.1251105,41.3956575
+P292,"Sant Antoni, 17, Barcelona, Spain",2.1631718,41.3806836
+P293,"Cardedeu, 6, Barcelona, Spain",2.1446567,41.4151276
+P294,"Palafolls, 49, Barcelona, Spain",2.114258,41.4109032
+P295,"Castillejos, 223, Barcelona, Spain",2.1815383,41.4039108
+P296,"Sant Pere Més Baix, 42, Barcelona, Spain",2.1777591,41.3874291
+P297,"Argullós, 87, Barcelona, Spain",2.1813242,41.4417755
+P298,"Alexandre Galí, 3, Barcelona, Spain",2.1812228,41.4239782
+P299,"Portal de l'Àngel, 24, Barcelona, Spain",2.1728671,41.3859101
+P300,"Horta a Cerdanyola, 157, Barcelona, Spain",2.1433509,41.4466129
+P301,"Treball, 75, Barcelona, Spain",2.2087086,41.4106563
+P302,"Bolívia, 75, Barcelona, Spain",2.1919454,41.4036959
+P303,"Nogués, 42, Barcelona, Spain",2.1658281,41.408479
+P304,"Varsòvia, 5, Barcelona, Spain",2.1765841,41.4238594
+P305,"Urrutia, 1, Barcelona, Spain",2.1635801,41.436521
+P306,"Cisell, 618, Barcelona, Spain",2.1429999,41.3530247
+P307,"Verdum, 53, Barcelona, Spain",2.1731462,41.4369691
+P308,"Salvat Papasseit, 12, Barcelona, Spain",2.1914168,41.3818157
+P309,"Molí, 41, Barcelona, Spain",2.1802609,41.4435341
+P310,"Baliarda, 70, Barcelona, Spain",2.1864683,41.4370116
+P311,"Bosch i Gimpera, 18, Barcelona, Spain",2.1184487,41.3948717
+P312,"Mallorca, 662, Barcelona, Spain",2.1898654,41.4141895
+P313,"Ventura Plaja, 30, Barcelona, Spain",2.1259747,41.3745582
+P314,"Acer, 7, Barcelona, Spain",2.1388318,41.3495225
+P315,"Tarragona, 82, Barcelona, Spain",2.1458618,41.3783611
+P316,"Andrade, 184, Barcelona, Spain",2.2033705,41.4175115
+P317,"Estadella, 17, Barcelona, Spain",2.1956066,41.43377
+P318,"Turó de l'Alzina, 16, Barcelona, Spain",2.0838405,41.4253593
+P319,"Francesc Alegre, 31I, Barcelona, Spain",2.1650278,41.4168281
+P320,"Fusteria, 12, Barcelona, Spain",2.1810632,41.3812379
+P321,"Consell de Cent, 613, Barcelona, Spain",2.1856506000000002,41.4062786
+P322,"Cardenal Reig, 44, Barcelona, Spain",2.1182407,41.3788149
+P323,"Agullana, 11, Barcelona, Spain",2.167943,41.4348002
+P324,"Cinca, 3, Barcelona, Spain",2.1919779,41.4354673
+P325,"Rubén Darío, 30, Barcelona, Spain",2.18829,41.4342046
+P326,"Meridiana, 155, Barcelona, Spain",2.1864655,41.4121077
+P327,"Plom, 2, Barcelona, Spain",2.1360372,41.3517076
+P328,"Roger de Flor, 138, Barcelona, Spain",2.1759336,41.3964478
+P329,"Nou de la Rambla, 114, Barcelona, Spain",2.1692813,41.3743751
+P330,"Pineda, 161, Barcelona, Spain",2.1848403,41.4666448
+P331,"Concepción Arenal, 252, Barcelona, Spain",2.1844931,41.4317471
+P332,"Formentera, 2C, Barcelona, Spain",2.1842622,41.4423386
+P333,"Nació, 5, Barcelona, Spain",2.1862523,41.4124394
+P334,"Longitudinal 5, 53, Barcelona, Spain",2.1193951,41.3309113
+P335,"Miramar, 12, Barcelona, Spain",2.161579,41.3686439
+P336,"Llorens i Barba, 47, Barcelona, Spain",2.1704883,41.4121374
+P337,"Ballester, 54B, Barcelona, Spain",2.1473238,41.4080814
+P338,"Willy Brandt, 10, Barcelona, Spain",2.2180256,41.4093313
+P339,"Corts Catalanes, 308, Barcelona, Spain",2.1464701,41.3727003
+P340,"Hospital, 132, Barcelona, Spain",2.1668637,41.3795616
+P341,"Berlín, 69, Barcelona, Spain",2.1397344,41.3837445
+P342,"Corts Catalanes, 338, Barcelona, Spain",2.1477924,41.3736997
+P343,"Salvador Espriu, 83, Barcelona, Spain",2.2005918,41.3918411
+P344,"Mare de Déu de Montserrat, 242, Barcelona, Spain",2.1748103,41.4223366
+P345,"Sant Jaume, 2, Barcelona, Spain",2.1769151,41.3823272
+P346,"Vent, 36, Barcelona, Spain",2.1614597,41.4321017
+P347,"Hostal de Sant Antoni, 6, Barcelona, Spain",2.181874,41.3858006
+P348,"Julià, 6, Barcelona, Spain",2.1612641,41.3701275
+P349,"Fabra i Puig, 253, Barcelona, Spain",2.1725147,41.4302201
+P350,"Vall d'Hebron, 15, Barcelona, Spain",2.1365623,41.4162332
+P351,"Ausiàs Marc, 27, Barcelona, Spain",2.1751874,41.3911649
+P352,"Esparreguera, 1, Barcelona, Spain",2.1568445,41.3983567
+P353,"Formentera, 47, Barcelona, Spain",2.1848591,41.4444503
+P354,"Lluís Dalmau, 40, Barcelona, Spain",2.212334,41.4187982
+P355,"Prada, 2, Barcelona, Spain",2.2119841,41.4193611
+P356,"Bonanova, 67, Barcelona, Spain",2.1268398,41.4028167
+P357,"Universal, 27, Barcelona, Spain",2.1620939,41.4371473
+P358,"Enamorats, 128B, Barcelona, Spain",2.1843634,41.4076558
+P359,"Turó de la Trinitat, 92, Barcelona, Spain",2.191507,41.4528764
+P360,"Foc Follet, 78, Barcelona, Spain",2.2054433,41.4344731
+P361,"Xile, 42, Barcelona, Spain",2.1133635,41.3788629
+P362,"Carroç, 16, Barcelona, Spain",2.1077727,41.4083519
+P363,"Freixa, 54, Barcelona, Spain",2.1399906,41.3992384
+P364,"Consell de Cent, 254, Barcelona, Spain",2.161084,41.3874819
+P365,"Sant Cugat, 337, Barcelona, Spain",2.1312024,41.4315507
+P366,"Onze de Setembre, 6, Barcelona, Spain",2.1945972,41.4301384
+P367,"Riera de Cassoles, 7, Barcelona, Spain",2.1509735,41.4015465
+P368,"Pare Laínez, 41, Barcelona, Spain",2.1659057,41.407387
+P369,"Sant Cebrià, 110I, Barcelona, Spain",2.1370025,41.4371734
+P370,"Mozart, 14, Barcelona, Spain",2.1583931,41.3992752
+P371,"Torre Vélez, 6, Barcelona, Spain",2.1775422,41.4160966
+P372,"Laietana, 24B, Barcelona, Spain",2.1783244,41.3844124
+P373,"Bassols, 15, Barcelona, Spain",2.1839134,41.4090214
+P374,"Castillejos, 423, Barcelona, Spain",2.1690558,41.4134134
+P375,"Verdi, 179, Barcelona, Spain",2.1528357,41.407867
+P376,"Castillejos, 156, Barcelona, Spain",2.1856587,41.4010409
+P377,"Roma, 128, Barcelona, Spain",2.1541815,41.3849698
+P378,"Massens, 77B, Barcelona, Spain",2.1556572,41.4091748
+P379,"Las Navas de Tolosa, 276, Barcelona, Spain",2.1872528,41.4151585
+P380,"Riells, 53, Barcelona, Spain",2.1674247,41.434718
+P381,"Rocafort, 107, Barcelona, Spain",2.1524184,41.3798231
+P382,"Isadora Duncan, 67, Barcelona, Spain",2.1464705,41.4286542
+P383,"Major de Sarrià, 44, Barcelona, Spain",2.1236189,41.3972829
+P384,"Fluvià, 192B, Barcelona, Spain",2.1986184,41.4134994
+P385,"Agudes, 10, Barcelona, Spain",2.1762903,41.4616797
+P386,"Taulat, 5S, Barcelona, Spain",2.200795,41.3958756
+P387,"Sant Joan, 191, Barcelona, Spain",2.1633102,41.4038056
+P388,"Marina, 73, Barcelona, Spain",2.1896028,41.3924168
+P389,"Alzinar, 18B, Barcelona, Spain",2.1828262,41.4619607
+P390,"Horta a Cerdanyola, 156, Barcelona, Spain",2.1410158,41.4471505
+P391,"García-Mariño, 2, Barcelona, Spain",2.1358033,41.4124157
+P392,"Lope de Vega, 139, Barcelona, Spain",2.2013972,41.4059206
+P393,"Solé i Pla, 26, Barcelona, Spain",2.0893508,41.426289
+P394,"Pantà de Tremp, 24, Barcelona, Spain",2.1547234,41.4252683
+P395,"Aiguablava, 66, Barcelona, Spain",2.1861933,41.4509774
+P396,"Turull, 26, Barcelona, Spain",2.1481797,41.4145188
+P397,"Salvador Espriu, 85, Barcelona, Spain",2.2005918,41.3918411
+P398,"Campo Florido, 2, Barcelona, Spain",2.1831272,41.4214007
+P399,"Pons i Serra, 4, Barcelona, Spain",2.1155989,41.3975135
+P400,"Turó de l'Alzina, 22, Barcelona, Spain",2.0838405,41.4253593
+P401,"Espaseria, 7, Barcelona, Spain",2.1823405,41.3833282
+P402,"Carders, 34, Barcelona, Spain",2.1804087,41.3870001
+P403,"Salses, 78, Barcelona, Spain",2.1567986,41.4347587
+P404,"Scala Dei, 33, Barcelona, Spain",2.1555537,41.4401496
+P405,"Súria, 9, Barcelona, Spain",2.1337672,41.3700151
+P406,"Puig de Jorba, 31B, Barcelona, Spain",2.1804423,41.4662228
+P407,"Dante Alighieri, 177, Barcelona, Spain",2.1525282,41.4249875
+P408,"Laietana, 36, Barcelona, Spain",2.1767029,41.3857804
+P409,"Vallmajor, 7, Barcelona, Spain",2.1386538,41.3971985
+P410,"Unió, 16, Barcelona, Spain",2.2053467,41.4011537
+P411,"Ernest Lluch i Martín, 9, Barcelona, Spain",2.2220771,41.4123379
+P412,"Agricultura, 225, Barcelona, Spain",2.2019825,41.4174452
+P413,"Porta, 20, Barcelona, Spain",2.1744618,41.432644
+P414,"Riudecanyes, 5, Barcelona, Spain",2.1792981,41.4525836
+P415,"Litoral, 111, Barcelona, Spain",2.2221245,41.4089301
+P416,"Viladecans, 4, Barcelona, Spain",2.139358,41.36935
+P417,"Mestres Casals i Martorell, 13, Barcelona, Spain",2.1786014,41.3871448
+P418,"Roger, 1, Barcelona, Spain",2.1254613,41.3763539
+P419,"Àlaba, 83, Barcelona, Spain",2.1922586,41.3975689
+P420,"Lloret de Mar, 71, Barcelona, Spain",2.1575756,41.4360592
+P421,"Santa Dorotea, 3, Barcelona, Spain",2.1455419,41.3716513
+P422,"Boix, 9, Barcelona, Spain",2.0993726,41.4253112
+P423,"Puigcerdà, 249, Barcelona, Spain",2.2031244,41.4199991
+P424,"Gomis, 2, Barcelona, Spain",2.1411933,41.4121661
+P425,"Cobalt, 23, Barcelona, Spain",2.1387014,41.3548051
+P426,"Puig de Jorba, 41, Barcelona, Spain",2.1808519,41.4667636
+P427,"Sarrià a Vallvidrera, 90, Barcelona, Spain",2.1109406,41.4083959
+P428,"Bernat Desclot, 12, Barcelona, Spain",2.2117951,41.4195678
+P429,"Montnegre, 24, Barcelona, Spain",2.1384863,41.3869335
+P430,"Lliçà, 36, Barcelona, Spain",2.171755,41.4537455
+P431,"Joan Güell, 222, Barcelona, Spain",2.1296859,41.3863834
+P432,"Clot, 69, Barcelona, Spain",2.1884471,41.4084959
+P433,"Còrsega, 267, Barcelona, Spain",2.1553788,41.3936819
+P434,"Fabra i Puig, 383, Barcelona, Spain",2.1630144,41.4331864
+P435,"Josep Pallach, 19, Barcelona, Spain",2.1499919,41.4336161
+P436,"Cel del Tibidabo, 4, Barcelona, Spain",2.1195184,41.4228128
+P437,"Catalunya, 22, Barcelona, Spain",2.1664359,41.3890998
+P438,"Sant Pere Més Baix, 75, Barcelona, Spain",2.1792946,41.3890207
+P439,"Maragall, 180, Barcelona, Spain",2.1764822,41.4253388
+P440,"Dalt, 10, Barcelona, Spain",2.1518096,41.4082006
+P441,"Baluard, 49, Barcelona, Spain",2.1897269,41.3782313
+P442,"General Mendoza, 10, Barcelona, Spain",2.1414968,41.4214048
+P443,"Santa Coloma, 120, Barcelona, Spain",2.200596,41.4484301
+P444,"Varsòvia, 148, Barcelona, Spain",2.1726664,41.4185095
+P445,"Raïm, 1, Barcelona, Spain",2.1734326,41.4461239
+P446,"August Font, 6, Barcelona, Spain",2.1341995,41.4196305
+P447,"Mar, 80, Barcelona, Spain",2.1884875,41.3782422
+P448,"Mare de Déu del Coll, 92, Barcelona, Spain",2.1470551,41.4118227
+P449,"Vèlia, 11, Barcelona, Spain",2.1806226,41.4279129
+P450,"Xifré, 2, Barcelona, Spain",2.1840331,41.4085649
+P451,"Piferrer, 116, Barcelona, Spain",2.1784252,41.4333824
+P452,"Calàbria, 31, Barcelona, Spain",2.1590815,41.3764946
+P453,"Sant Antoni, 17, Barcelona, Spain",2.1541843,41.4025164
+P454,"Sagués, 1, Barcelona, Spain",2.1454924,41.3937505
+P455,"Josep Sangenís, 22, Barcelona, Spain",2.1490549,41.4239544
+P456,"B Zona Franca, 20, Barcelona, Spain",2.1364231,41.3326641
+P457,"Valeta d'Arquer, 20, Barcelona, Spain",2.1253885,41.4085748
+P458,"Mogent, 11, Barcelona, Spain",2.2143212,41.4159402
+P459,"Estel, 1, Barcelona, Spain",2.1711046,41.3763546
+P460,"Alumini, 74, Barcelona, Spain",2.1334166,41.3586189
+P461,"Major de Sarrià, 220, Barcelona, Spain",2.1180761,41.4030736
+P462,"Maresme, 238, Barcelona, Spain",2.204613,41.4208527
+P463,"Astúries, 58, Barcelona, Spain",2.1560283,41.404379
+P464,"Ros de Olano, 16, Barcelona, Spain",2.1556508,41.4015191
+P465,"Casafranca, 40, Barcelona, Spain",2.1063943,41.4163514
+P466,"Pearson, 108, Barcelona, Spain",2.1019056,41.3937949
+P467,"Gaziel, 34, Barcelona, Spain",2.1232705,41.4107964
+P468,"Múrcia, 3, Barcelona, Spain",2.1880704,41.4148202
+P469,"Vallbona, 36, Barcelona, Spain",2.1830784,41.4591109
+P470,"Marquès de Campo Sagrado, 15, Barcelona, Spain",2.1639572,41.3759435
+P471,"Coll i Vehí, 102, Barcelona, Spain",2.1838538,41.4152612
+P472,"Castellbell, 37, Barcelona, Spain",2.18609,41.4345479
+P473,"Sant Gervasi de Cassoles, 86, Barcelona, Spain",2.1356437,41.4061532
+P474,"Santa Anna, 28, Barcelona, Spain",2.1719178,41.3856171
+P475,"Caballero, 77, Barcelona, Spain",2.137344,41.3836466
+P476,"Ballester, 40, Barcelona, Spain",2.146629,41.4074843
+P477,"Buenaventura Muñoz, 9, Barcelona, Spain",2.1838433,41.3910419
+P478,"Guàrdia, 13, Barcelona, Spain",2.1741549,41.377772
+P479,"Fructuós Gelabert, 3, Barcelona, Spain",2.1369142,41.375075
+P480,"Escoles Pies, 45, Barcelona, Spain",2.1325311,41.398762
+P481,"Nació, 53, Barcelona, Spain",2.1841935,41.4134509
+P482,"Valldaura, 26, Barcelona, Spain",2.1564091,41.437590899999996
+P483,"Santa Fe de Nou Mèxic, 16I, Barcelona, Spain",2.1374959,41.3939905
+P484,"Albert Pinyol, 5, Barcelona, Spain",2.140364,41.3851473
+P485,"Santa Teresa, 15, Barcelona, Spain",2.1564818,41.4240721
+P486,"Lluís Muntadas, 9, Barcelona, Spain",2.1334143,41.4159805
+P487,"Enric Casanovas, 78, Barcelona, Spain",2.1801231,41.4412934
+P488,"Mare de Déu de la Mercè, 88, Barcelona, Spain",2.1046922,41.3888207
+P489,"Rosari, 8, Barcelona, Spain",2.1283697,41.3954319
+P490,"Túria, 6, Barcelona, Spain",2.1413665,41.3647133
+P491,"Celestí Boada Salvador, 13, Barcelona, Spain",2.2042301,41.4387865
+P492,"Ca l'Iglésies, 7, Barcelona, Spain",2.1544313,41.430281
+P493,"Bolívia, 57, Barcelona, Spain",2.1910842,41.4030562
+P494,"Maragall, 117, Barcelona, Spain",2.1805488,41.4194767
+P495,"Filatures, 2, Barcelona, Spain",2.1853519,41.4299372
+P496,"Vallès i Ribot, 9, Barcelona, Spain",2.1887879,41.4232092
+P497,"Pallars, 67, Barcelona, Spain",2.1885074,41.3944903
+P498,"Eiximenis, 29, Barcelona, Spain",2.1892034,41.4415901
+P499,"Mart, 3, Barcelona, Spain",2.0983587,41.4297246
+P500,"Còrsega, 484, Barcelona, Spain",2.1694022,41.4039653
+P501,"Granollers, 46, Barcelona, Spain",2.1604327,41.4273006
+P502,"Rambla, 140, Barcelona, Spain",2.170542,41.3852369
+P503,"Josep Tarradellas, 30, Barcelona, Spain",2.1427551,41.3827633
+P504,"Mare de Déu de la Salut, 1, Barcelona, Spain",2.1548845,41.4103611
+P505,"Muntaner, 297, Barcelona, Spain",2.146059,41.3965892
+P506,"Riera de Sant Miquel, 42, Barcelona, Spain",2.1563367,41.3980805
+P507,"Sena, 4, Barcelona, Spain",2.116948,41.3775052
+P508,"Puig de Jorba, 26, Barcelona, Spain",2.1808198,41.4664139
+P509,"Filipines, 2C, Barcelona, Spain",2.1875646,41.4236914
+P510,"Finestrelles, 67, Barcelona, Spain",2.1906126,41.4530627
+P511,"Escolapi Càncer, 192, Barcelona, Spain",2.1743567,41.4533431
+P512,"Cusco, 35, Barcelona, Spain",2.2057083,41.4411282
+P513,"Sant Frederic, 50, Barcelona, Spain",2.126532,41.3726643
+P514,"Montclar, 22, Barcelona, Spain",2.1132087,41.4094683
+P515,"Doctor Coll, 4, Barcelona, Spain",2.1648738,41.4230891
+P516,"Coroleu, 39, Barcelona, Spain",2.1871448,41.432851
+P517,"Bernardí Martorell, 6, Barcelona, Spain",2.1694412,41.3797524
+P518,"Bernat Metge, 11, Barcelona, Spain",2.2117317,41.4203908
+P519,"Miquel dels Sants Oliver, 2, Barcelona, Spain",2.1607975,41.4143504
+P520,"Cap del Món, 4, Barcelona, Spain",2.1814155,41.3830154
+P521,"Pujol, 27, Barcelona, Spain",2.1361823,41.4051449
+P522,"Rogent, 51B, Barcelona, Spain",2.1829462,41.4103785
+P523,"Doctor Santponç, 69, Barcelona, Spain",2.1918897,41.4317504
+P524,"Flor de Neu, 12, Barcelona, Spain",2.1857561,41.4443181
+P525,"Pelai, 17, Barcelona, Spain",2.1688593,41.3857077
+P526,"Sant Francesc, 5, Barcelona, Spain",2.1058164,41.3960679
+P527,"Pau Feu, 12, Barcelona, Spain",2.1078976,41.4086849
+P528,"Font del Mont, 24, Barcelona, Spain",2.1120179,41.4133604
+P529,"Madrazo, 30, Barcelona, Spain",2.1492859,41.400554
+P530,"Sant Cristòfol, 21, Barcelona, Spain",2.1541372,41.3996205
+P531,"Selva de Mar, 132, Barcelona, Spain",2.2034746,41.4131899
+P532,"Urrutia, 11, Barcelona, Spain",2.1635801,41.436521
+P533,"Malgrat, 32, Barcelona, Spain",2.1798975,41.428017
+P534,"Maresme, 245, Barcelona, Spain",2.2040636,41.420993
+P535,"Freixa, 49, Barcelona, Spain",2.1400408,41.399367
+P536,"Entença, 58, Barcelona, Spain",2.1524342,41.3783868
+P537,"Maresme, 229, Barcelona, Spain",2.2045128,41.4206508
+P538,"Enric Granados, 98, Barcelona, Spain",2.155388,41.3932237
+P539,"Coll i Vehí, 60, Barcelona, Spain",2.1829453,41.4137782
+P540,"Santa Carolina, 97, Barcelona, Spain",2.1721648,41.4125022
+P541,"Las Navas de Tolosa, 331, Barcelona, Spain",2.1849365,41.4166196
+P542,"Carreras, 23, Barcelona, Spain",2.1818862,41.4569401
+P543,"Arquitecte Sert, 22, Barcelona, Spain",2.1972372,41.3924693
+P544,"Sant Pere Més Alt, 41, Barcelona, Spain",2.1769034,41.3886714
+P545,"Y Zona Franca, 14, Barcelona, Spain",2.1426055,41.327572
+P546,"Santa Coloma, 94, Barcelona, Spain",2.1984124,41.447781
+P547,"Sicília, 211, Barcelona, Spain",2.1737519,41.4012354
+P548,"Sagunt, 82, Barcelona, Spain",2.1356079,41.372506
+P549,"Escudellers, 14, Barcelona, Spain",2.176465,41.3796795
+P550,"Sants, 263, Barcelona, Spain",2.1301126,41.3754223
+P551,"Gaiarre, 84, Barcelona, Spain",2.1412114,41.3721878
+P552,"Trullols, 7I, Barcelona, Spain",2.1371447,41.4198295
+P553,"Paloma, 14, Barcelona, Spain",2.1649625,41.3823925
+P554,"Vallirana, 11, Barcelona, Spain",2.1491853,41.4030611
+P555,"August Font, 4I, Barcelona, Spain",2.1344758,41.4196315
+P556,"Vall d'Aro, 2, Barcelona, Spain",2.1824462,41.4475359
+P557,"Bolívia, 121, Barcelona, Spain",2.1963865,41.4070529
+P558,"Sa Tuna, 8, Barcelona, Spain",2.1872313,41.4521696
+P559,"Masnou, 37, Barcelona, Spain",2.140831,41.3760284
+P560,"Lleó XIII, 12, Barcelona, Spain",2.1373272,41.4118981
+P561,"Grases, 14, Barcelona, Spain",2.1566392,41.3727065
+P562,"Palau-solità, 67, Barcelona, Spain",2.1828026,41.4580773
+P563,"Maduixer, 14B, Barcelona, Spain",2.1330049,41.4195258
+P564,"Nou de Santa Eulàlia, 1, Barcelona, Spain",2.1184461,41.4030133
+P565,"Felanitx, 8, Barcelona, Spain",2.1729346,41.4354144
+P566,"Independència, 266, Barcelona, Spain",2.1838222,41.4075867
+P567,"Maragall, 281, Barcelona, Spain",2.1717226,41.4265646
+P568,"Comte Borrell, 238, Barcelona, Spain",2.14987,41.3871371
+P569,"Beatriu, 1, Barcelona, Spain",2.1571812,41.4280783
+P570,"Ciutat d'Asunción, 67, Barcelona, Spain",2.1996291,41.4422272
+P571,"Mare de Déu del Coll, 98, Barcelona, Spain",2.1481019,41.4183581
+P572,"Sant Pere Més Alt, 25, Barcelona, Spain",2.176278,41.388154
+P573,"Corts Catalanes, 206, Barcelona, Spain",2.1414788,41.368948
+P574,"Miracle, 51, Barcelona, Spain",2.1348644,41.3774315
+P575,"Casals i Cuberó, 221, Barcelona, Spain",2.1755584,41.4415356
+P576,"Cid, 9, Barcelona, Spain",2.1739926,41.3757884
+P577,"Longitudinal 10, 37, Barcelona, Spain",2.1136596,41.3349156
+P578,"Joan de Palomar, 15, Barcelona, Spain",2.216343,41.4156692
+P579,"Padilla, 382, Barcelona, Spain",2.1689707,41.4121091
+P580,"Prim, 87, Barcelona, Spain",2.2118121,41.4164864
+P581,"Gran de Sant Andreu, 466, Barcelona, Spain",2.1883861,41.4417862
+P582,"Ramon Batlle, 49, Barcelona, Spain",2.1916777,41.4320747
+P583,"Gósol, 19, Barcelona, Spain",2.1280211,41.3962825
+P584,"Sarrià, 8, Barcelona, Spain",2.1220136,41.3997918
+P585,"Andreu Nin, 3, Barcelona, Spain",2.1809024,41.4327086
+P586,"Pujades, 33, Barcelona, Spain",2.1905502,41.3943576
+P587,"Leiva, 51, Barcelona, Spain",2.1457366,41.3741742
+P588,"Baluard, 50, Barcelona, Spain",2.1891108,41.3795335
+P589,"Rubén Darío, 49, Barcelona, Spain",2.187742,41.4341937
+P590,"Àlaba, 15, Barcelona, Spain",2.1978135,41.3934196
+P591,"Finestrelles, 39, Barcelona, Spain",2.1901785,41.4520071
+P592,"Olzinelles, 81, Barcelona, Spain",2.1373492,41.3712959
+P593,"Carme, 7, Barcelona, Spain",2.171148,41.3826874
+P594,"J. V. Foix, 16, Barcelona, Spain",2.1207629,41.3946577
+P595,"Longitudinal 5, 137, Barcelona, Spain",2.1170806,41.3266978
+P596,"Astúries, 52, Barcelona, Spain",2.1551794,41.4038559
+P597,"Església, 18, Barcelona, Spain",2.1043083,41.4156151
+P598,"Selva de Mar, 58, Barcelona, Spain",2.2078024,41.4099233
+P599,"Góngora, 17, Barcelona, Spain",2.174148,41.4429291
+P600,"Gósol, 21, Barcelona, Spain",2.1279676,41.396313
+P601,"Verneda, 100, Barcelona, Spain",2.2044669,41.4293664
+P602,"Cadí, 56, Barcelona, Spain",2.1700144,41.4327674
+P603,"Madrazo, 139, Barcelona, Spain",2.1440377,41.396412
+P604,"Torre Vélez, 2, Barcelona, Spain",2.1775422,41.4160966
+P605,"Sant Pere Màrtir, 33, Barcelona, Spain",2.1570021,41.3997358
+P606,"Número 6 Zona Franca, 109, Barcelona, Spain",2.1142276,41.3264979
+P607,"Verdi, 168, Barcelona, Spain",2.1526245,41.4082183
+P608,"Font d'en Magués, 90, Barcelona, Spain",2.1753164,41.4532723
+P609,"Puig d'Óssa, 20, Barcelona, Spain",2.1046183,41.3886871
+P610,"Sant Llàtzer, 3, Barcelona, Spain",2.1588372,41.4427335
+P611,"Giralt el Pellisser, 13, Barcelona, Spain",2.1787769,41.386389
+P612,"Zona Franca, 68, Barcelona, Spain",2.1428039,41.3553452
+P613,"Josep Tarradellas, 139C, Barcelona, Spain",2.1427973,41.3896631
+P614,"Verns, 10B, Barcelona, Spain",2.0884447,41.4264207
+P615,"Vallseca, 15, Barcelona, Spain",2.1617983,41.414601
+P616,"Pacífic, 54, Barcelona, Spain",2.1883038,41.4262497
+P617,"Guillem Abiell, 6, Barcelona, Spain",2.1494098,41.4183608
+P618,"Àliga, 27, Barcelona, Spain",2.1432885,41.3741128
+P619,"Zona Franca, 62, Barcelona, Spain",2.1433128,41.3546518
+P620,"Dos de Maig, 299, Barcelona, Spain",2.1782443,41.4097919
+P621,"Vesuvi, 8, Barcelona, Spain",2.1837648,41.4458089
+P622,"Huelva, 75, Barcelona, Spain",2.1966667,41.4179089
+P623,"Tolrà, 34, Barcelona, Spain",2.1565763,41.4259895
+P624,"Torras i Bages, 78, Barcelona, Spain",2.1911798,41.4396824
+P625,"Villar, 52, Barcelona, Spain",2.1776333,41.4172292
+P626,"Portal de l'Àngel, 32, Barcelona, Spain",2.1724425,41.3862627
+P627,"Pedrell, 19, Barcelona, Spain",2.1679247,41.4244213
+P628,"Aragó, 47, Barcelona, Spain",2.1486654,41.3801068
+P629,"Ferran Turné, 1, Barcelona, Spain",2.1929283,41.424735
+P630,"Pintor Mir, 10, Barcelona, Spain",2.166718,41.4280987
+P631,"Martorelles, 9, Barcelona, Spain",2.1826573,41.4588009
+P632,"Martí Molins, 24, Barcelona, Spain",2.1896988,41.4240732
+P633,"Arbeca, 33, Barcelona, Spain",2.208221,41.4381872
+P634,"Comas d'Argemí, 7D, Barcelona, Spain",2.1732269,41.4247635
+P635,"Indústria, 281, Barcelona, Spain",2.1812683,41.4150187
+P636,"Calàbria, 218, Barcelona, Spain",2.147997,41.3851446
+P637,"Princesa, 23, Barcelona, Spain",2.1803088,41.3852994
+P638,"Sant Cugat, 36, Barcelona, Spain",2.1163573,41.4220498
+P639,"Narcís Oller, 1, Barcelona, Spain",2.1552029,41.3970049
+P640,"Garcilaso, 222, Barcelona, Spain",2.1788774,41.4237363
+P641,"Molins de Rei, 32, Barcelona, Spain",2.1052422,41.4135001
+P642,"Sant Pau, 71I, Barcelona, Spain",2.1632648,41.3778956
+P643,"Diagonal, 472, Barcelona, Spain",2.1560859,41.3959149
+P644,"Verdi, 43, Barcelona, Spain",2.1565382,41.4040837
+P645,"Provençals, 119, Barcelona, Spain",2.2043218,41.4105617
+P646,"Alt de Pedrell, 112, Barcelona, Spain",2.1709991,41.4235149
+P647,"Francisco Giner, 34, Barcelona, Spain",2.1588528,41.3994451
+P648,"Concili de Trento, 192, Barcelona, Spain",2.2010379,41.4174663
+P649,"Sant Ildefons, 1, Barcelona, Spain",2.1912485,41.4289341
+P650,"Lanzarote, 19, Barcelona, Spain",2.1898544,41.4391787
+P651,"Longitudinal 11, 80, Barcelona, Spain",2.1217116,41.3288313
+P652,"Vivendes la Pau, 26, Barcelona, Spain",2.2076061,41.4233498
+P653,"Agullana, 7, Barcelona, Spain",2.1681295,41.4347501
+P654,"Comtal, 34, Barcelona, Spain",2.1745922,41.3868567
+P655,"Bellmunt, 7, Barcelona, Spain",2.2060755,41.437296
+P656,"Rosselló, 78, Barcelona, Spain",2.1489342,41.3868557
+P657,"Vimetera, 29, Barcelona, Spain",2.089139,41.4234449
+P658,"Albert Llanas, 10, Barcelona, Spain",2.1586794,41.4156286
+P659,"Sant Cugat, 1, Barcelona, Spain",2.1169381,41.4192611
+P660,"Anglí, 17, Barcelona, Spain",2.1264801,41.3994871
+P661,"Constitució, 36, Barcelona, Spain",2.1366395,41.3698997
+P662,"Tenor Masini, 73, Barcelona, Spain",2.1313997,41.3782583
+P663,"Joan Alcover, 5, Barcelona, Spain",2.1736167,41.4298116
+P664,"Mare de Déu de la Mercè, 15, Barcelona, Spain",2.1038396,41.3895418
+P665,"Vilamarí, 46, Barcelona, Spain",2.1514472,41.3774289
+P666,"Menorca, 29, Barcelona, Spain",2.198483,41.4210036
+P667,"Josep M. Sert, 36, Barcelona, Spain",2.1352417,41.4178345
+P668,"Independència, 356, Barcelona, Spain",2.1786023,41.4115687
+P669,"Bertran, 113, Barcelona, Spain",2.1396459,41.4094272
+P670,"Múrgola, 3, Barcelona, Spain",2.0985764,41.4127698
+P671,"Fastenrath, 131I, Barcelona, Spain",2.1499849,41.4230849
+P672,"Júlia, 162, Barcelona, Spain",2.1793288,41.4447814
+P673,"Gaspar Cassadó, 16, Barcelona, Spain",2.1132445,41.3986536
+P674,"Litoral, 109, Barcelona, Spain",2.2221245,41.4089301
+P675,"Santa Creu Olorda a Sarrià, 276, Barcelona, Spain",2.0804598,41.4133727
+P676,"Indústria, 200, Barcelona, Spain",2.1769446,41.4113233
+P677,"Joan d'Alòs, 51I, Barcelona, Spain",2.1102607,41.3944103
+P678,"Edison, 14, Barcelona, Spain",2.1924132,41.409535
+P679,"Miguel Hernández, 12, Barcelona, Spain",2.1642111,41.4423493
+P680,"Sarrià, 47, Barcelona, Spain",2.1430242,41.390467
+P681,"Puigmadrona, 30, Barcelona, Spain",2.184652,41.4116968
+P682,"Sant Cebrià, 127, Barcelona, Spain",2.1334028,41.4401554
+P683,"Martras, 21, Barcelona, Spain",2.1596777,41.370152
+P684,"Llull, 134, Barcelona, Spain",2.1981577,41.3978655
+P685,"Tísner, 3, Barcelona, Spain",2.1937597,41.4005005
+P686,"Travau, 69, Barcelona, Spain",2.1657203,41.4316324
+P687,"Alfambra, 2, Barcelona, Spain",2.1131019,41.3856308
+P688,"Teide, 5, Barcelona, Spain",2.1693067,41.4299329
+P689,"Pare Secchi, 41, Barcelona, Spain",2.1865502,41.4339642
+P690,"Julià, 2, Barcelona, Spain",2.1617723,41.3702941
+P691,"Fàbrica, 11, Barcelona, Spain",2.1909325,41.4346298
+P692,"Ballester, 52, Barcelona, Spain",2.1471891,41.4079686
+P693,"Indústria, 246, Barcelona, Spain",2.1784891,41.4125694
+P694,"Sigüenza, 30, Barcelona, Spain",2.1549003,41.4245442
+P695,"Bolívia, 9, Barcelona, Spain",2.1884722,41.4010999
+P696,"Agregació, 31, Barcelona, Spain",2.1762886,41.4223931
+P697,"Gabriel y Galán, 24, Barcelona, Spain",2.1877501,41.4118082
+P698,"Doctor Cadevall, 5, Barcelona, Spain",2.1690341,41.4182251
+P699,"Nil, 24, Barcelona, Spain",2.1716881,41.434192
+P700,"Montsió, 1, Barcelona, Spain",2.1733315,41.3855866
+P701,"Brull, 14, Barcelona, Spain",2.1755895,41.4582184
+P702,"Longitudinal 3, 90, Barcelona, Spain",2.1169905,41.3290677
+P703,"Menta, 45, Barcelona, Spain",2.1009249,41.4289329
+P704,"Reineta, 35B, Barcelona, Spain",2.096959,41.4171916
+P705,"Horta a Cerdanyola, 167, Barcelona, Spain",2.1433509,41.4466129
+P706,"Sepúlveda, 113, Barcelona, Spain",2.1589764,41.3806882
+P707,"Greco, 20, Barcelona, Spain",2.1711338,41.427325
+P708,"Sta Creu Olorda Vallvidrera, 5, Barcelona, Spain",2.1009478,41.4091619
+P709,"Miguel de Unamuno, 4, Barcelona, Spain",2.1692176,41.4433501
+P710,"Malats, 76, Barcelona, Spain",2.1868417,41.4365739
+P711,"Llança, 6, Barcelona, Spain",2.1514746,41.375711
+P712,"Abat Samsó, 23, Barcelona, Spain",2.1257798,41.3963262
+P713,"Can Marcet, 32, Barcelona, Spain",2.1497024,41.4343006
+P714,"Cànoves, 18, Barcelona, Spain",2.1342533,41.4269713
+P715,"Juan de Garay, 97, Barcelona, Spain",2.1855342,41.4222067
+P716,"Caballero, 5, Barcelona, Spain",2.1335413,41.3821098
+P717,"Costa Brava, 17, Barcelona, Spain",2.2017467,41.4371614
+P718,"Berenguer de Palou, 112, Barcelona, Spain",2.1917555,41.4271791
+P719,"Comte de Güell, 56, Barcelona, Spain",2.1234593,41.376468
+P720,"Cardenal Vidal i Barraquer, 44, Barcelona, Spain",2.1513267,41.4319643
+P721,"Santa Rosalia, 49, Barcelona, Spain",2.1464249,41.4217067
+P722,"Mare de Déu del Carmel, 6, Barcelona, Spain",2.1405022,41.4115001
+P723,"Nàpols, 125, Barcelona, Spain",2.1786357,41.3958264
+P724,"Treball, 230, Barcelona, Spain",2.1997047,41.4178365
+P725,"Quetzal, 30, Barcelona, Spain",2.134801,41.3677952
+P726,"La Maquinista, 25F, Barcelona, Spain",2.1893928,41.3817003
+P727,"Maresme, 132, Barcelona, Spain",2.2106951,41.4162586
+P728,"Camprodon, 15, Barcelona, Spain",2.1638921,41.4008064
+P729,"Alfons el Magnànim, 53, Barcelona, Spain",2.2157906,41.415102
+P730,"Nàpols, 207, Barcelona, Spain",2.1739523,41.3993286
+P731,"Pellaires, 23, Barcelona, Spain",2.2100341,41.4044933
+P732,"Font d'en Fargas, 26, Barcelona, Spain",2.1654913,41.425282
+P733,"Agricultura, 63, Barcelona, Spain",2.2110877,41.4106396
+P734,"Ramon Albó, 50, Barcelona, Spain",2.1774296,41.4258771
+P735,"Francesc Bolòs, 18, Barcelona, Spain",2.1726094,41.4289481
+P736,"Londres, 90, Barcelona, Spain",2.1503973,41.3930616
+P737,"Magalhães, 18, Barcelona, Spain",2.1647809,41.3718988
+P738,"Enamorats, 44, Barcelona, Spain",2.1811348,41.4035946
+P739,"Indústria, 172, Barcelona, Spain",2.1752956,41.4100744
+P740,"Aiguafreda, 24A, Barcelona, Spain",2.1609792,41.4273033
+P741,"Foradada, 8, Barcelona, Spain",2.1900131,41.450808
+P742,"Tossal, 48, Barcelona, Spain",2.1923747,41.448318
+P743,"Sentís, 40, Barcelona, Spain",2.2078953,41.4388409
+P744,"Camí del Mas Sauró, 20, Barcelona, Spain",2.0954492,41.4151379
+P745,"Ramon Turró, 89, Barcelona, Spain",2.1954804,41.39445
+P746,"Trinxant, 111, Barcelona, Spain",2.1825409,41.416715
+P747,"Volart, 96, Barcelona, Spain",2.1744468,41.4176557
+P748,"Vall d'Ordesa, 37, Barcelona, Spain",2.1638448,41.4319551
+P749,"Acàcies, 10, Barcelona, Spain",2.1782872,41.4242451
+P750,"E Zona Franca, 60, Barcelona, Spain",2.1289939,41.3347864
+P751,"Salses, 102, Barcelona, Spain",2.1558039,41.435359
+P752,"Gernika, 8, Barcelona, Spain",2.1360544,41.3600497
+P753,"Rio de Janeiro, 101, Barcelona, Spain",2.1827222,41.4404485
+P754,"Jerez, 4, Barcelona, Spain",2.1552093,41.4315016
+P755,"Lleida, 15, Barcelona, Spain",2.1551086,41.3732743
+P756,"Bohemis, 55, Barcelona, Spain",2.0976804,41.425674
+P757,"Alí Bei, 115I, Barcelona, Spain",2.1836554,41.3962648
+P758,"Riudarenes, 2, Barcelona, Spain",2.1798171,41.3809814
+P759,"Castillejos, 398, Barcelona, Spain",2.1701602,41.4128576
+P760,"Sant Pere Claver, 27, Barcelona, Spain",2.1166421,41.4075886
+P761,"Algarves, 15, Barcelona, Spain",2.1074978,41.4149725
+P762,"Font d'en Fargas, 7, Barcelona, Spain",2.1640445,41.4214514
+P763,"Cubelles, 1, Barcelona, Spain",2.1750728,41.4261754
+P764,"Reina Elisenda de Montcada, 20, Barcelona, Spain",2.1180161,41.3982391
+P765,"Almogàvers, 132, Barcelona, Spain",2.1913594,41.3979334
+P766,"Freser, 202, Barcelona, Spain",2.1826301,41.4154989
+P767,"València, 611, Barcelona, Spain",2.1859561,41.4098303
+P768,"Perla, 15, Barcelona, Spain",2.1573622,41.4035991
+P769,"Robador, 47, Barcelona, Spain",2.1713055,41.3789763
+P770,"Bilbao, 160, Barcelona, Spain",2.1957562,41.4087656
+P771,"Miramar, 5, Barcelona, Spain",2.171325,41.3659313
+P772,"Pitàgores, 16, Barcelona, Spain",2.1659481,41.4284808
+P773,"Juan de Garay, 25, Barcelona, Spain",2.1823154,41.4190258
+P774,"Torres, 96, Barcelona, Spain",2.1719275,41.4466978
+P775,"Sant Joan, 91, Barcelona, Spain",2.1703289,41.3984943
+P776,"Castella, 28, Barcelona, Spain",2.1978534,41.4055169
+P777,"Edison, 5, Barcelona, Spain",2.1920087,41.4093482
+P778,"Riera de Tena, 20, Barcelona, Spain",2.1338115,41.3708023
+P779,"Elies Pagès, 61, Barcelona, Spain",2.1320642,41.4289343
+P780,"Llerona, 111, Barcelona, Spain",2.1808538,41.4562813
+P781,"Folgueroles, 40, Barcelona, Spain",2.1369826,41.4074964
+P782,"Crèdit, 1, Barcelona, Spain",2.1764658,41.3818286
+P783,"Mare de Déu de Montserrat, 114, Barcelona, Spain",2.1699023,41.4159751
+P784,"Marroc, 42, Barcelona, Spain",2.2010791,41.4086025
+P785,"Democràcia, 22, Barcelona, Spain",2.1924036,41.4096934
+P786,"Ramón y Cajal, 16, Barcelona, Spain",2.1581604,41.4022646
+P787,"Augusta, 153, Barcelona, Spain",2.1436494,41.3989879
+P788,"Vallvidrera, 19, Barcelona, Spain",2.1085911,41.4110171
+P789,"Augusta, 118, Barcelona, Spain",2.1479958,41.4013306
+P790,"Japó, 24, Barcelona, Spain",2.1779301,41.440977
+P791,"Camèlies, 30, Barcelona, Spain",2.1597644,41.4112976
+P792,"Montecassino, 6, Barcelona, Spain",2.1418697,41.4019194
+P793,"Feliu i Codina, 46, Barcelona, Spain",2.1617052,41.4341406
+P794,"Roser, 5, Barcelona, Spain",2.1213797,41.3995523
+P795,"Garigliano, 2, Barcelona, Spain",2.1714096,41.4456574
+P796,"Om, 10, Barcelona, Spain",2.1720905,41.3759568
+P797,"Escoles Pies, 4, Barcelona, Spain",2.136535,41.3946725
+P798,"Campo Florido, 44, Barcelona, Spain",2.1813806,41.4215735
+P799,"Perelló, 16, Barcelona, Spain",2.2074977,41.3996077
+P800,"Rovira, 5, Barcelona, Spain",2.2024712,41.4040478
+P801,"Número 6 Zona Franca, 75, Barcelona, Spain",2.1230494,41.3231688
+P802,"Meridiana, 273, Barcelona, Spain",2.1866144,41.4221528
+P803,"Pintor Ribalta, 14, Barcelona, Spain",2.1137711,41.3791945
+P804,"Rasos de Peguera, 11, Barcelona, Spain",2.1779401,41.4611368
+P805,"Corts Catalanes, 236, Barcelona, Spain",2.1429815,41.3700763
+P806,"Reina Elisenda de Montcada, 21, Barcelona, Spain",2.1171273,41.3976863
+P807,"Mare Déu dels Desemparats, 3H, Barcelona, Spain",2.1591064,41.4013155
+P808,"Carreras i Candi, 18, Barcelona, Spain",2.1263419,41.3748271
+P809,"Sant Roc, 25, Barcelona, Spain",2.145538,41.374005
+P810,"Lugo, 18, Barcelona, Spain",2.157141,41.4237518
+P811,"Cadis, 18, Barcelona, Spain",2.1429923,41.4065896
+P812,"Santaló, 35, Barcelona, Spain",2.1457576,41.3955594
+P813,"Llobet i Vall-llosera, 61, Barcelona, Spain",2.1699263,41.4228682
+P814,"Doctor Bové, 130, Barcelona, Spain",2.1600579,41.4206104
+P815,"Corts Catalanes, 1006, Barcelona, Spain",2.1990487,41.4116836
+P816,"Ciutat d'Asunción, 85, Barcelona, Spain",2.1985134,41.445825
+P817,"Roc Boronat, 62, Barcelona, Spain",2.1986983,41.3997356
+P818,"Sant Pere Màrtir, 12, Barcelona, Spain",2.1580163,41.3988387
+P819,"Ca n'Oliva, 11, Barcelona, Spain",2.2084534,41.4212425
+P820,"Degà Bahí, 23, Barcelona, Spain",2.1835205,41.4111401
+P821,"Longitudinal 7, 133, Barcelona, Spain",2.1182331,41.3264899
+P822,"Eusebi Güell, 6, Barcelona, Spain",2.1143984,41.3904096
+P823,"Doctor Marañón, 1, Barcelona, Spain",2.1180203,41.3806393
+P824,"Esteve Terradas, 17, Barcelona, Spain",2.1415549,41.4129052
+P825,"Universal, 43, Barcelona, Spain",2.1611595,41.4376877
+P826,"Jaume Pinent, 28, Barcelona, Spain",2.1754497,41.4470995
+P827,"Villarroel, 78, Barcelona, Spain",2.1581606,41.3842905
+P828,"Ercilla, 55, Barcelona, Spain",2.1717484,41.4207544
+P829,"Minerva, 23, Barcelona, Spain",2.1555978,41.3967626
+P830,"Duc, 15, Barcelona, Spain",2.1729075,41.3846909
+P831,"Margarit, 34, Barcelona, Spain",2.1633575,41.3732663
+P832,"Sant Cugat, 34, Barcelona, Spain",2.1162704,41.4220136
+P833,"Copèrnic, 36, Barcelona, Spain",2.1390837,41.4002155
+P834,"Frígola, 6, Barcelona, Spain",2.1531473,41.4080323
+P835,"Pere Pau, 16, Barcelona, Spain",2.1598388,41.4300517
+P836,"Tamarit, 142B, Barcelona, Spain",2.1602558,41.3779868
+P837,"Telègraf, 15, Barcelona, Spain",2.1752941,41.4164567
+P838,"Tenerife, 50I, Barcelona, Spain",2.1635531,41.4170407
+P839,"Garcilaso, 210, Barcelona, Spain",2.1788774,41.4237363
+P840,"Ercilla, 53, Barcelona, Spain",2.1717484,41.4207544
+P841,"Guineueta Grup, 100, Barcelona, Spain",2.1691545,41.4419819
+P842,"Valladolid, 36, Barcelona, Spain",2.1369281,41.3779599
+P843,"Mireia, 26C, Barcelona, Spain",2.1896369,41.451265
+P844,"Pere IV, 87, Barcelona, Spain",2.194038,41.3984831
+P845,"Escòcia, 39, Barcelona, Spain",2.1819233,41.4285633
+P846,"Cariteo, 14, Barcelona, Spain",2.1603873,41.3703966
+P847,"Bellesguard, 49, Barcelona, Spain",2.1243952,41.411529
+P848,"Sant Elm, 70, Barcelona, Spain",2.1892775,41.3767295
+P849,"Acer, 9, Barcelona, Spain",2.1388318,41.3495225
+P850,"Garrofers, 25, Barcelona, Spain",2.1726112,41.4186257
+P851,"Cinc Torres, 5, Barcelona, Spain",2.1392153,41.3902122
+P852,"Diputació, 257, Barcelona, Spain",2.1660616,41.3897939
+P853,"Dublín, 23, Barcelona, Spain",2.1854547,41.428546
+P854,"Meridiana, 269, Barcelona, Spain",2.1864684,41.4220262
+P855,"Nou Barris, 1, Barcelona, Spain",2.1800399,41.4473526
+P856,"Casanovas, 10, Barcelona, Spain",2.1710394,41.4111611
+P857,"Sant Jaume Apòstol, 3, Barcelona, Spain",2.1081891,41.4092378
+P858,"Turó de la Trinitat, 109, Barcelona, Spain",2.191403,41.4529477
+P859,"Mogent, 10, Barcelona, Spain",2.2147211,41.4158015
+P860,"Pastrana, 20, Barcelona, Spain",2.1557393,41.4252732
+P861,"Bolívia, 182, Barcelona, Spain",2.198665,41.4084348
+P862,"Fàbrica, 9, Barcelona, Spain",2.1909325,41.4346298
+P863,"Negociant, 4, Barcelona, Spain",2.1030479,41.412249
+P864,"Andreví, 13, Barcelona, Spain",2.1823543,41.4147173
+P865,"General Mitre, 101, Barcelona, Spain",2.1348133,41.4002179
+P866,"Verneda, 169, Barcelona, Spain",2.1984612,41.4317733
+P867,"Salvador Seguí, 15, Barcelona, Spain",2.1707019,41.3790393
+P868,"Sant Elm, 12, Barcelona, Spain",2.1883637,41.3790336
+P869,"Taquígraf Martí, 13, Barcelona, Spain",2.1297108,41.3851028
+P870,"Cantàbria, 38, Barcelona, Spain",2.2009038,41.4204189
+P871,"Berenguer de Palou, 60, Barcelona, Spain",2.1919363,41.4235532
+P872,"Fernando Poo, 51, Barcelona, Spain",2.2059873,41.3989975
+P873,"Llerona, 130, Barcelona, Spain",2.1818861,41.4543798
+P874,"Calvet, 63, Barcelona, Spain",2.1414072,41.3963431
+P875,"Padilla, 284, Barcelona, Spain",2.1750542,41.407463
+P876,"Pujades, 273, Barcelona, Spain",2.2054239,41.4054194
+P877,"Mar Roja, 26, Barcelona, Spain",2.1437006,41.3232211
+P878,"Santa Caterina de Siena, 26, Barcelona, Spain",2.1109703,41.389739
+P879,"Encarnació, 31, Barcelona, Spain",2.1591548,41.4059047
+P880,"Trafalgar, 50, Barcelona, Spain",2.1769824,41.389656
+P881,"Amílcar, 17, Barcelona, Spain",2.1720581,41.4296754
+P882,"Senillosa, 7, Barcelona, Spain",2.1247171,41.3954178
+P883,"Las Navas de Tolosa, 300, Barcelona, Spain",2.1854788,41.4164915
+P884,"Sant Antoni, 14, Barcelona, Spain",2.1541788,41.4026346
+P885,"Pedrell, 109, Barcelona, Spain",2.1631404,41.4240206
+P886,"Transversal 8, 43, Barcelona, Spain",2.1125994,41.3323186
+P887,"Doctor Roux, 54, Barcelona, Spain",2.1305236,41.3974814
+P888,"Calvet, 57, Barcelona, Spain",2.1417181,41.3960586
+P889,"Montnegre, 43, Barcelona, Spain",2.1398654,41.3884018
+P890,"Escolapi Càncer, 163, Barcelona, Spain",2.1740115,41.4531381
+P891,"Vallfogona, 9, Barcelona, Spain",2.1572225,41.4029563
+P892,"Actor Morano, 4, Barcelona, Spain",2.1053727,41.4132044
+P893,"Llull, 90, Barcelona, Spain",2.1956117,41.3960194
+P894,"Vergós, 12, Barcelona, Spain",2.1306828,41.3995326
+P895,"Gandesa, 6, Barcelona, Spain",2.1305331,41.3878184
+P896,"August Font, 8, Barcelona, Spain",2.1341456,41.4196682
+P897,"São Paulo, 26, Barcelona, Spain",2.1984008,41.4388322
+P898,"Astúries, 18, Barcelona, Spain",2.1536848,41.4029153
+P899,"Milà i Fontanals, 62, Barcelona, Spain",2.1613672,41.4021853
+P900,"Joan Cortada, 13, Barcelona, Spain",2.1595345,41.4158021
+P901,"Garcia i Robles, 9, Barcelona, Spain",2.148777,41.4106184
+P902,"Sant Antoni Abat, 61, Barcelona, Spain",2.1637079,41.3788151
+P903,"Llibertat, 36, Barcelona, Spain",2.1619104,41.4001512
+P904,"Numància, 14I, Barcelona, Spain",2.1416752,41.3824475
+P905,"Número 62 Zona Franca, 10, Barcelona, Spain",2.1402288,41.3450167
+P906,"Coll, 7, Barcelona, Spain",2.1905985,41.4245672
+P907,"Pau Alsina, 68, Barcelona, Spain",2.1632641,41.4093306
+P908,"Vilardell, 11, Barcelona, Spain",2.1423381,41.3746158
+P909,"Lleida, 32, Barcelona, Spain",2.1548157,41.3732942
+P910,"Rosselló, 281, Barcelona, Spain",2.1615981,41.3966737
+P911,"Marina, 344, Barcelona, Spain",2.1706585,41.4075247
+P912,"Torres, 9, Barcelona, Spain",2.1781035,41.4469839
+P913,"Muntanya, 83, Barcelona, Spain",2.1752914,41.4200793
+P914,"Sant Benet, 5, Barcelona, Spain",2.17915,41.3902422
+P915,"Sant Francesc Xavier, 81, Barcelona, Spain",2.1801296,41.4396261
+P916,"Cadernera, 11, Barcelona, Spain",2.1596767,41.4209224
+P917,"Granja Vella, 7, Barcelona, Spain",2.1475581,41.4265745
+P918,"Mare de Déu de Port, 290, Barcelona, Spain",2.1396332,41.3626984
+P919,"Malva, 15, Barcelona, Spain",2.0936619,41.4311616
+P920,"Llibreteria, 3, Barcelona, Spain",2.1777672,41.3835843
+P921,"Collblanc, 82, Barcelona, Spain",2.1162963,41.3759081
+P922,"Jorba, 8, Barcelona, Spain",2.1865329,41.4346967
+P923,"Avió Plus Ultra, 3, Barcelona, Spain",2.1218568,41.4004116
+P924,"Fulton, 6, Barcelona, Spain",2.1618821,41.429814
+P925,"Garcini, 4, Barcelona, Spain",2.1797716,41.4174728
+P926,"Perú, 244, Barcelona, Spain",2.204708,41.4147299
+P927,"Cadis, 11, Barcelona, Spain",2.1433118,41.4065606
+P928,"Consell de Cent, 523, Barcelona, Spain",2.1804151,41.4022723
+P929,"Palou, 1, Barcelona, Spain",2.1431024,41.4193564
+P930,"Iradier, 13, Barcelona, Spain",2.1251684,41.4045964
+P931,"Martí Molins, 47, Barcelona, Spain",2.1873096,41.4239003
+P932,"Doctor Trueta, 77, Barcelona, Spain",2.1957998,41.393011
+P933,"Marítim del Bogatell, 99, Barcelona, Spain",2.2070974,41.395447
+P934,"Jerusalem, 3, Barcelona, Spain",2.1715049,41.3811232
+P935,"Sant Feliu de Codines, 213B, Barcelona, Spain",2.1731242,41.452344
+P936,"Rasos de Peguera, 218, Barcelona, Spain",2.171932,41.4602303
+P937,"Fernando Pessoa, 17, Barcelona, Spain",2.1930977,41.4392584
+P938,"Diputació, 324, Barcelona, Spain",2.1729316,41.3946788
+P939,"Vall d'Hebron, 12, Barcelona, Spain",2.1381366,41.4160523
+P940,"Bellavista, 7, Barcelona, Spain",2.1093637,41.4031167
+P941,"Número 2, 1, Barcelona, Spain",2.1278339,41.3397602
+P942,"Montmany, 22, Barcelona, Spain",2.1603467,41.4042026
+P943,"Hostafrancs de Sió, 13, Barcelona, Spain",2.144092,41.3740052
+P944,"Andròmeda, 7, Barcelona, Spain",2.1764534,41.4431354
+P945,"Aragó, 157, Barcelona, Spain",2.1554947,41.3852495
+P946,"Polvorí, 10, Barcelona, Spain",2.1428854,41.3636489
+P947,"Quatre Camins, 14, Barcelona, Spain",2.1294108,41.4088518
+P948,"Bilbao, 130, Barcelona, Spain",2.1978767,41.4071826
+P949,"Mecànica, 22, Barcelona, Spain",2.1377031,41.3593696
+P950,"Ganduxer, 137, Barcelona, Spain",2.1307311,41.4035982
+P951,"Arquitectura, 16B, Barcelona, Spain",2.140449,41.4295435
+P952,"Indústria, 72, Barcelona, Spain",2.169256,41.4055375
+P953,"Nàpols, 308, Barcelona, Spain",2.1681265,41.4040636
+P954,"Palla, 4, Barcelona, Spain",2.1742341,41.382788
+P955,"Miquel Àngel, 57, Barcelona, Spain",2.1327507,41.3775553
+P956,"Avellà, 6, Barcelona, Spain",2.1778929,41.3857504
+P957,"Andreví, 8, Barcelona, Spain",2.182438,41.4147672
+P958,"Bolívar, 48, Barcelona, Spain",2.1461278,41.4105378
+P959,"Gràcia, 56, Barcelona, Spain",2.1648675,41.3926133
+P960,"Verònica, 2, Barcelona, Spain",2.177445,41.3809114
+P961,"Moratín, 28, Barcelona, Spain",2.1531029,41.4249225
+P962,"Consell de Cent, 299, Barcelona, Spain",2.1622978,41.3886724
+P963,"Veciana, 18, Barcelona, Spain",2.1420124,41.4197295
+P964,"Gènova, 20, Barcelona, Spain",2.1699826,41.4176557
+P965,"Provença, 132, Barcelona, Spain",2.1509199,41.3866419
+P966,"Passerell, 63, Barcelona, Spain",2.1591572,41.4209663
+P967,"Magatzems, 14, Barcelona, Spain",2.1881486,41.3809995
+P968,"Còrsega, 496, Barcelona, Spain",2.1702074,41.4045718
+P969,"Sant Crispí, 2, Barcelona, Spain",2.146898,41.422236
+P970,"Sant Fructuós, 59, Barcelona, Spain",2.1457916,41.3708861
+P971,"Pere IV, 323I, Barcelona, Spain",2.2030103,41.4109131
+P972,"Sor Eulàlia d'Anzizu, 33, Barcelona, Spain",2.1115052,41.3894575
+P973,"Guillem Tell, 21, Barcelona, Spain",2.1490231,41.4026539
+P974,"Major del Rectoret, 183, Barcelona, Spain",2.095361,41.4326119
+P975,"Tavern, 58, Barcelona, Spain",2.1426967,41.4004296
+P976,"Agullana, 2, Barcelona, Spain",2.1684323,41.4347516
+P977,"Artemis, 17, Barcelona, Spain",2.1823144,41.4196376
+P978,"Taulat, 156, Barcelona, Spain",2.2098143,41.4022207
+P979,"Formentera, 15, Barcelona, Spain",2.1845069,41.4434526
+P980,"Torres de Marina, 20, Barcelona, Spain",2.1486303,41.352561
+P981,"València, 165, Barcelona, Spain",2.1570354,41.3881343
+P982,"Orellana, 43, Barcelona, Spain",2.0969889,41.4314235
+P983,"Santa Creu Olorda a Sarrià, 209, Barcelona, Spain",2.0821744,41.4092031
+P984,"Cortada, 70, Barcelona, Spain",2.1484455,41.4246285
+P985,"Molí, 25, Barcelona, Spain",2.1796974,41.4428733
+P986,"Llacuna, 115, Barcelona, Spain",2.1950063,41.4034225
+P987,"Pintor Tapiró, 2, Barcelona, Spain",2.118765,41.3782416
+P988,"Canonge Pibernat, 16, Barcelona, Spain",2.129536,41.3762858
+P989,"General Mitre, 67, Barcelona, Spain",2.1326348,41.397176
+P990,"Còrsega, 436, Barcelona, Spain",2.1667921,41.4019154
+P991,"Joaquim Xirau i Palau, 4, Barcelona, Spain",2.1763103,41.3783429
+P992,"Petrarca, 9, Barcelona, Spain",2.1666212,41.4297765
+P993,"Barri Vermell, 31, Barcelona, Spain",2.2030675,41.4340903
+P994,"Jaume Fabre, 11, Barcelona, Spain",2.2191475,41.415435
+P995,"Pacífic, 13, Barcelona, Spain",2.1905692,41.4256706
+P996,"Padilla, 390, Barcelona, Spain",2.1686137,41.4123834
+P997,"Favència, 257, Barcelona, Spain",2.1789597,41.4463167
+P998,"Panissars, 176, Barcelona, Spain",2.1327972,41.3756958
+P999,"Almagro, 9, Barcelona, Spain",2.1734086,41.442576
