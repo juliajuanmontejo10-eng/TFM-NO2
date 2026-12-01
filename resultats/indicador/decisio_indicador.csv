@@ -1,2 +1,2 @@
 llindar_g1,n_distribucions,n_distribucions_g1_elevada,n_distribucions_g1_moderada,indicador_triat,dispersio_associada,motiu
-1,18,0,11,mitjana_ponderada,desviacio_estandard,Cap de les 18 distribucions anuals té |g1| > 1: la mitjana és adequada.
+1,18,2,11,mediana,rang_interquartilic,Alguna distribució anual té |g1| > 1: la mitjana deixa de ser adequada.

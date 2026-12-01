@@ -283,3 +283,4 @@ write_csv(dif, file.path(carpeta_resultats, "diferencies_per_participant.csv"))
 write_csv(resum_diferencies, file.path(carpeta_resultats, "resum_diferencies.csv"))
 write_csv(bland_altman, file.path(carpeta_resultats, "bland_altman_biaix_limits.csv"))
 write_csv(spearman, file.path(carpeta_resultats, "spearman_models.csv"))
+

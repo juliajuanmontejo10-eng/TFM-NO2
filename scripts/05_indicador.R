@@ -2,9 +2,9 @@
 # SELECCIÓ DE L'INDICADOR RESUM DELS TRES MODELS 
 #
 # Entrades:
-#   - resultats/model1/exposicio_NO2_sis_valors_model1.csv         (script 02)
-#   - resultats/model2/exposicio_NO2_sis_valors_model2.csv         (script 03)
-#   - resultats/model3/exposicio_NO2_sis_valors_model3_global.csv  (script 04)
+#   - resultats/model1/exposicio_NO2_sis_valors_model1.csv         
+#   - resultats/model2/exposicio_NO2_sis_valors_model2.csv         
+#   - resultats/model3/exposicio_NO2_sis_valors_model3_global.csv  
 # Sortides (a resultats/indicador/):
 #   - estadistics_anuals_models.csv, indicadors_candidats.csv
 #   - decisio_indicador.csv, resum_indicador_triat.csv
@@ -99,6 +99,25 @@ dies_per_any <- tibble(
 
 message("Dades llegides i comprovades.")
 
+# Exposició anual dels 1.000 participants segons el model
+
+grafic_participants <- ggplot(dades, aes(x = any, y = no2, group = id,
+                                         colour = model)) +
+  geom_line(alpha = 0.15, linewidth = 0.3) +
+  facet_wrap(~ model) +
+  scale_x_continuous(breaks = anys) +
+  scale_colour_brewer(palette = "Set2", guide = "none") +
+  labs(title = "Exposició anual a NO2 dels 1.000 participants segons el model",
+       x = "Any", y = "NO2 (µg/m³)") +
+  theme_minimal() +
+  theme(plot.title = element_text(face = "bold", size = 12),
+        plot.title.position = "plot",
+        axis.text.x = element_text(angle = 45, hjust = 1))
+
+print(grafic_participants)
+
+ggsave(file.path(carpeta_resultats, "participants_per_model.png"),
+       grafic_participants, width = 11, height = 4.5, dpi = 300)
 
 # 4. Descripció de les distribucions anuals de cada model
 
@@ -284,3 +303,4 @@ write_csv(indicador_final,
           file.path(carpeta_resultats, "indicador_final_llarg.csv"))
 write_csv(indicador_final_ample,
           file.path(carpeta_resultats, "indicador_final_ample.csv"))
+

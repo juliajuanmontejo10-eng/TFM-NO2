@@ -75,10 +75,13 @@ install.packages(c("here", "sf", "dplyr", "readr", "tibble", "tidyr",
 | `07_sensibilitat.R` | Sensibilitat del Model 3 als factors dels microambients i al temps | `resultats/sensibilitat/` |
 | `08_covid.R` | Escenari hipotètic de confinament de la COVID-19 (2020) | `resultats/covid/` |
 | `09_descriptiva_cohort.R` | Descriptiva de les dades sintètiques | `resultats/descriptiva/` |
+| `10_mapes_no2.R` | Mapes anuals de NO₂ de Barcelona | `resultats/figures/` |
 
 Els scripts 06, 07 i 08 són independents entre ells, però necessiten haver
-executat abans del 01 al 05.L'script 09 només necessita les dades generades 
-pel 01.
+executat abans del 01 al 05.Els scripts 09 i 10 només necessiten, respectivament, 
+les dades generades pel 01 i els shapefiles de NO₂, de manera que es poden 
+executar en qualsevol moment. 
+
 
 ## Reproductibilitat
 

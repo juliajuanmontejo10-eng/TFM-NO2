@@ -2,7 +2,7 @@
 # MODEL 1. DIRECCIÓ ACTUAL
 #
 # Entrades:
-#   - resultats/dades_sinteticues/ubicacio_actual_2024.csv   (script 01)
+#   - resultats/dades_sinteticues/ubicacio_actual_2024.csv   
 #   - dades_entrada/datosno2shapefile/  (shapefiles de NO2, 2019-2024)
 # Sortides (a resultats/model1/):
 #   - coordenades_adreces_sintetiques.csv

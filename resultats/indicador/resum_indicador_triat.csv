@@ -1,4 +1,4 @@
 model,n,centralitat,dispersio,indicador,mesura_centralitat,mesura_dispersio
-Model 1,30,28.4877833837117,5.02556870844448,mitjana_ponderada,mitjana,DS
-Model 2,30,28.35120050891626,4.544140406930689,mitjana_ponderada,mitjana,DS
-Model 3,30,19.906783023779564,3.9498675785434374,mitjana_ponderada,mitjana,DS
+Model 1,1000,26.18985956214366,5.057672749854017,mediana,mediana,RIQ
+Model 2,1000,26.228776234018945,4.701278232722114,mediana,mediana,RIQ
+Model 3,1000,18.657368386786523,3.721698961432491,mediana,mediana,RIQ
