@@ -169,6 +169,18 @@ valida(!anyNA(estadistics_anuals$curtosi_exces_g2),
 
 print(estadistics_anuals, n = Inf)
 
+# Diferència entre mitjana i mediana
+
+estadistics_anuals <- estadistics_anuals |>
+  mutate(
+    diferencia_mitjana_mediana = mitjana - mediana,
+  )
+print(
+  estadistics_anuals |>
+    select(model, any, mitjana, mediana,
+           diferencia_mitjana_mediana),
+  n = Inf
+)
 
 # 5. Gràfics: diagrama de caixa, histograma i gràfic Q-Q
 
@@ -259,14 +271,15 @@ print(as.data.frame(decisio))
 
 
 # 8. Resum de l'indicador triat per model, amb la dispersió associada
-# (DS si és la mitjana ponderada, RIQ si és la mediana)
 
 resum_indicador_triat <- indicadors |>
   group_by(model) |>
   summarise(
     n = n(),
-    centralitat = if (cap_g1_elevada) mean(mitjana_ponderada) else median(mediana),
-    dispersio = if (cap_g1_elevada) sd(mitjana_ponderada) else IQR(mediana),
+    centralitat = sprintf("%.2f",
+                          if (cap_g1_elevada) mean(mitjana_ponderada) else median(mediana)),
+    dispersio = sprintf("%.2f",
+                        if (cap_g1_elevada) sd(mitjana_ponderada) else IQR(mediana)),
     .groups = "drop"
   ) |>
   mutate(
@@ -276,7 +289,6 @@ resum_indicador_triat <- indicadors |>
   )
 
 print(resum_indicador_triat)
-
 
 # 9. Exportació dels resultats
 

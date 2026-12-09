@@ -1,13 +1,5 @@
 # TFM: ÍNDEX D'EXPOSICIÓ RESIDENCIAL A NO2
 # COMPARACIÓ ENTRE MODELS
-#
-# Entrades (script 05):
-#   - resultats/indicador/indicador_final_ample.csv
-#   - resultats/indicador/decisio_indicador.csv
-# Sortides (a resultats/comparacio/):
-#   - diferencies_per_participant.csv, resum_diferencies.csv
-#   - bland_altman_biaix_limits.csv, spearman_models.csv
-#   - gràfics PNG (boxplots, histogrames, Q-Q, Bland-Altman)
 
 library(here)
 library(dplyr)
@@ -16,7 +8,7 @@ library(tibble)
 library(tidyr)
 library(purrr)
 library(ggplot2)
-
+library(patchwork)
 
 # 1. Configuració general
 
@@ -106,16 +98,18 @@ resum_diferencies <- dif |>
   summarise(
     n = n(),
     mitjana_d = mean(d),
+    sd_d = sd(d),
     mediana_d = median(d),
     P5_d = unname(quantile(d, 0.05)),
     P95_d = unname(quantile(d, 0.95)),
     max_abs_d = max(abs(d)),
     mitjana_pct = mean(d_pct),
+    sd_pct = sd(d_pct),
     mediana_pct = median(d_pct),
     P5_pct = unname(quantile(d_pct, 0.05)),
     P95_pct = unname(quantile(d_pct, 0.95)),
     max_abs_pct = max(abs(d_pct)),
-    n_zero = sum(abs(d) < tol),       
+    n_zero = sum(abs(d) < tol),
     n_negatives = sum(d < -tol),
     n_positives = sum(d > tol),
     .groups = "drop"
@@ -130,15 +124,13 @@ grafics_dif <- function(var, etiqueta) {
   caixa <- ggplot(dif, aes(x = parella, y = .data[[var]])) +
     geom_boxplot() +
     geom_hline(yintercept = 0, linetype = "dotted") +
-    labs(title = paste("Diferències entre models:", etiqueta),
-         x = NULL, y = etiqueta) +
+    labs(         x = NULL, y = etiqueta) +
     theme_minimal()
   
   histo <- ggplot(dif, aes(x = .data[[var]])) +
     geom_histogram(bins = 30, color = "white") +
     facet_wrap(~ parella, scales = "free") +
-    labs(title = paste("Distribució de les diferències:", etiqueta),
-         x = etiqueta, y = "Nombre de participants") +
+    labs(         x = etiqueta, y = "Nombre de participants") +
     theme_minimal()
   
   list(caixa = caixa, histo = histo)
@@ -147,28 +139,57 @@ grafics_dif <- function(var, etiqueta) {
 g_abs <- grafics_dif("d", "Diferència (µg/m³)")
 g_pct <- grafics_dif("d_pct", "Diferència relativa (%)")
 
-print(g_abs$caixa); print(g_abs$histo)
-print(g_pct$caixa); print(g_pct$histo)
 
-ggsave(file.path(carpeta_resultats, "boxplot_diferencies.png"),
-       g_abs$caixa, width = 8, height = 5, dpi = 300)
-ggsave(file.path(carpeta_resultats, "histograma_diferencies.png"),
-       g_abs$histo, width = 12, height = 4.5, dpi = 300)
-ggsave(file.path(carpeta_resultats, "boxplot_diferencies_relatives.png"),
-       g_pct$caixa, width = 8, height = 5, dpi = 300)
-ggsave(file.path(carpeta_resultats, "histograma_diferencies_relatives.png"),
-       g_pct$histo, width = 12, height = 4.5, dpi = 300)
+# Diferències absolutes
 
+figdi <- g_abs$caixa / g_abs$histo +
+  plot_layout(heights = c(1.2, 1)) +
+  plot_annotation(
+    tag_levels = "a",
+    tag_prefix = "(",
+    tag_suffix = ")"
+  )
+
+print(figdi)
+
+ggsave(
+  file.path(carpeta_resultats, "figura_diferencies.png"),
+  figdi,
+  width = 12,
+  height = 9,
+  dpi = 300
+)
+
+
+# Diferències relatives
+
+figdirel <- g_pct$caixa / g_pct$histo +
+  plot_layout(heights = c(1.2, 1)) +
+  plot_annotation(
+    tag_levels = "a",
+    tag_prefix = "(",
+    tag_suffix = ")"
+  )
+
+print(figdirel)
+
+ggsave(
+  file.path(carpeta_resultats, "figura_diferencies_relatives.png"),
+  figdirel,
+  width = 12,
+  height = 9,
+  dpi = 300
+)
 
 # 7. Bland-Altman
-# Distribució de d: gràfic Q-Q i coeficient d'asimetria g1
 
-asimetria <- function(x) {
-  m <- mean(x)
-  m2 <- mean((x - m)^2)
-  if (m2 == 0) return(NA_real_)
-  mean((x - m)^3) / m2^1.5
-}
+ordre_parelles <- c("Model 1 vs Model 2",
+                    "Model 2 vs Model 3",
+                    "Model 1 vs Model 3")
+
+dif$parella <- factor(dif$parella, levels = ordre_parelles)
+
+# Gràfic Q-Q de les diferències
 
 grafic_qq_d <- ggplot(dif, aes(sample = d)) +
   stat_qq() +
@@ -182,47 +203,43 @@ print(grafic_qq_d)
 ggsave(file.path(carpeta_resultats, "qq_diferencies.png"),
        grafic_qq_d, width = 12, height = 4.5, dpi = 300)
 
+# Decisió de normalitat per parella, a partir de l'histograma i el Q-Q.
+# TRUE  = aproximadament normal      -> enfocament clàssic (mitjana ± 1,96 DS)
+# FALSE = no aproximadament normal   -> enfocament no paramètric (P2,5 i P97,5)
+
+normalitat_visual <- tibble(
+  parella = factor(ordre_parelles, levels = ordre_parelles),
+  normal = c(FALSE, FALSE, FALSE)
+)
+
 # Biaix i límits d'acord
-#     |g1| <= 1: biaix = mitjana de d; límits = mitjana ± 1,96 DS
-#     |g1| >  1: biaix = mediana de d; límits = P2,5 i P97,5
 
 bland_altman <- dif |>
   group_by(parella) |>
   summarise(
     n = n(),
-    asimetria_g1 = asimetria(d),
     mitjana_d = mean(d),
     ds_d = sd(d),
-    mediana_d = median(d),
     P2_5 = unname(quantile(d, 0.025)),
     P97_5 = unname(quantile(d, 0.975)),
     .groups = "drop"
-  )
-
-valida(!anyNA(bland_altman$asimetria_g1),
-       "No es pot calcular g1 de les diferències d'alguna parella (totes iguals?).")
-
-bland_altman <- bland_altman |>
+  ) |>
+  left_join(normalitat_visual, by = "parella") |>
   mutate(
-    enfocament = if_else(abs(asimetria_g1) <= llindar_g1,
-                         "classic", "no_parametric"),
-    biaix = if_else(enfocament == "classic", mitjana_d, mediana_d),
-    limit_inferior = if_else(enfocament == "classic",
-                             mitjana_d - 1.96 * ds_d, P2_5),
-    limit_superior = if_else(enfocament == "classic",
-                             mitjana_d + 1.96 * ds_d, P97_5)
+    enfocament = if_else(normal, "classic", "no_parametric"),
+    biaix = if_else(normal, mitjana_d, NA_real_),
+    limit_inferior_classic = mitjana_d - 1.96 * ds_d,
+    limit_superior_classic = mitjana_d + 1.96 * ds_d,
+    limit_inferior = if_else(normal, limit_inferior_classic, P2_5),
+    limit_superior = if_else(normal, limit_superior_classic, P97_5),
+    amplada_np = P97_5 - P2_5,
+    amplada = limit_superior - limit_inferior
   )
 
-# Comprovació: proporció de diferències dins dels límits (hauria de ser 95 %)
+valida(!anyNA(bland_altman$ds_d),
+       "No es pot calcular la DE de les diferències d'alguna parella.")
 
-cobertura <- dif |>
-  left_join(bland_altman |> select(parella, limit_inferior, limit_superior),
-            by = "parella") |>
-  group_by(parella) |>
-  summarise(cobertura = mean(d >= limit_inferior & d <= limit_superior),
-            .groups = "drop")
-
-bland_altman <- left_join(bland_altman, cobertura, by = "parella")
+bland_altman$parella <- factor(bland_altman$parella, levels = ordre_parelles)
 
 print(as.data.frame(bland_altman))
 
@@ -231,7 +248,8 @@ print(as.data.frame(bland_altman))
 grafic_ba <- ggplot(dif, aes(x = m, y = d)) +
   geom_point(alpha = 0.5) +
   geom_hline(yintercept = 0, linetype = "dotted") +
-  geom_hline(data = bland_altman, aes(yintercept = biaix)) +
+  geom_hline(data = filter(bland_altman, !is.na(biaix)),
+             aes(yintercept = biaix)) +
   geom_hline(data = bland_altman, aes(yintercept = limit_inferior),
              linetype = "dashed") +
   geom_hline(data = bland_altman, aes(yintercept = limit_superior),
@@ -246,8 +264,77 @@ print(grafic_ba)
 ggsave(file.path(carpeta_resultats, "bland_altman.png"),
        grafic_ba, width = 12, height = 4.5, dpi = 300)
 
+# 8. Correlació: 
 
-# 8. Correlació de Spearman amb IC del 95 % (bootstrap percentílic)
+# Normalitat de l'indicador de cada model
+
+indicador_llarg <- indicador |>
+  select(id, all_of(cols_models)) |>
+  pivot_longer(-id, names_to = "model", values_to = "NO2") |>
+  mutate(model = factor(model, levels = cols_models,
+                        labels = c("Model 1", "Model 2", "Model 3")))
+
+histo_ind <- ggplot(indicador_llarg, aes(x = NO2)) +
+  geom_histogram(bins = 30, color = "white") +
+  facet_wrap(~ model, scales = "free") +
+  labs(x = "Indicador (µg/m³)", y = "Nombre de participants") +
+  theme_minimal()
+
+qq_ind <- ggplot(indicador_llarg, aes(sample = NO2)) +
+  stat_qq() +
+  stat_qq_line() +
+  facet_wrap(~ model, scales = "free") +
+  labs(x = "Quantils teòrics normals", y = "Quantils observats (µg/m³)") +
+  theme_minimal()
+
+fig_normalitat_ind <- histo_ind / qq_ind +
+  plot_annotation(tag_levels = "a", tag_prefix = "(", tag_suffix = ")")
+
+print(fig_normalitat_ind)
+ggsave(file.path(carpeta_resultats, "normalitat_indicadors.png"),
+       fig_normalitat_ind, width = 12, height = 8, dpi = 300)
+
+# 8.3 Linealitat i valors atípics
+
+dif$parella <- factor(dif$parella, levels = ordre_parelles)
+
+grafic_dispersio <- ggplot(dif, aes(x = E_A, y = E_B)) +
+  geom_point(alpha = 0.5) +
+  geom_smooth(method = "lm", se = FALSE, formula = y ~ x,
+              color = "black", linewidth = 0.6) +
+  facet_wrap(~ parella, scales = "free") +
+  labs(x = "Indicador del model més simple (µg/m³)",
+       y = "Indicador del model més complex (µg/m³)") +
+  theme_minimal()
+
+print(grafic_dispersio)
+ggsave(file.path(carpeta_resultats, "dispersio_models.png"),
+       grafic_dispersio, width = 12, height = 4.5, dpi = 300)
+
+# 8.4 Influència dels atípics 
+
+sensibilitat <- dif |>
+  group_by(parella) |>
+  group_modify(~ {
+    x <- .x$E_A
+    y <- .x$E_B
+    r <- resid(lm(y ~ x))
+    q <- quantile(r, c(0.25, 0.75))
+    lim <- 1.5 * (q[2] - q[1])
+    fora <- r < q[1] - lim | r > q[2] + lim
+    tibble(
+      n_atipics = sum(fora),
+      pearson_tots = cor(x, y, method = "pearson"),
+      pearson_sense = cor(x[!fora], y[!fora], method = "pearson"),
+      spearman_tots = cor(x, y, method = "spearman"),
+      spearman_sense = cor(x[!fora], y[!fora], method = "spearman")
+    )
+  }) |>
+  ungroup()
+
+print(as.data.frame(sensibilitat))
+
+# Correlació de Spearman amb IC del 95 % (bootstrap percentílic)
 
 spearman_ic <- function(x, y, B_rep, nivell) {
   n <- length(x)
@@ -276,11 +363,11 @@ spearman <- pmap_dfr(parelles, function(codi, A, B, etiqueta) {
 
 print(as.data.frame(spearman))
 
-
 # 9. Exportació dels resultats
 
 write_csv(dif, file.path(carpeta_resultats, "diferencies_per_participant.csv"))
 write_csv(resum_diferencies, file.path(carpeta_resultats, "resum_diferencies.csv"))
 write_csv(bland_altman, file.path(carpeta_resultats, "bland_altman_biaix_limits.csv"))
+write_csv(sensibilitat, file.path(carpeta_resultats, "sensibilitat_correlacio.csv"))
 write_csv(spearman, file.path(carpeta_resultats, "spearman_models.csv"))
 
