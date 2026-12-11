@@ -1,15 +1,5 @@
 # TFM: ÍNDEX D'EXPOSICIÓ RESIDENCIAL A NO2
 # SELECCIÓ DE L'INDICADOR RESUM DELS TRES MODELS 
-#
-# Entrades:
-#   - resultats/model1/exposicio_NO2_sis_valors_model1.csv         
-#   - resultats/model2/exposicio_NO2_sis_valors_model2.csv         
-#   - resultats/model3/exposicio_NO2_sis_valors_model3_global.csv  
-# Sortides (a resultats/indicador/):
-#   - estadistics_anuals_models.csv, indicadors_candidats.csv
-#   - decisio_indicador.csv, resum_indicador_triat.csv
-#   - indicador_final_llarg.csv, indicador_final_ample.csv
-#   - boxplot_anual_models.png, histograma_anual_models.png, qq_anual_models.png
 
 library(here)
 library(dplyr)
@@ -101,23 +91,52 @@ message("Dades llegides i comprovades.")
 
 # Exposició anual dels 1.000 participants segons el model
 
-grafic_participants <- ggplot(dades, aes(x = any, y = no2, group = id,
-                                         colour = model)) +
-  geom_line(alpha = 0.15, linewidth = 0.3) +
+# Línia: mitjana. Banda: percentils 10 i 90. Punts: màxim i mínim.
+
+resum_any <- dades |>
+  group_by(model, any) |>
+  summarise(
+    mitjana = mean(no2),
+    p10     = quantile(no2, 0.10),
+    p90     = quantile(no2, 0.90),
+    minim   = min(no2),
+    maxim   = max(no2),
+    .groups = "drop"
+  )
+
+print(as.data.frame(resum_any))
+
+write_csv(resum_any |> mutate(across(mitjana:maxim, ~ round(.x, 1))),
+          file.path(carpeta_resultats, "resum_exposicio_per_model_i_any.csv"))
+
+punts_extrems <- resum_any |>
+  pivot_longer(c(minim, maxim), names_to = "extrem", values_to = "no2")
+
+colors_model <- c("Model 1" = "#1F5AA6",
+                  "Model 2" = "#E8692A",
+                  "Model 3" = "#2E8B57")
+
+grafic_participants <- ggplot(resum_any, aes(x = any)) +
+  geom_ribbon(aes(ymin = p10, ymax = p90, fill = model), alpha = 0.18) +
+  geom_line(aes(y = mitjana, colour = model), linewidth = 0.9) +
+  geom_point(data = punts_extrems,
+             aes(y = no2, colour = model, group = model),
+             size = 1.6, position = position_dodge(width = 0.25)) +
   facet_wrap(~ model) +
+  scale_colour_manual(values = colors_model, name = NULL) +
+  scale_fill_manual(values = colors_model, name = NULL) +
   scale_x_continuous(breaks = anys) +
-  scale_colour_brewer(palette = "Set2", guide = "none") +
-  labs(title = "Exposició anual a NO2 dels 1.000 participants segons el model",
-       x = "Any", y = "NO2 (µg/m³)") +
-  theme_minimal() +
-  theme(plot.title = element_text(face = "bold", size = 12),
-        plot.title.position = "plot",
-        axis.text.x = element_text(angle = 45, hjust = 1))
+  labs(x = "Any", y = "NO2 (µg/m³)") +
+  theme_minimal(base_size = 11) +
+  theme(panel.grid.minor = element_blank(),
+        panel.grid.major.x = element_blank(),
+        axis.line = element_line(colour = "grey40", linewidth = 0.3),
+        legend.position = "bottom")
 
 print(grafic_participants)
 
 ggsave(file.path(carpeta_resultats, "participants_per_model.png"),
-       grafic_participants, width = 11, height = 4.5, dpi = 300)
+       grafic_participants, width = 9, height = 5.5, dpi = 300)
 
 # 4. Descripció de les distribucions anuals de cada model
 

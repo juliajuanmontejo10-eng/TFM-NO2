@@ -1,15 +1,5 @@
 # TFM: ÍNDEX D'EXPOSICIÓ RESIDENCIAL A NO2
 # MODEL 2. HISTORIAL RESIDENCIAL
-#
-# Entrades:
-#   - resultats/dades_sinteticues/historial_residencial_2019_2024.csv  
-#   - dades_entrada/datosno2shapefile/  (shapefiles de NO2, 2019-2024)
-# Sortides (a resultats/model2/):
-#   - mostra_15_domicilis_historial_qgis.csv
-#   - exposicio_NO2_sis_valors_model2.csv
-#   - index_no2_anual.csv
-#   - exposicio_no2_per_domicili_i_any.csv
-#   - validacio_espacial_model2.csv
 
 # Mesura del temps d'execució
 

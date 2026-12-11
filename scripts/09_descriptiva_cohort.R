@@ -1,25 +1,12 @@
 # TFM: ÍNDEX D'EXPOSICIÓ RESIDENCIAL A NO2
 # DESCRIPTIVA DE LA COHORT SINTÈTICA
-#
-# Entrades (script 01, a resultats/dades_sinteticues/):
-#   - historial_residencial_2019_2024.csv
-#   - participants_segona_residencia.csv
-#   - situacio_laboral_anual.csv
-#   - participants_model3.csv
-#   - participants_model3_setmanal.csv
-# Sortides (a resultats/descriptiva/):
-#   - fig1_canvis_residencials.png
-#   - fig2_segona_residencia.png
-#   - fig3_situacio_laboral.png
-#   - fig4_hores_per_activitat.png
-#   - fig5_hores_per_situacio_laboral.png
-
 
 library(here)
 library(dplyr)
 library(readr)
 library(tidyr)
 library(ggplot2)
+library(patchwork)
 
 
 # 1. Configuració general
@@ -84,7 +71,6 @@ tema_tfm <- function() {
           plot.title.position = "plot")
 }
 
-
 # 2. Lectura de les dades sintètiques
 
 llegeix <- function(nom) {
@@ -100,7 +86,6 @@ setmanal  <- llegeix("participants_model3_setmanal.csv")
 message("Dades llegides: ", n_distinct(segona$id_persona),
         " participants sintètics.")
 
-
 # 3. Nombre de canvis residencials
 
 dist_canvis <- historial |>
@@ -108,20 +93,22 @@ dist_canvis <- historial |>
   mutate(n_canvis = n_residencies - 1L) |>
   count(n_canvis) |>
   mutate(pct = 100 * n / sum(n),
-         etiqueta = paste0(n, "\n(", sprintf("%.1f", pct), " %)"))
+         canvis = factor(n_canvis, levels = rev(sort(unique(n_canvis)))))
 
 print(as.data.frame(dist_canvis))
 
-fig1 <- ggplot(dist_canvis, aes(x = factor(n_canvis), y = n)) +
-  geom_col(fill = "grey35", width = 0.7) +
-  geom_text(aes(label = etiqueta), vjust = -0.3, size = 3.5) +
-  scale_y_continuous(expand = expansion(mult = c(0, 0.15))) +
-  labs(title = "Nombre de canvis de domicili durant el període 2019-2024",
-       x = "Nombre de canvis de domicili",
-       y = "Nombre de participants") +
-  tema_tfm()
-
-desa_grafic(fig1, "fig1_canvis_residencials.png", 6.5, 4.5)
+fig_a <- ggplot(dist_canvis, aes(x = "", y = pct, fill = canvis)) +
+  geom_col(width = 0.6) +
+  geom_text(aes(label = if_else(pct >= 3, sprintf("%.1f", pct), "")),
+            position = position_stack(vjust = 0.5), size = 2.2) +
+  scale_fill_brewer(palette = "Pastel1", direction = -1,
+                    guide = guide_legend(reverse = TRUE)) +
+  scale_y_continuous(expand = expansion(mult = c(0, 0.02))) +
+  labs(title = NULL,
+       x = NULL, y = "Percentatge de participants",
+       fill = "Canvis de domicili") +
+  tema_tfm() +
+  theme(axis.text.x = element_blank(), axis.ticks.x = element_blank())
 
 
 # 4. Participants amb segona residència
@@ -131,31 +118,39 @@ nivells_sr <- c("Sense segona residència", "1-4 setmanes", "5-8 setmanes",
 
 segona_cat <- segona |>
   mutate(grup = case_when(
-    !te_segona_residencia                    ~ nivells_sr[1],
-    setmanes_segona_residencia <= 4          ~ nivells_sr[2],
-    setmanes_segona_residencia <= 8          ~ nivells_sr[3],
-    setmanes_segona_residencia <= 12         ~ nivells_sr[4],
-    TRUE                                     ~ nivells_sr[5]
+    !te_segona_residencia            ~ nivells_sr[1],
+    setmanes_segona_residencia <= 4  ~ nivells_sr[2],
+    setmanes_segona_residencia <= 8  ~ nivells_sr[3],
+    setmanes_segona_residencia <= 12 ~ nivells_sr[4],
+    TRUE                             ~ nivells_sr[5]
   )) |>
   count(grup) |>
   complete(grup = nivells_sr, fill = list(n = 0L)) |>
-  mutate(grup = factor(grup, levels = nivells_sr),
-         pct = 100 * n / sum(n),
-         etiqueta = paste0(n, "\n(", sprintf("%.1f", pct), " %)"))
+  mutate(pct = 100 * n / sum(n),
+         grup = factor(grup, levels = rev(nivells_sr)))
 
 print(as.data.frame(segona_cat))
 
-fig2 <- ggplot(segona_cat, aes(x = grup, y = n)) +
-  geom_col(fill = "grey35", width = 0.7) +
-  geom_text(aes(label = etiqueta), vjust = -0.3, size = 3.5) +
-  scale_y_continuous(expand = expansion(mult = c(0, 0.15))) +
-  labs(title = "Participants amb segona residència segons les setmanes anuals d'estada",
-       x = "Setmanes anuals d'estada a la segona residència",
-       y = "Nombre de participants") +
-  tema_tfm()
+fig_b <- ggplot(segona_cat, aes(x = "", y = pct, fill = grup)) +
+  geom_col(width = 0.6) +
+  geom_text(aes(label = if_else(pct >= 3, sprintf("%.1f", pct), "")),
+            position = position_stack(vjust = 0.5), size = 2.2) +
+  scale_fill_brewer(palette = "Pastel2", direction = -1,
+                    guide = guide_legend(reverse = TRUE)) +
+  scale_y_continuous(expand = expansion(mult = c(0, 0.02))) +
+  labs(title = NULL,
+       x = NULL, y = "Percentatge de participants",
+       fill = NULL) +
+  tema_tfm() +
+  theme(axis.text.x = element_blank(), axis.ticks.x = element_blank())
 
-desa_grafic(fig2, "fig2_segona_residencia.png", 8, 4.5)
+# Figura combinada
 
+fig1 <- wrap_plots(fig_a, fig_b, ncol = 2) +
+  plot_annotation(tag_levels = "a", tag_prefix = "(", tag_suffix = ")") &
+  theme(plot.tag = element_text(face = "plain", size = 12))
+
+desa_grafic(fig1, "fig1_canvis_i_segona_residencia.png", 10, 5.5)
 
 # 5. Evolució de la situació laboral
 
@@ -173,7 +168,7 @@ fig3 <- ggplot(lab_any, aes(x = factor(any), y = pct, fill = situacio)) +
   geom_col(width = 0.75) +
   geom_text(aes(label = if_else(pct >= 3, sprintf("%.1f", pct), "")),
             position = position_stack(vjust = 0.5), size = 3) +
-  scale_fill_brewer(palette = "Set2", direction = -1,
+  scale_fill_brewer(palette = "Set1", direction = -1,
                     guide = guide_legend(reverse = TRUE)) +
   scale_y_continuous(expand = expansion(mult = c(0, 0.02))) +
   labs(title = "Evolució de la situació laboral dels participants (2019-2024)",

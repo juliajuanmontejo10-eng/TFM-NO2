@@ -1,11 +1,5 @@
 # TFM: ÍNDEX D'EXPOSICIÓ RESIDENCIAL A NO2
-# MAPES ANUALS DE NO2 (CEL·LES DE 25 m)
-#
-# Entrades:
-#   - dades_entrada/datosno2shapefile/  (shapefiles de NO2, 2019-2024)
-# Sortides (a resultats/figures/):
-#   - fig_mapes_no2_per_any.png
-#
+# MAPES ANUALS DE NO2 
 
 # Mesura del temps d'execució
 
@@ -14,6 +8,7 @@ temps_inici <- proc.time()
 library(here)
 library(sf)
 library(dplyr)
+library(readr)
 library(ggplot2)
 
 
@@ -22,7 +17,9 @@ library(ggplot2)
 # Rutes
 
 carpeta_shp       <- here("dades_entrada", "datosno2shapefile")
+carpeta_model1    <- here("resultats", "model1")
 carpeta_resultats <- here("resultats", "figures")
+carpeta_sintetiques <- here("resultats", "dades_sinteticues")
 
 if (!dir.exists(carpeta_resultats)) {
   dir.create(carpeta_resultats, recursive = TRUE)
@@ -64,6 +61,7 @@ anys_shp <- tibble(
 ) |>
   filter(!is.na(any)) |>
   arrange(any)
+
 
 # 3. Extreure el centre i el NO2 de cada cel·la
 
@@ -127,8 +125,170 @@ print(fig_mapes)
 ggsave(file.path(carpeta_resultats, "fig_mapes_no2_per_any.png"),
        fig_mapes, width = 12, height = 7.5, dpi = 300)
 
+# Distribució del NO2 per any 
 
-# 5. Registre del temps d'execució
+# Mitjana, desviació estàndard i asimetria per any
+
+resum_no2 <- cel_les |>
+  group_by(any) |>
+  summarise(
+    n_cel_les = n(),
+    mitjana   = mean(no2),
+    de        = sd(no2),
+    mediana   = median(no2),
+    asimetria = mean((no2 - mean(no2))^3) / sd(no2)^3,
+    .groups = "drop"
+  )
+
+print(as.data.frame(resum_no2))
+
+write_csv(resum_no2 |> mutate(across(mitjana:asimetria, ~ round(.x, 2))),
+          file.path(carpeta_resultats, "resum_distribucio_no2_per_any.csv"))
+
+# Corba normal teòrica de cada any 
+
+corba_normal <- resum_no2 |>
+  group_by(any) |>
+  reframe(no2 = seq(min(cel_les$no2), max(cel_les$no2), length.out = 300),
+          densitat = dnorm(no2, mean = mitjana, sd = de))
+
+# Histogrames
+
+fig_dist_no2 <- ggplot(cel_les, aes(x = no2)) +
+  geom_histogram(aes(y = after_stat(density)), bins = 60,
+                 fill = "#66C2A5", colour = "white", linewidth = 0.1) +
+  geom_line(data = corba_normal, aes(x = no2, y = densitat),
+            colour = "#D95F02", linewidth = 0.7) +
+  facet_wrap(~ any, ncol = 3) +
+  labs(x = "NO2 (µg/m³)", y = "Densitat") +
+  theme_minimal(base_size = 11) +
+  theme(panel.grid.minor = element_blank(),
+        strip.text = element_text(size = 10))
+
+print(fig_dist_no2)
+
+ggsave(file.path(carpeta_resultats, "fig_distribucio_no2_per_any.png"),
+       fig_dist_no2, width = 10, height = 6, dpi = 300)
+
+
+# 5. Mapa dels participants del model 1 
+
+# Coordenades dels participants 
+
+fitxer_adreces_m1 <- file.path(carpeta_model1,
+                               "coordenades_adreces_sintetiques.csv")
+
+valida(file.exists(fitxer_adreces_m1),
+       paste("No es troba el fitxer:", fitxer_adreces_m1))
+
+adreces_m1 <- read_csv(fitxer_adreces_m1, show_col_types = FALSE)
+
+valida(all(c("id", "lon", "lat") %in% names(adreces_m1)),
+       "El CSV de coordenades no conté les variables id, lon i lat.")
+valida(!anyNA(adreces_m1[c("lon", "lat")]),
+       "Hi ha participants sense coordenades.")
+
+# Passar les coordenades al mateix sistema que el mapa (UTM 31N)
+
+punts_m1 <- st_as_sf(adreces_m1, coords = c("lon", "lat"), crs = 4326) |>
+  st_transform(crs_mapa)
+
+coords_m1 <- st_coordinates(punts_m1)
+
+punts_m1 <- tibble(id = adreces_m1$id,
+                   x  = coords_m1[, 1],
+                   y  = coords_m1[, 2])
+
+cat("Participants representats al mapa del model 1:", nrow(punts_m1), "\n")
+
+# Fons del mapa
+
+fons_no2 <- cel_les |>
+  mutate(x = round(x, 1), y = round(y, 1)) |>
+  group_by(x, y) |>
+  summarise(no2 = mean(no2), .groups = "drop")
+
+# Mapa
+
+fig_model1 <- ggplot() +
+  geom_tile(data = fons_no2, aes(x = x, y = y, fill = no2),
+            width = mida_cel, height = mida_cel) +
+  geom_point(data = punts_m1, aes(x = x, y = y),
+             shape = 21, size = 1.2, fill = "#00BFFF",
+             colour = "black", stroke = 0.2) +
+  coord_equal() +
+  scale_fill_viridis_c(option = "magma", direction = -1,
+                       name = "NO2 mitjà\n2019-2024 (µg/m³)") +
+  theme_void() +
+  theme(legend.position = "right")
+
+print(fig_model1)
+
+ggsave(file.path(carpeta_resultats, "fig_mapa_participants_model1.png"),
+       fig_model1, width = 8, height = 7.5, dpi = 300)
+
+# 6. Mapes del model 2: domicili dels participants a 31 de desembre de cada any
+
+# Llegir l'historial residencial
+
+fitxer_historial <- file.path(carpeta_sintetiques,
+                              "historial_residencial_2019_2024.csv")
+
+valida(file.exists(fitxer_historial),
+       paste("No es troba el fitxer:", fitxer_historial))
+
+historial <- read_csv(fitxer_historial, show_col_types = FALSE) |>
+  mutate(data_inici = as.Date(data_inici),
+         data_fi    = as.Date(data_fi))
+
+valida(all(c("id_persona", "longitud", "latitud",
+             "data_inici", "data_fi") %in% names(historial)),
+       "L'historial no conté les variables necessàries.")
+
+n_participants <- n_distinct(historial$id_persona)
+
+# Domicili vigent el 31 de desembre de cada any
+
+domicilis_final_any <- historial |>
+  crossing(any = anys) |>
+  mutate(data_ref = as.Date(paste0(any, "-12-31"))) |>
+  filter(data_inici <= data_ref, data_fi >= data_ref) |>
+  select(id_persona, any, longitud, latitud)
+
+# Passar les coordenades al mateix sistema que el mapa (UTM 31N)
+
+punts_sf <- st_as_sf(domicilis_final_any,
+                     coords = c("longitud", "latitud"), crs = 4326) |>
+  st_transform(crs_mapa)
+
+coords_m2 <- st_coordinates(punts_sf)
+
+punts_m2 <- domicilis_final_any |>
+  mutate(x = coords_m2[, 1],
+         y = coords_m2[, 2])
+
+# Figura de sis mapes
+
+fig_model2 <- ggplot() +
+  geom_tile(data = cel_les, aes(x = x, y = y, fill = no2),
+            width = mida_cel, height = mida_cel) +
+  geom_point(data = punts_m2, aes(x = x, y = y),
+             shape = 21, size = 0.6, fill = "#00BFFF",
+             colour = "black", stroke = 0.1) +
+  facet_wrap(~ any, ncol = 3) +
+  coord_equal() +
+  scale_fill_viridis_c(option = "magma", direction = -1,
+                       name = "NO2 (µg/m³)") +
+  theme_void() +
+  theme(strip.text = element_text(size = 10, margin = margin(b = 4)),
+        legend.position = "right")
+
+print(fig_model2)
+
+ggsave(file.path(carpeta_resultats, "fig_mapes_participants_model2.png"),
+       fig_model2, width = 12, height = 7.5, dpi = 300)
+
+# 7. Registre del temps d'execució
 
 temps_total <- proc.time() - temps_inici
 message(sprintf("Mapes completats en %.1f minuts.",
