@@ -1,10 +1,4 @@
 # PREPARACIÓ DE LES CONCENTRACIONS DE NO2 PER MUNICIPI
-#
-# Entrades (a dades_entrada/segona_residencia/):
-#   - FME_73101D16_1793648269224_10524/  (shapefile de NO2 mitjà 2023)
-#   - LIMADM_MUNICIPI_SIMP.json          (límits municipals)
-# Sortida:
-#   - dades_entrada/no2_municipis_2023.csv
 
 library(here)
 library(sf)

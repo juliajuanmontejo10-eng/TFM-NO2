@@ -1,14 +1,5 @@
 # TFM: ÍNDEX D'EXPOSICIÓ RESIDENCIAL A NO2
 # ANÀLISI DE SENSIBILITAT. VARIABLES DEL MODEL 3
-#
-# Entrades:
-#   - resultats/model2/index_no2_anual.csv                    (script 03)
-#   - resultats/dades_sinteticues/ (participants_model3.csv,
-#       participants_segona_residencia.csv, patrons_segona_residencia.csv)
-#   - resultats/model3/resultats_detallats_model3.csv         (script 04)
-#   - resultats/indicador/indicador_final_ample.csv i decisio_indicador.csv
-#                                                             (script 05)
-# Sortides (a resultats/sensibilitat/): CSV de resultats i boxplot
 
 library(here)
 library(dplyr)

@@ -1,11 +1,5 @@
 # TFM: ÍNDEX D'EXPOSICIÓ RESIDENCIAL A NO2
 # ANÀLISI DE SENSIBILITAT. ESCENARI COVID-19 
-#
-# Entrades:
-#   - resultats/model3/resultats_detallats_model3.csv          (script 04)
-#   - resultats/indicador/indicador_final_ample.csv i
-#     decisio_indicador.csv                                    (script 05)
-# Sortides (a resultats/covid/): CSV de resultats i boxplot
 
 library(here)
 library(dplyr)

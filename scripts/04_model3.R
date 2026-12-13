@@ -1,16 +1,5 @@
 # TFM: ÍNDEX D'EXPOSICIÓ RESIDENCIAL A NO2
 # MODEL 3. EXPOSICIÓ INDIVIDUAL BASADA EN MICROAMBIENTS I PATRONS D'ACTIVITAT
-#
-# Entrades:
-#   - resultats/model2/index_no2_anual.csv                       
-#   - resultats/dades_sinteticues/participants_model3.csv        
-#   - resultats/dades_sinteticues/participants_segona_residencia.csv
-#   - resultats/dades_sinteticues/patrons_segona_residencia.csv
-# Sortides (a resultats/model3/):
-#   - resultats_detallats_model3.csv
-#   - exposicio_NO2_sis_valors_model3_principal.csv
-#   - exposicio_NO2_sis_valors_model3_global.csv
-#   - resum_per_situacio_laboral_model3.csv
 
 # Mesura del temps d'execució
 

@@ -1,7 +1,6 @@
 # TFM: ÍNDEX D'EXPOSICIÓ RESIDENCIAL A NO2
 # DESCRIPCIÓ DE L'EXPOSICIÓ ANUAL ESTIMADA
 
-
 library(here)
 library(dplyr)
 library(readr)

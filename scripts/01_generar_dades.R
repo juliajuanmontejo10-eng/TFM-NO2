@@ -1,10 +1,4 @@
 # GENERACIÓ DE DADES SINTÈTIQUES
-#
-# Entrades (a dades_entrada/):
-#   - adreces_postals_elementals.csv
-#   - llista_adreces_edificis.csv
-#   - no2_municipis_2023.csv
-# Sortides (a resultats/dades_sinteticues/): CSV amb les dades sintètiques
 
 # 0. Paràmetres de configuració 
 
