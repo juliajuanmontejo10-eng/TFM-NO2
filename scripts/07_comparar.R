@@ -103,8 +103,22 @@ grafics_dif <- function(var, etiqueta) {
     labs(x = NULL, y = etiqueta) +
     theme_minimal()
   
+  normals <- dif |>
+    group_by(parella) |>
+    group_modify(~ {
+      valors <- .x[[var]]
+      amplada <- diff(range(valors)) / 30
+      xs <- seq(min(valors), max(valors), length.out = 300)
+      tibble(x = xs,
+             y = dnorm(xs, mean(valors), sd(valors)) * length(valors) * amplada)
+    }) |>
+    ungroup()
+  
   histo <- ggplot(dif, aes(x = .data[[var]])) +
-    geom_histogram(bins = 30, color = "white") +
+    geom_histogram(binwidth = function(x) diff(range(x)) / 30,
+                   color = "white") +
+    geom_line(data = normals, aes(x = x, y = y),
+              color = "red", linewidth = 0.8) +
     facet_wrap(~ parella, scales = "free") +
     labs(x = etiqueta, y = "Nombre de participants") +
     theme_minimal()
@@ -186,18 +200,32 @@ print(grafic_ba)
 ggsave(file.path(carpeta_resultats, "bland_altman.png"),
        grafic_ba, width = 12, height = 4.5, dpi = 300)
 
-
 # 7. Correlació
 
 # 7.1 Normalitat de l'indicador de cada model
+
 indicador_llarg <- indicador |>
   select(id, all_of(cols_models)) |>
   pivot_longer(-id, names_to = "model", values_to = "NO2") |>
   mutate(model = factor(model, levels = cols_models,
                         labels = c("Model 1", "Model 2", "Model 3")))
 
+normals_ind <- indicador_llarg |>
+  group_by(model) |>
+  group_modify(~ {
+    valors <- .x$NO2
+    amplada <- diff(range(valors)) / 30
+    xs <- seq(min(valors), max(valors), length.out = 300)
+    tibble(x = xs,
+           y = dnorm(xs, mean(valors), sd(valors)) * length(valors) * amplada)
+  }) |>
+  ungroup()
+
 histo_ind <- ggplot(indicador_llarg, aes(x = NO2)) +
-  geom_histogram(bins = 30, color = "white") +
+  geom_histogram(binwidth = function(x) diff(range(x)) / 30,
+                 color = "white") +
+  geom_line(data = normals_ind, aes(x = x, y = y),
+            color = "red", linewidth = 0.8) +
   facet_wrap(~ model, scales = "free") +
   labs(x = "Indicador (µg/m³)", y = "Nombre de participants") +
   theme_minimal()
@@ -217,6 +245,7 @@ ggsave(file.path(carpeta_resultats, "normalitat_indicadors.png"),
        fig_normalitat_ind, width = 12, height = 8, dpi = 300)
 
 # 7.2 Linealitat i valors atípics
+
 grafic_dispersio <- ggplot(dif, aes(x = E_A, y = E_B)) +
   geom_point(alpha = 0.5) +
   geom_smooth(method = "lm", se = FALSE, formula = y ~ x,
@@ -231,6 +260,7 @@ ggsave(file.path(carpeta_resultats, "dispersio_models.png"),
        grafic_dispersio, width = 12, height = 4.5, dpi = 300)
 
 # 7.3 Influència dels atípics
+
 sensibilitat <- dif |>
   group_by(parella) |>
   group_modify(~ {
@@ -253,6 +283,7 @@ sensibilitat <- dif |>
 print(as.data.frame(sensibilitat))
 
 # 7.4 Spearman amb IC del 95 % (bootstrap percentílic)
+
 spearman_ic <- function(x, y, B_rep, nivell) {
   n <- length(x)
   boot <- replicate(B_rep, {
@@ -281,3 +312,4 @@ write_csv(resum_diferencies, file.path(carpeta_resultats, "resum_diferencies.csv
 write_csv(bland_altman, file.path(carpeta_resultats, "bland_altman_biaix_limits.csv"))
 write_csv(sensibilitat, file.path(carpeta_resultats, "sensibilitat_correlacio.csv"))
 write_csv(spearman, file.path(carpeta_resultats, "spearman_models.csv"))
+
