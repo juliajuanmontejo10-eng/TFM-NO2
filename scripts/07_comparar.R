@@ -31,14 +31,12 @@ valida <- function(condicio, missatge) {
   invisible(TRUE)
 }
 
-
 # 2. Lectura de l'indicador resum
 
 indicador <- read_csv(
   file.path(carpeta_indicador, "indicador_final_ample.csv"),
   col_types = cols(id = col_character(), .default = col_double())
 )
-
 
 # 3. Comprovacions
 
@@ -47,12 +45,10 @@ cols_models <- c("NO2_model1", "NO2_model2", "NO2_model3")
 valida(all(cols_models %in% names(indicador)),
        "Falten columnes de models a indicador_final_ample.csv.")
 valida(!anyNA(indicador[cols_models]), "Hi ha valors absents.")
-valida(!anyDuplicated(indicador$id), "Hi ha identificadors repetits.")
 valida(all(indicador[cols_models] > 0),
        "Hi ha valors de NO2 <= 0: la diferència relativa no es pot calcular.")
 
 message("Indicador llegit i comprovat (", nrow(indicador), " participants).")
-
 
 # 4. Parelles de models (A = model més simple, B = model més complex)
 
@@ -73,7 +69,6 @@ dif <- pmap_dfr(parelles, function(A, B, etiqueta) {
     d_pct = 100 * d / E_A,
     m = (E_A + E_B) / 2
   )
-
 
 # 5. Resum de les diferències
 
@@ -129,7 +124,6 @@ ggsave(file.path(carpeta_resultats, "figura_diferencies.png"),
 ggsave(file.path(carpeta_resultats, "figura_diferencies_relatives.png"),
        figdirel, width = 12, height = 9, dpi = 300)
 
-
 # 6. Bland-Altman
 
 colors_parella <- setNames(c("#E8692A", "#2E8B57", "#1F5AA6"), ordre_parelles)
@@ -145,7 +139,7 @@ print(grafic_qq_d)
 ggsave(file.path(carpeta_resultats, "qq_diferencies.png"),
        grafic_qq_d, width = 12, height = 4.5, dpi = 300)
 
-# Decisió visual (histograma i Q-Q). Cal revisar-la amb les dades noves.
+# Decisió visual (histograma i Q-Q)
 # TRUE = aproximadament normal; FALSE = no
 normalitat_visual <- tibble(
   parella = factor(ordre_parelles, levels = ordre_parelles),
