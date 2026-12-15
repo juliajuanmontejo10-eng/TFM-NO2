@@ -27,7 +27,7 @@ if (!dir.exists(carpeta_resultats)) {
 # Paràmetres
 
 anys <- 2019:2024
-dt_hores <- 1            # hores diàries que es transfereixen (Δt)
+dt_hores <- 1 # hores diàries que es transfereixen 
 B_boot <- 2000           
 nivell_ic <- 0.95
 llavor <- 123
@@ -90,29 +90,19 @@ indicador <- read_csv(
   col_types = cols(id = col_character(), .default = col_double())
 )
 
-decisio <- read_csv(
-  file.path(carpeta_indicador, "decisio_indicador.csv"),
-  show_col_types = FALSE
-)
-
-nom_indicador <- decisio$indicador_triat[1]   # "mitjana_ponderada" o "mediana"
-
-
 # 3. Comprovacions inicials
 
 cols_hores <- c("hores_casa", "hores_feina", "hores_exterior",
                 "hores_cotxe", "hores_autobus", "hores_metro",
                 "hores_peu", "hores_bicicleta")
 
-valida(nom_indicador %in% c("mitjana_ponderada", "mediana"),
-       "L'indicador triat no és ni la mitjana ponderada ni la mediana.")
 valida(all(c(cols_hores, "hores_teletreball", "dies_per_setmana",
              "situacio_laboral", "tipus_dia") %in% names(patrons)),
        "Falten variables a participants_model3.csv.")
 valida(setequal(unique(patrons$id_persona), indicador$id),
        "Els participants no coincideixen entre patrons i indicador.")
 
-message("Dades llegides i comprovades. Indicador: ", nom_indicador)
+message("Dades llegides i comprovades.")
 
 
 # 4. Factors d'ajust dels escenaris 
@@ -258,7 +248,7 @@ escenaris[[ref_nom]] <- list(f = factors_base, pat = patrons, bloc = "Referènci
 for (i in seq_len(nrow(esc_factors))) {
   e <- esc_factors[i, ]
   escenaris[[e$nom]] <- list(f = modifica_factor(e$edifici, e$signe),
-                             pat = patrons, bloc = "Factors I/O")
+                             pat = patrons, bloc = "Factors d'infiltració")
 }
 
 transferencies <- list()
@@ -340,14 +330,13 @@ message("Escenaris calculats i referència validada.")
 
 calcula_indicador <- function(d) {
   d |>
+    # mateixos dies per any que a l'script de l'indicador
+    mutate(dies_any = as.integer(as.Date(paste0(any + 1, "-01-01")) -
+                                   as.Date(paste0(any, "-01-01")))) |>
     group_by(escenari, bloc, id = id_persona) |>
     summarise(
       total_dies = sum(dies_any),
-      E = if (nom_indicador == "mitjana_ponderada") {
-        sum(E * dies_any) / sum(dies_any)
-      } else {
-        median(E)
-      },
+      E = sum(E * dies_any) / sum(dies_any),
       .groups = "drop"
     )
 }
